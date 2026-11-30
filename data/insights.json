@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "Screener Premium Investors -> Insights, per company",
   "generatedBy": "pipeline/scrape-screener.mjs",
-  "generatedAt": "2026-11-26T17:41:33.518Z",
+  "generatedAt": "2026-11-30T17:31:15.165Z",
   "note": "Structured operational rows lifted straight from Screener's Insights grid - already per-period, so no model is involved and nothing is estimated. `view` says whether the quarterly or yearly toggle was captured; some rows (reserves, RRR) are only ever published annually. A blank period is null, never 0. Units come from the row label.",
   "companies": {
     "deep-industries": {
@@ -1383,7 +1383,6 @@
       "toggled": "/insights/company/1471/quarter/?is_consolidated=1",
       "note": null,
       "periods": [
-        "Mar 2023",
         "Dec 2023",
         "Mar 2024",
         "Jun 2024",
@@ -1394,10 +1393,10 @@
         "Sep 2025",
         "Dec 2025",
         "Mar 2026",
-        "Jun 2026"
+        "Jun 2026",
+        "Sep 2026"
       ],
       "periodsIso": [
-        "2023-03",
         "2023-12",
         "2024-03",
         "2024-06",
@@ -1408,7 +1407,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "rows": [
         {
@@ -1416,7 +1416,6 @@
           "unit": "MMSCMD",
           "scope": "Standalone data",
           "values": [
-            null,
             8.48,
             9.11,
             8.64,
@@ -1427,10 +1426,10 @@
             9.31,
             9.43,
             null,
-            9.66
+            9.66,
+            10.06
           ],
           "citations": [
-            null,
             {
               "doc": "Concall Transcript - 29 Jan 2024",
               "quote": "Sales volume stood at 8.48 MMSCMD, a growth of 4% year on year",
@@ -1481,6 +1480,11 @@
               "doc": "Concall Transcript - 19 Aug 2026",
               "quote": "we have achieved average daily gas sales volume during this quarter at 9.66 million standard cubic meters per day",
               "page": 2
+            },
+            {
+              "doc": "Concall Transcript - 03 Nov 2026",
+              "quote": "we have achieved an average daily gas sales of uh 10.06 million S Cmd",
+              "page": 1
             }
           ]
         },
@@ -1489,7 +1493,6 @@
           "unit": "Number",
           "scope": "Standalone data",
           "values": [
-            791,
             null,
             882,
             null,
@@ -1500,14 +1503,10 @@
             955,
             975,
             1024,
-            null
+            null,
+            1031
           ],
           "citations": [
-            {
-              "doc": "Presentation - 08 May 2024",
-              "quote": "CNG Stations (Cumulative Nos.) 500 555 612 711 791 882",
-              "page": 13
-            },
             null,
             {
               "doc": "Presentation - 08 May 2024",
@@ -1546,7 +1545,12 @@
               "quote": "The Company has 1024 CNG stations as on March 31, 2026",
               "page": 56
             },
-            null
+            null,
+            {
+              "doc": "Concall Transcript - 03 Nov 2026",
+              "quote": "we are one one zero three one, one zero three one as on 30th of",
+              "page": 1
+            }
           ]
         },
         {
@@ -1554,7 +1558,6 @@
           "unit": "Lakhs",
           "scope": "Standalone data",
           "values": [
-            23.7,
             null,
             27,
             null,
@@ -1565,14 +1568,10 @@
             31.75,
             32.75,
             34.4,
-            35
+            35,
+            null
           ],
           "citations": [
-            {
-              "doc": "Presentation - 08 May 2024",
-              "quote": "Domestic (Lakhs) 11.02 13.75 16.85 20.6 23.7 27.00",
-              "page": 17
-            },
             null,
             {
               "doc": "Presentation - 08 May 2024",
@@ -1607,7 +1606,8 @@
               "doc": "Concall Transcript - 19 Aug 2026",
               "quote": "our domestic PNG customer base has already reached around 35 lakh-plus connections",
               "page": 3
-            }
+            },
+            null
           ]
         },
         {
@@ -1615,7 +1615,6 @@
           "unit": "Number",
           "scope": "Standalone data",
           "values": [
-            9021,
             null,
             10585,
             null,
@@ -1626,14 +1625,10 @@
             null,
             null,
             13078,
-            13600
+            13600,
+            null
           ],
           "citations": [
-            {
-              "doc": "Presentation - 08 May 2024",
-              "quote": "Industrial/ Commercial (Nos.) 4,337 5,566 6,687 7,720 9021 10585",
-              "page": 17
-            },
             null,
             {
               "doc": "Presentation - 08 May 2024",
@@ -1660,7 +1655,8 @@
               "doc": "Concall Transcript - 19 Aug 2026",
               "quote": "industrial and commercial connections stand today at approximately around 13,600 connections",
               "page": 3
-            }
+            },
+            null
           ]
         },
         {
@@ -1668,7 +1664,6 @@
           "unit": "Number",
           "scope": "Standalone data",
           "values": [
-            1703416,
             null,
             1893055,
             null,
@@ -1679,14 +1674,10 @@
             null,
             null,
             2300000,
+            null,
             null
           ],
           "citations": [
-            {
-              "doc": "Presentation - 08 May 2024",
-              "quote": "Total 1,259,252 1,299,322 1,376,592 1,533,715 1,703,416 1,893,055",
-              "page": 16
-            },
             null,
             {
               "doc": "Presentation - 08 May 2024",
@@ -1709,6 +1700,7 @@
               "quote": "As of 31 March 2026, the Company serves approximately 23 Lakhs CNG vehicles",
               "page": 62
             },
+            null,
             null
           ]
         },
@@ -1717,7 +1709,6 @@
           "unit": "km",
           "scope": "Standalone data",
           "values": [
-            20632,
             null,
             23565,
             null,
@@ -1728,14 +1719,10 @@
             null,
             null,
             29734,
+            null,
             null
           ],
           "citations": [
-            {
-              "doc": "Presentation - 08 May 2024",
-              "quote": "MDPE Pipeline 12,023 13,455 15,262 17,240 20,632 23565",
-              "page": 18
-            },
             null,
             {
               "doc": "Presentation - 08 May 2024",
@@ -1758,6 +1745,7 @@
               "quote": "its MDPE network from 27,399 kms in FY 2024-25 to 29,734 kms in FY 2025-26",
               "page": 22
             },
+            null,
             null
           ]
         },
@@ -1766,7 +1754,6 @@
           "unit": "km",
           "scope": "Standalone data",
           "values": [
-            1868,
             null,
             2055,
             null,
@@ -1777,14 +1764,10 @@
             null,
             null,
             2602,
+            null,
             null
           ],
           "citations": [
-            {
-              "doc": "Presentation - 08 May 2024",
-              "quote": "Steel Pipeline 1,006 1,150 1,265 1,571 1,868 2055",
-              "page": 18
-            },
             null,
             {
               "doc": "Presentation - 08 May 2024",
@@ -1807,6 +1790,7 @@
               "quote": "steel pipeline network from 2347 kms in FY 2024-25 to 2602 kms in FY 2025-26",
               "page": 22
             },
+            null,
             null
           ]
         },
@@ -1824,9 +1808,9 @@
             null,
             null,
             null,
-            null,
-            null,
-            53.1
+            51.3,
+            53.1,
+            null
           ],
           "citations": [
             null,
@@ -1838,13 +1822,17 @@
             null,
             null,
             null,
-            null,
-            null,
+            {
+              "doc": "Concall Transcript - 19 May 2026",
+              "quote": "In uh on the average for the year for quarter 51 lakh 30,000.",
+              "page": 1
+            },
             {
               "doc": "Concall Transcript - 19 Aug 2026",
               "quote": "So in terms of million kg, it is around 5.31 per day for the quarter ended 30th June.",
               "page": 7
-            }
+            },
+            null
           ]
         }
       ]
@@ -5127,7 +5115,6 @@
       "toggled": "/insights/company/462/quarter/?is_consolidated=1",
       "note": null,
       "periods": [
-        "Dec 2018",
         "Dec 2020",
         "Mar 2022",
         "Mar 2024",
@@ -5138,10 +5125,10 @@
         "Jun 2025",
         "Dec 2025",
         "Mar 2026",
-        "Jun 2026"
+        "Jun 2026",
+        "Sep 2026"
       ],
       "periodsIso": [
-        "2018-12",
         "2020-12",
         "2022-03",
         "2024-03",
@@ -5152,7 +5139,8 @@
         "2025-06",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "rows": [
         {
@@ -5160,7 +5148,6 @@
           "unit": "Number",
           "scope": null,
           "values": [
-            14651,
             17841,
             20063,
             22011,
@@ -5171,14 +5158,10 @@
             23958,
             24801,
             25323,
-            25485
+            25485,
+            25592
           ],
           "citations": [
-            {
-              "doc": "Presentation - 01 Feb 2019",
-              "quote": "14,651 retail outlets",
-              "page": 9
-            },
             {
               "doc": "Presentation - 01 Feb 2021",
               "quote": "~17,841 Retail Outlets",
@@ -5229,6 +5212,11 @@
               "doc": "Presentation - 28 Jul 2026",
               "quote": "25,485 Retail Outlets",
               "page": 8
+            },
+            {
+              "doc": "Concall Transcript - 26 Oct 2026",
+              "quote": "taking the number of outlets to 25,592 compared with 25485 at the end of Q1",
+              "page": 1
             }
           ]
         },
@@ -5239,7 +5227,6 @@
           "values": [
             null,
             null,
-            null,
             12.48,
             7.86,
             6.12,
@@ -5248,10 +5235,10 @@
             4.88,
             13.25,
             null,
-            17
+            17,
+            14
           ],
           "citations": [
-            null,
             null,
             null,
             {
@@ -5294,6 +5281,11 @@
               "doc": "Credit Rating - 26 Oct 2026",
               "quote": "despite robust GRMs of around $17/bbl",
               "page": 1
+            },
+            {
+              "doc": "Concall Transcript - 26 Oct 2026",
+              "quote": "after adjusting SAED, the GRM was around $14 per barrel",
+              "page": 1
             }
           ]
         },
@@ -5304,7 +5296,6 @@
           "values": [
             null,
             null,
-            null,
             13.18,
             13.16,
             12.39,
@@ -5313,10 +5304,10 @@
             13.58,
             14.45,
             null,
-            14.13
+            13.62,
+            13.47
           ],
           "citations": [
-            null,
             null,
             null,
             {
@@ -5356,9 +5347,14 @@
             },
             null,
             {
-              "doc": "Presentation - 28 Jul 2026",
-              "quote": "14.13 MMT Market sales in Q1 FY27",
-              "page": 21
+              "doc": "Concall Transcript - 23 Jul 2026",
+              "quote": "with the domestic sales volume at 13.62 million metric tons during the quarter",
+              "page": 1
+            },
+            {
+              "doc": "Concall Transcript - 26 Oct 2026",
+              "quote": "our domestic sales volume stood at 13.47 million metric tons in Q2",
+              "page": 1
             }
           ]
         },
@@ -5369,7 +5365,6 @@
           "values": [
             null,
             null,
-            null,
             117,
             116,
             115,
@@ -5378,10 +5373,10 @@
             118,
             119,
             null,
-            116
+            116,
+            117
           ],
           "citations": [
-            null,
             null,
             null,
             {
@@ -5424,6 +5419,11 @@
               "doc": "Presentation - 28 Jul 2026",
               "quote": "116% utilization in Q1 FY27",
               "page": 21
+            },
+            {
+              "doc": "Concall Transcript - 26 Oct 2026",
+              "quote": "We achieved a throughput of 10.4 million metric tons in Q2 with overall capacity utilization at 117%.",
+              "page": 1
             }
           ]
         },
@@ -5434,7 +5434,6 @@
           "values": [
             null,
             null,
-            null,
             10.36,
             10.11,
             10.28,
@@ -5443,10 +5442,10 @@
             10.42,
             10.51,
             null,
-            10.15
+            10.15,
+            10.4
           ],
           "citations": [
-            null,
             null,
             null,
             {
@@ -5489,6 +5488,11 @@
               "doc": "Presentation - 28 Jul 2026",
               "quote": "10.15 MMT Refinery crude throughput",
               "page": 21
+            },
+            {
+              "doc": "Concall Transcript - 26 Oct 2026",
+              "quote": "We achieved a throughput of 10.4 million metric tons in Q2",
+              "page": 1
             }
           ]
         },
@@ -5499,7 +5503,6 @@
           "values": [
             null,
             null,
-            null,
             157,
             163,
             151,
@@ -5508,10 +5511,10 @@
             153,
             141,
             null,
-            157
+            157,
+            null
           ],
           "citations": [
-            null,
             null,
             null,
             {
@@ -5554,7 +5557,8 @@
               "doc": "Presentation - 28 Jul 2026",
               "quote": "157 KL/ month throughput per outlets, highest among OMCs",
               "page": 21
-            }
+            },
+            null
           ]
         }
       ]
@@ -6048,7 +6052,8 @@
         "Sep 2025",
         "Dec 2025",
         "Mar 2026",
-        "Jun 2026"
+        "Jun 2026",
+        "Sep 2026"
       ],
       "periodsIso": [
         "2023-12",
@@ -6060,7 +6065,8 @@
         "2025-09",
         "2025-12",
         "2026-03",
-        "2026-06"
+        "2026-06",
+        "2026-09"
       ],
       "rows": [
         {
@@ -6077,7 +6083,8 @@
             221,
             199,
             194,
-            232
+            232,
+            256
           ],
           "citations": [
             {
@@ -6129,6 +6136,11 @@
               "doc": "Concall Transcript - 31 Jul 2026",
               "quote": "the Company increased production by around 20% during the quarter, from 194 TMT to 232 TMT",
               "page": 3
+            },
+            {
+              "doc": "Concall Transcript - 30 Oct 2026",
+              "quote": "In the LSC segment, production increased by 10% to 256 TMT from 232 TMT in Q1A by 27.",
+              "page": 1
             }
           ]
         },
@@ -6146,7 +6158,8 @@
             1167,
             1188,
             1114,
-            1077
+            1077,
+            1130
           ],
           "citations": [
             {
@@ -6198,6 +6211,11 @@
               "doc": "Concall Transcript - 31 Jul 2026",
               "quote": "In the LPG Transmission segment, volume stood at 1,077 TMT as against 1,114 TMT in Q4 FY'26",
               "page": 3
+            },
+            {
+              "doc": "Concall Transcript - 30 Oct 2026",
+              "quote": "in the LPG transmission segment, volume improved by 5% and stood at 1130 TMT as engaged 1077 TMT in Q1 F by 27",
+              "page": 1
             }
           ]
         },
@@ -6215,7 +6233,8 @@
             105.49,
             103.98,
             101.88,
-            93.82
+            93.82,
+            97.23
           ],
           "citations": [
             {
@@ -6267,6 +6286,11 @@
               "doc": "Concall Transcript - 31 Jul 2026",
               "quote": "Our Gas Marketing volumes stood at 93.82 MMSCMD",
               "page": 2
+            },
+            {
+              "doc": "Concall Transcript - 30 Oct 2026",
+              "quote": "Our gas marketing volume for Q2F by 27 stood at 97.23 mmsmd as engaged 93.82 mmsmd during Q1 F by 27",
+              "page": 1
             }
           ]
         },
@@ -6284,7 +6308,8 @@
             123.59,
             125.45,
             118.99,
-            122.36
+            122.36,
+            130.1
           ],
           "citations": [
             {
@@ -6336,6 +6361,11 @@
               "doc": "Concall Transcript - 31 Jul 2026",
               "quote": "Natural Gas Transmission volume for Q1 FY'27 stood at 122.36 MMSCMD as against 118.99 MMSCMD in the previous quarter",
               "page": 3
+            },
+            {
+              "doc": "Concall Transcript - 30 Oct 2026",
+              "quote": "natural gas transmission volume for Q2F by 27 stood at 130.10 mms cmd, as engaged 122.36 mms cmd in the previous quarter",
+              "page": 1
             }
           ]
         },
@@ -6353,7 +6383,8 @@
             220,
             219,
             null,
-            51
+            51,
+            204
           ],
           "citations": [
             {
@@ -6401,6 +6432,11 @@
               "doc": "Concall Transcript - 31 Jul 2026",
               "quote": "Polymer production during Q1 FY'27 stood at 51 TMT.",
               "page": 3
+            },
+            {
+              "doc": "Concall Transcript - 30 Oct 2026",
+              "quote": "polymer production during the quarter stood at 204 TMT",
+              "page": 1
             }
           ]
         },
@@ -6418,6 +6454,7 @@
             null,
             18000,
             18000,
+            null,
             null
           ],
           "citations": [
@@ -6438,6 +6475,7 @@
               "quote": "18,000+ KM Pipeline Network",
               "page": 9
             },
+            null,
             null
           ]
         },
@@ -6455,7 +6493,8 @@
             null,
             null,
             null,
-            793684
+            793684,
+            null
           ],
           "citations": [
             null,
@@ -6471,7 +6510,8 @@
               "doc": "Concall Transcript - 31 Jul 2026",
               "quote": "As on 30th June 2026, GAIL Gas held a network of 592 CNG Stations and 7,93,684 DPNG Connections",
               "page": 3
-            }
+            },
+            null
           ]
         },
         {
@@ -6488,6 +6528,7 @@
             null,
             null,
             null,
+            null,
             null
           ],
           "citations": [
@@ -6499,6 +6540,7 @@
               "quote": "Capacity utilization in last quarter that is Q3 was 101%",
               "page": 2
             },
+            null,
             null,
             null,
             null,
@@ -7669,7 +7711,7 @@
           "scope": "Standalone data",
           "values": [
             null,
-            21.2,
+            21.1,
             null,
             null,
             null,
@@ -7684,9 +7726,9 @@
           "citations": [
             null,
             {
-              "doc": "Presentation - 06 Nov 2026",
-              "quote": "Domestic connections",
-              "page": 17
+              "doc": "Presentation - 01 Jun 2026",
+              "quote": "Domestic Connections (IN LAKHS) FY22 17.1, FY23 19.3, FY24 21.1, FY25 22.7, FY26 24.2",
+              "page": 20
             },
             null,
             null,
@@ -7732,7 +7774,7 @@
             null,
             null,
             3.3,
-            4.7
+            4.67
           ],
           "citations": [
             null,
@@ -7755,9 +7797,9 @@
               "page": 25
             },
             {
-              "doc": "Presentation - 06 Nov 2026",
-              "quote": "External Trading Volume^",
-              "page": 25
+              "doc": "Concall Transcript - 06 Nov 2026",
+              "quote": "Our gas trading verticals sourced 12.31 MMS CMD, of which 4.67 mmS CMD was sold to external customers",
+              "page": 1
             }
           ]
         }
@@ -11051,6 +11093,43 @@
               "doc": "Presentation - 28 Oct 2026",
               "quote": "Sticky domestic cargo share in Q2 FY27 – 52%",
               "page": 41
+            }
+          ]
+        },
+        {
+          "label": "Container Market Share (Indian ports)",
+          "unit": "%",
+          "scope": null,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            46
+          ],
+          "citations": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "doc": "Credit Rating - 17 Nov 2026",
+              "quote": "46% in terms of container volume handled by Indian ports as of September 2026",
+              "page": 1
             }
           ]
         }

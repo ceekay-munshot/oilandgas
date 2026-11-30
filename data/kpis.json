@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "title": "Per-company KPIs, extracted from Screener documents",
   "generatedBy": "pipeline/extract-kpis.mjs",
-  "generatedAt": "2026-11-26T17:48:58.012Z",
+  "generatedAt": "2026-11-30T17:32:53.372Z",
   "quarters": [
     "Q3 FY26",
     "Q4 FY26",
@@ -13,11 +13,11 @@
   "note": "Each KPI value is taken straight from a company filing/PPT or a management statement on the concall - never estimated. A quarter the sources do not state is null. Trajectory flags are computed in code from the four values. sourceTags name where each value came from (framework.json). Each company carries its OWN `quarters` - the four most recent quarters its documents actually report, oldest first - so values[i] aligns to that company's quarters[i], not to the top-level list, which is only a display fallback. The window rolls forward on its own as new concalls appear on Screener.",
   "coverage": {
     "companies": 28,
-    "kpiCells": 397,
-    "realCells": 281,
-    "nullCells": 116,
-    "kpis": 102,
-    "kpisWithTrend": 65
+    "kpiCells": 401,
+    "realCells": 289,
+    "nullCells": 112,
+    "kpis": 103,
+    "kpisWithTrend": 69
   },
   "companies": {
     "deep-industries": {
@@ -890,7 +890,7 @@
       "asOf": "Q1 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 27854,
+      "ctxChars": 27843,
       "kpis": [
         {
           "id": "cng-png-volume-growth",
@@ -1036,7 +1036,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 21417,
+      "ctxChars": 21376,
       "kpis": [
         {
           "id": "capex-vs-budget",
@@ -1069,7 +1069,7 @@
             null
           ],
           "flag": null,
-          "notes": "Q2 FY26: No capex spend vs budget figure stated. Q1 FY27: No capex spend vs budget figure stated. Q2 FY27: No capex spend vs budget figure stated. The excerpts discuss capex programs and amounts (e.g., INR 30,000-35,000 cr/year E&P capex, I"
+          "notes": "Q2 FY26: No capex spend vs budget figure stated. Q1 FY27: No capex spend vs budget figure stated. Q2 FY27: No capex spend vs budget figure stated. The excerpts mention capex programs (e.g., INR 30,000-35,000 cr/year E&P capex, INR 40,000+ c"
         },
         {
           "id": "production-volume",
@@ -1139,7 +1139,7 @@
             null
           ],
           "flag": null,
-          "notes": "Q2 FY26: No new well count stated for the quarter. Q1 FY27: Management stated 'FY27: 4 wells planned' for deepwater exploration under Samudra Manthan; this is a full-year plan, not a single-quarter count, but the concall summary reports Q1 "
+          "notes": "Q2 FY26: No new well count stated for the quarter. Q1 FY27: No new well count stated for the quarter. Q2 FY27: The Q2 FY27 concall mentions deepwater exploration well plans (4 wells in FY27, up to 13 in FY28) but these are forward-looking g"
         },
         {
           "id": "gas-production",
@@ -1147,17 +1147,17 @@
           "unit": "BCM",
           "flagBasis": "level",
           "values": [
-            null,
+            4.91,
             null,
             null
           ],
           "sourceTags": [
-            null,
+            "company-filing",
             null,
             null
           ],
           "origins": [
-            null,
+            "model",
             null,
             null
           ],
@@ -1172,7 +1172,7 @@
             null
           ],
           "flag": null,
-          "notes": "Q2 FY26: Screener Insights table shows Natural Gas Production (Standalone) for Sep 2025 (Q2 FY26) as '-' (missing data). The Q2 FY26 concall summary discusses gas production trends and YoY degrowth but does not state the absolute BCM figure"
+          "notes": "Q2 FY26 (Sep 2025): 4.91 BCM per Screener Insights structured table. Q1 FY27 (Jun 2026): The Screener table shows '-' (no data) for Jun 2025 (Q1 FY26) and Sep 2025 (Q2 FY26) columns, and no gas production figure is stated in the Q1 FY27 con"
         }
       ]
     },
@@ -2820,10 +2820,10 @@
         "Q1 FY27",
         "Q2 FY27"
       ],
-      "asOf": "Q1 FY27",
+      "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 27992,
+      "ctxChars": 28003,
       "kpis": [
         {
           "id": "grm",
@@ -2834,19 +2834,19 @@
             4.88,
             null,
             17,
-            null
+            14
           ],
           "sourceTags": [
             "company-filing",
             null,
             "company-filing",
-            null
+            "company-filing"
           ],
           "origins": [
             "insights",
             null,
             "insights",
-            null
+            "insights"
           ],
           "citations": [
             {
@@ -2860,7 +2860,11 @@
               "quote": "despite robust GRMs of around $17/bbl",
               "page": 1
             },
-            null
+            {
+              "doc": "Concall Transcript - 26 Oct 2026",
+              "quote": "after adjusting SAED, the GRM was around $14 per barrel",
+              "page": 1
+            }
           ],
           "oneOffs": [
             null,
@@ -2868,7 +2872,7 @@
             null,
             null
           ],
-          "flag": null,
+          "flag": "inflecting-down",
           "notes": "From Screener Insights row \"Gross Refining Margin (GRM)\"; latest value cited to Concall Transcript - 14 Aug 2025, page 3."
         },
         {
@@ -2907,7 +2911,7 @@
             null
           ],
           "flag": null,
-          "notes": "Marketing margin in ₹/l not explicitly stated in any of the excerpts. Q1 FY26 concall mentions 'adverse marketing margins' and a ₹7.5/l retail price revision to mitigate losses, but does not report the actual margin level. Q4 FY26 concall s"
+          "notes": "Marketing margin in ₹/l not stated in any excerpt. Q1 FY26 concall mentions 'adverse marketing margins' and ₹7.5/l retail price revision but does not quantify the margin itself. Q4 FY26 concall states 'no fuel shortages' and market share ta"
         },
         {
           "id": "throughput",
@@ -2918,19 +2922,19 @@
             10.42,
             null,
             10.2,
-            null
+            10.4
           ],
           "sourceTags": [
             "company-filing",
             null,
             "official",
-            null
+            "company-filing"
           ],
           "origins": [
             "insights",
             null,
             "ppac",
-            null
+            "insights"
           ],
           "citations": [
             {
@@ -2940,7 +2944,11 @@
             },
             null,
             null,
-            null
+            {
+              "doc": "Concall Transcript - 26 Oct 2026",
+              "quote": "We achieved a throughput of 10.4 million metric tons in Q2",
+              "page": 1
+            }
           ],
           "oneOffs": [
             null,
@@ -2948,8 +2956,59 @@
             null,
             null
           ],
-          "flag": null,
+          "flag": "inflecting-up",
           "notes": "From Screener Insights row \"Refinery Crude Throughput\"; latest value cited to Concall Transcript - 14 Aug 2025, page 3."
+        },
+        {
+          "id": "market-sales",
+          "label": "Market sales",
+          "unit": "MMT",
+          "flagBasis": "level",
+          "values": [
+            13.58,
+            null,
+            14.13,
+            13.47
+          ],
+          "sourceTags": [
+            "company-filing",
+            null,
+            "company-filing",
+            "company-filing"
+          ],
+          "origins": [
+            "insights",
+            null,
+            "insights",
+            "insights"
+          ],
+          "citations": [
+            {
+              "doc": "Concall Transcript - 14 Aug 2025",
+              "quote": "Our domestic market sales grew by 3.19% year-on-year during this quarter to 13.58 MMT",
+              "page": 3
+            },
+            null,
+            {
+              "doc": "Presentation - 28 Jul 2026",
+              "quote": "14.13 MMT Market sales in Q1 FY27",
+              "page": 21
+            },
+            {
+              "doc": "Concall Transcript - 26 Oct 2026",
+              "quote": "our domestic sales volume stood at 13.47 million metric tons in Q2",
+              "page": 1
+            }
+          ],
+          "oneOffs": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "flag": "inflecting-down",
+          "beyondBrief": true,
+          "notes": "From Screener Insights row \"Market Sales\"; latest value cited to Concall Transcript - 14 Aug 2025, page 3."
         },
         {
           "id": "refinery-utilisation",
@@ -2960,19 +3019,19 @@
             118,
             116,
             116,
-            null
+            117
           ],
           "sourceTags": [
             "company-filing",
             "company-filing",
             "company-filing",
-            null
+            "company-filing"
           ],
           "origins": [
             "insights",
             "model",
             "insights",
-            null
+            "insights"
           ],
           "citations": [
             {
@@ -2986,7 +3045,11 @@
               "quote": "116% utilization in Q1 FY27",
               "page": 21
             },
-            null
+            {
+              "doc": "Concall Transcript - 26 Oct 2026",
+              "quote": "We achieved a throughput of 10.4 million metric tons in Q2 with overall capacity utilization at 117%.",
+              "page": 1
+            }
           ],
           "oneOffs": [
             null,
@@ -2996,7 +3059,7 @@
           ],
           "flag": "steady",
           "beyondBrief": true,
-          "notes": "From Screener Insights row \"Refinery Capacity Utilization\"; latest value cited to Concall Transcript - 14 Aug 2025, page 3."
+          "notes": null
         }
       ]
     },
@@ -3050,7 +3113,7 @@
             null
           ],
           "flag": "accelerating",
-          "notes": "Q3 FY26: not stated in excerpts. Q4 FY26: not stated in excerpts (Q3 FY26 AI summary mentions $8.85/bbl reported GRM with contamination impact, but that is Q3 not Q4). Q1 FY27: not stated in excerpts. Q2 FY27: AI summary states 'Refinery GR"
+          "notes": "Q3 FY26: 8.85 $/bbl reported in concall transcript (Q3 FY26 call, page 3-4). Management stated this was after absorbing B-80 contaminated crude impact; without it GRM would have been 10.24 $/bbl. Q4 FY26: No GRM figure stated in excerpts. Q"
         },
         {
           "id": "marketing-margin",
@@ -3088,7 +3151,7 @@
             null
           ],
           "flag": null,
-          "notes": "Q3 FY26: not stated in excerpts. Q4 FY26: not stated in excerpts. Q1 FY27: not stated in excerpts (only qualitative commentary on LPG under-recovery per cylinder, not marketing margin per liter). Q2 FY27: not stated in excerpts (only qualit"
+          "notes": "Q3 FY26: No marketing margin per litre stated. Q4 FY26: No marketing margin per litre stated. Q1 FY27: No marketing margin per litre stated. Management discussed LPG under-recovery (INR 510/cylinder average in Q1, INR 680/cylinder in June, "
         },
         {
           "id": "throughput",
@@ -3150,7 +3213,7 @@
       "asOf": "Q1 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 31884,
+      "ctxChars": 31952,
       "kpis": [
         {
           "id": "gas-transmission-volume",
@@ -3242,7 +3305,7 @@
             null
           ],
           "flag": null,
-          "notes": "Petchem margin not disclosed in any of the excerpts. The documents report polymer production volumes (177 TMT Q1 FY26, 220 TMT Q2 FY26, 219 TMT Q3 FY26, 51 TMT Q1 FY27) and segment losses (Q1 FY27: ₹130 crores loss mentioned), but no margin"
+          "notes": "Petchem margin in $/t not stated in any of the excerpts. The Q1 FY26 concall mentions polymer segment incurred a loss of Rs 130 crores for the quarter but does not provide a per-tonne margin. Q2 FY26 and Q3 FY26 concalls do not mention petc"
         },
         {
           "id": "gas-marketing-volume",
@@ -3789,7 +3852,7 @@
       "asOf": "Q1 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34121,
+      "ctxChars": 34075,
       "kpis": [
         {
           "id": "cng-png-volume-growth",
@@ -3827,7 +3890,7 @@
             null
           ],
           "flag": null,
-          "notes": "Q2 FY26: no data found. Q3 FY26: no data found. Q4 FY26: no data found. Q1 FY27: management stated 'CNG volume of 3.76 mmscmd during this quarter compared to 3.33 mmscmd in the previous year same quarter, registering a growth of 13%'. For t"
+          "notes": "Q2 FY26: no data in excerpts. Q3 FY26: no data in excerpts. Q4 FY26: no data in excerpts. Q1 FY27: management stated CNG volume of 3.76 mmscmd vs 3.33 mmscmd previous year same quarter = 13% growth; PNG domestic 0.7 vs 0.69 mmscmd (1.4% gro"
         },
         {
           "id": "ebitda-per-scm",
@@ -3837,19 +3900,19 @@
           "values": [
             5.95,
             null,
-            null,
+            4.7,
             4.7
           ],
           "sourceTags": [
             "company-filing",
             null,
-            null,
+            "company-filing",
             "company-filing"
           ],
           "origins": [
             "model",
             null,
-            null,
+            "model",
             "model"
           ],
           "citations": [
@@ -3864,8 +3927,8 @@
             null,
             null
           ],
-          "flag": null,
-          "notes": "Q2 FY26: no EBITDA/scm figure stated. Q3 FY26: no EBITDA/scm figure stated. Q4 FY26: no EBITDA/scm figure stated. Q1 FY27: no EBITDA/scm figure stated. The Q2 FY27 investor presentation (page 7) shows segmental EBITDA for CGD with '5.95 per"
+          "flag": "steady",
+          "notes": "Q2 FY26: no data in excerpts. Q3 FY26: no data in excerpts. Q4 FY26: Investor PPT Q2 FY27 page 7 shows segmental highlights with CGD EBITDA margin per scm = 4.70 for Q2FY27 and 5.95 for Q2FY26. This is a comparison chart, so Q2 FY26 (Sep 20"
         }
       ]
     },
@@ -4633,7 +4696,7 @@
       "asOf": "Q1 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34132,
+      "ctxChars": 34289,
       "kpis": [
         {
           "id": "pol-lpg-lng-throughput",
@@ -4671,7 +4734,7 @@
             null
           ],
           "flag": null,
-          "notes": "No POL/LPG/LNG cargo throughput YoY growth data found in any of the excerpts for Q2 FY26, Q3 FY26, Q4 FY26, or Q1 FY27. The excerpts discuss various cargo types (containers, coal, fertilizers, iron ore) but do not provide specific YoY growt"
+          "notes": "No POL/LPG/LNG cargo throughput YoY growth data found in any of the excerpts for Q2 FY26, Q3 FY26, Q4 FY26, or Q1 FY27. The excerpts discuss various cargo types (containers, coal, fertilizers, liquid) but do not provide specific YoY growth "
         },
         {
           "id": "total-cargo-volume",
@@ -5082,7 +5145,7 @@
       "asOf": "Q4 FY26",
       "provider": "openai",
       "model": "gpt-4o",
-      "ctxChars": 21447,
+      "ctxChars": 21499,
       "kpis": [
         {
           "id": "freight-rate",

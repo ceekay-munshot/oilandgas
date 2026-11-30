@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "Extracted KPI values, kept across runs",
   "generatedBy": "pipeline/extract-kpis.mjs",
-  "generatedAt": "2026-11-26T17:48:58.267Z",
+  "generatedAt": "2026-11-30T17:33:35.184Z",
   "note": "One entry per company/KPI/quarter, for every quarter ever extracted - not just the current window. A run only asks the model about cells it does not already have, and a null never overwrites a real value. Delete a cell (or run with --refresh) to force re-extraction.",
   "companies": {
     "deep-industries": {
@@ -314,7 +314,7 @@
           "at": "2026-11-09T17:05:38.996Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.048Z"
+      "updatedAt": "2026-11-30T17:33:01.735Z"
     },
     "engineers-india": {
       "cells": {
@@ -999,7 +999,7 @@
           "at": "2026-11-04T13:28:09.750Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.081Z"
+      "updatedAt": "2026-11-30T17:33:01.765Z"
     },
     "petronet-lng": {
       "cells": {
@@ -1274,8 +1274,8 @@
           "note": "From Screener Insights row \"Kochi Terminal Capacity Utilization\"; latest value cited to Concall Transcript - 20 Feb 2026, page 3.",
           "origin": "insights",
           "fingerprint": "7f32717a2b37",
-          "attempts": 162,
-          "at": "2026-11-26T17:48:58.160Z"
+          "attempts": 163,
+          "at": "2026-11-30T17:33:20.192Z"
         },
         "regas-utilisation|Q2 FY26": {
           "value": 92,
@@ -1347,8 +1347,8 @@
           "note": "From Screener Insights row \"Kochi Terminal LNG Throughput\"; latest value cited to Concall Transcript - 20 Feb 2026, page 3.",
           "origin": "insights",
           "fingerprint": "7f32717a2b37",
-          "attempts": 120,
-          "at": "2026-11-26T17:48:58.160Z"
+          "attempts": 121,
+          "at": "2026-11-30T17:33:20.192Z"
         },
         "kochi-utilisation|Q1 FY27": {
           "value": 23.27,
@@ -1421,8 +1421,8 @@
           "note": "From Screener Insights row \"Kochi Terminal LNG Throughput\"; latest value cited to Concall Transcript - 20 Feb 2026, page 3.",
           "origin": "insights",
           "fingerprint": "7f32717a2b37",
-          "attempts": 22,
-          "at": "2026-11-26T17:48:58.160Z"
+          "attempts": 23,
+          "at": "2026-11-30T17:33:20.192Z"
         },
         "kochi-utilisation|Q2 FY27": {
           "value": null,
@@ -1431,11 +1431,11 @@
           "note": "From Screener Insights row \"Kochi Terminal Capacity Utilization\"; latest value cited to Concall Transcript - 20 Feb 2026, page 3.",
           "origin": "insights",
           "fingerprint": "7f32717a2b37",
-          "attempts": 22,
-          "at": "2026-11-26T17:48:58.160Z"
+          "attempts": 23,
+          "at": "2026-11-30T17:33:20.192Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.160Z"
+      "updatedAt": "2026-11-30T17:33:20.192Z"
     },
     "igl": {
       "cells": {
@@ -1617,7 +1617,7 @@
           "at": "2026-08-29T13:09:09.208Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.166Z"
+      "updatedAt": "2026-11-30T17:33:20.200Z"
     },
     "ongc": {
       "cells": {
@@ -1645,11 +1645,11 @@
           "value": null,
           "unit": "₹ cr",
           "sourceTag": null,
-          "note": "Q2 FY26: No capex spend vs budget figure stated. Q1 FY27: No capex spend vs budget figure stated. Q2 FY27: No capex spend vs budget figure stated. The excerpts discuss capex programs and amounts (e.g., INR 30,000-35,000 cr/year E&P capex, I",
+          "note": "Q2 FY26: No capex spend vs budget figure stated. Q1 FY27: No capex spend vs budget figure stated. Q2 FY27: No capex spend vs budget figure stated. The excerpts mention capex programs (e.g., INR 30,000-35,000 cr/year E&P capex, INR 40,000+ c",
           "origin": "model",
-          "fingerprint": "311d75cca0bc",
-          "attempts": 21,
-          "at": "2026-11-23T16:42:17.514Z"
+          "fingerprint": "65dc0556f9d6",
+          "attempts": 22,
+          "at": "2026-11-30T17:33:01.709Z"
         },
         "production-volume|Q3 FY25": {
           "value": 4.92,
@@ -1723,11 +1723,11 @@
           "value": null,
           "unit": "wells",
           "sourceTag": null,
-          "note": "Q2 FY26: No new well count stated for the quarter. Q1 FY27: Management stated 'FY27: 4 wells planned' for deepwater exploration under Samudra Manthan; this is a full-year plan, not a single-quarter count, but the concall summary reports Q1 ",
+          "note": "Q2 FY26: No new well count stated for the quarter. Q1 FY27: No new well count stated for the quarter. Q2 FY27: The Q2 FY27 concall mentions deepwater exploration well plans (4 wells in FY27, up to 13 in FY28) but these are forward-looking g",
           "origin": "model",
-          "fingerprint": "311d75cca0bc",
-          "attempts": 21,
-          "at": "2026-11-23T16:42:17.514Z"
+          "fingerprint": "65dc0556f9d6",
+          "attempts": 22,
+          "at": "2026-11-30T17:33:01.709Z"
         },
         "gas-production|Q3 FY25": {
           "value": 4.97,
@@ -1762,14 +1762,15 @@
           "at": "2026-07-29T09:24:29.983Z"
         },
         "gas-production|Q2 FY26": {
-          "value": null,
+          "value": 4.91,
           "unit": "BCM",
-          "sourceTag": null,
-          "note": "Q2 FY26: Screener Insights table shows Natural Gas Production (Standalone) for Sep 2025 (Q2 FY26) as '-' (missing data). The Q2 FY26 concall summary discusses gas production trends and YoY degrowth but does not state the absolute BCM figure",
+          "sourceTag": "company-filing",
+          "note": "Q2 FY26 (Sep 2025): 4.91 BCM per Screener Insights structured table. Q1 FY27 (Jun 2026): The Screener table shows '-' (no data) for Jun 2025 (Q1 FY26) and Sep 2025 (Q2 FY26) columns, and no gas production figure is stated in the Q1 FY27 con",
           "origin": "model",
-          "fingerprint": "311d75cca0bc",
-          "attempts": 158,
-          "at": "2026-11-23T16:42:17.514Z"
+          "fingerprint": "65dc0556f9d6",
+          "attempts": 159,
+          "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+          "at": "2026-11-30T17:33:01.709Z"
         },
         "production-volume|Q1 FY27": {
           "value": null,
@@ -1777,29 +1778,29 @@
           "sourceTag": null,
           "note": "From Screener Insights row \"Crude Oil Production (Standalone)\" (Standalone data); latest value cited to Concall Transcript - 11 Nov 2025, page 2.",
           "origin": "insights",
-          "fingerprint": "311d75cca0bc",
-          "attempts": 151,
-          "at": "2026-11-26T17:48:58.018Z"
+          "fingerprint": "65dc0556f9d6",
+          "attempts": 152,
+          "at": "2026-11-30T17:32:53.383Z"
         },
         "gas-production|Q1 FY27": {
           "value": null,
           "unit": "BCM",
           "sourceTag": null,
-          "note": "Q2 FY26: Screener Insights table shows Natural Gas Production (Standalone) for Sep 2025 (Q2 FY26) as '-' (missing data). The Q2 FY26 concall summary discusses gas production trends and YoY degrowth but does not state the absolute BCM figure",
+          "note": "Q2 FY26 (Sep 2025): 4.91 BCM per Screener Insights structured table. Q1 FY27 (Jun 2026): The Screener table shows '-' (no data) for Jun 2025 (Q1 FY26) and Sep 2025 (Q2 FY26) columns, and no gas production figure is stated in the Q1 FY27 con",
           "origin": "model",
-          "fingerprint": "311d75cca0bc",
-          "attempts": 144,
-          "at": "2026-11-23T16:42:17.514Z"
+          "fingerprint": "65dc0556f9d6",
+          "attempts": 145,
+          "at": "2026-11-30T17:33:01.709Z"
         },
         "capex-vs-budget|Q1 FY27": {
           "value": null,
           "unit": "₹ cr",
           "sourceTag": null,
-          "note": "Q2 FY26: No capex spend vs budget figure stated. Q1 FY27: No capex spend vs budget figure stated. Q2 FY27: No capex spend vs budget figure stated. The excerpts discuss capex programs and amounts (e.g., INR 30,000-35,000 cr/year E&P capex, I",
+          "note": "Q2 FY26: No capex spend vs budget figure stated. Q1 FY27: No capex spend vs budget figure stated. Q2 FY27: No capex spend vs budget figure stated. The excerpts mention capex programs (e.g., INR 30,000-35,000 cr/year E&P capex, INR 40,000+ c",
           "origin": "model",
-          "fingerprint": "311d75cca0bc",
-          "attempts": 16,
-          "at": "2026-11-23T16:42:17.514Z"
+          "fingerprint": "65dc0556f9d6",
+          "attempts": 17,
+          "at": "2026-11-30T17:33:01.709Z"
         },
         "new-well-count|Q1 FY27": {
           "value": 4,
@@ -1818,29 +1819,29 @@
           "sourceTag": null,
           "note": "From Screener Insights row \"Crude Oil Production (Standalone)\" (Standalone data); latest value cited to Concall Transcript - 11 Nov 2025, page 2.",
           "origin": "insights",
-          "fingerprint": "311d75cca0bc",
-          "attempts": 26,
-          "at": "2026-11-26T17:48:58.018Z"
+          "fingerprint": "65dc0556f9d6",
+          "attempts": 27,
+          "at": "2026-11-30T17:32:53.383Z"
         },
         "gas-production|Q2 FY27": {
           "value": null,
           "unit": "BCM",
           "sourceTag": null,
-          "note": "Q2 FY26: Screener Insights table shows Natural Gas Production (Standalone) for Sep 2025 (Q2 FY26) as '-' (missing data). The Q2 FY26 concall summary discusses gas production trends and YoY degrowth but does not state the absolute BCM figure",
+          "note": "Q2 FY26 (Sep 2025): 4.91 BCM per Screener Insights structured table. Q1 FY27 (Jun 2026): The Screener table shows '-' (no data) for Jun 2025 (Q1 FY26) and Sep 2025 (Q2 FY26) columns, and no gas production figure is stated in the Q1 FY27 con",
           "origin": "model",
-          "fingerprint": "311d75cca0bc",
-          "attempts": 19,
-          "at": "2026-11-23T16:42:17.514Z"
+          "fingerprint": "65dc0556f9d6",
+          "attempts": 20,
+          "at": "2026-11-30T17:33:01.709Z"
         },
         "capex-vs-budget|Q2 FY27": {
           "value": null,
           "unit": "₹ cr",
           "sourceTag": null,
-          "note": "Q2 FY26: No capex spend vs budget figure stated. Q1 FY27: No capex spend vs budget figure stated. Q2 FY27: No capex spend vs budget figure stated. The excerpts discuss capex programs and amounts (e.g., INR 30,000-35,000 cr/year E&P capex, I",
+          "note": "Q2 FY26: No capex spend vs budget figure stated. Q1 FY27: No capex spend vs budget figure stated. Q2 FY27: No capex spend vs budget figure stated. The excerpts mention capex programs (e.g., INR 30,000-35,000 cr/year E&P capex, INR 40,000+ c",
           "origin": "model",
-          "fingerprint": "311d75cca0bc",
-          "attempts": 2,
-          "at": "2026-11-23T16:42:17.514Z"
+          "fingerprint": "65dc0556f9d6",
+          "attempts": 3,
+          "at": "2026-11-30T17:33:01.709Z"
         },
         "new-well-count|Q2 FY27": {
           "value": 13,
@@ -1854,7 +1855,7 @@
           "at": "2026-11-23T16:42:17.514Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.018Z"
+      "updatedAt": "2026-11-30T17:33:01.709Z"
     },
     "oil-india": {
       "cells": {
@@ -2025,8 +2026,8 @@
           "note": "From Screener Insights row \"Natural Gas Production\" (Standalone data); latest value cited to Concall Transcript - 17 Feb 2026, page 5.",
           "origin": "insights",
           "fingerprint": "7c6b3b7338aa",
-          "attempts": 163,
-          "at": "2026-11-26T17:48:58.030Z"
+          "attempts": 164,
+          "at": "2026-11-30T17:33:01.723Z"
         },
         "nrl-throughput|Q1 FY26": {
           "value": 799,
@@ -2180,7 +2181,7 @@
           "at": "2026-11-23T16:42:24.710Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.030Z"
+      "updatedAt": "2026-11-30T17:33:01.723Z"
     },
     "jindal-drilling": {
       "cells": {
@@ -2549,7 +2550,7 @@
           "at": "2026-11-23T16:42:28.356Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.059Z"
+      "updatedAt": "2026-11-30T17:33:01.745Z"
     },
     "lt": {
       "cells": {
@@ -2704,7 +2705,7 @@
           "at": "2026-11-05T13:38:03.888Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.091Z"
+      "updatedAt": "2026-11-30T17:33:01.783Z"
     },
     "ratnamani": {
       "cells": {
@@ -2822,7 +2823,7 @@
           "at": "2026-11-23T16:42:38.297Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.098Z"
+      "updatedAt": "2026-11-30T17:33:01.792Z"
     },
     "welspun-corp": {
       "cells": {
@@ -3293,7 +3294,7 @@
           "at": "2026-11-08T12:17:55.205Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.105Z"
+      "updatedAt": "2026-11-30T17:33:01.802Z"
     },
     "reliance": {
       "cells": {
@@ -3442,8 +3443,8 @@
           "note": "From Screener Insights row \"O2C Refinery Throughput\"; latest value cited to Presentation - 24 Apr 2026, page 53.",
           "origin": "insights",
           "fingerprint": "4ad2d49aeb43",
-          "attempts": 161,
-          "at": "2026-11-26T17:48:58.115Z"
+          "attempts": 162,
+          "at": "2026-11-30T17:33:01.815Z"
         },
         "throughput|Q4 FY26": {
           "value": 19.5,
@@ -3500,8 +3501,8 @@
           "note": "From Screener Insights row \"KG D6 Gas Production (RIL Share)\"; latest value cited to Presentation - 24 Apr 2026, page 67.",
           "origin": "insights",
           "fingerprint": "4ad2d49aeb43",
-          "attempts": 161,
-          "at": "2026-11-26T17:48:58.115Z"
+          "attempts": 162,
+          "at": "2026-11-30T17:33:01.815Z"
         },
         "kgd6-gas-production|Q4 FY26": {
           "value": 59.6,
@@ -3610,7 +3611,7 @@
           "at": "2026-11-09T17:05:57.765Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.118Z"
+      "updatedAt": "2026-11-30T17:33:01.818Z"
     },
     "iocl": {
       "cells": {
@@ -4316,7 +4317,7 @@
           "at": "2026-11-14T12:37:05.368Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.126Z"
+      "updatedAt": "2026-11-30T17:33:01.826Z"
     },
     "bpcl": {
       "cells": {
@@ -4412,21 +4413,21 @@
           "value": null,
           "unit": "₹/l",
           "sourceTag": null,
-          "note": "Marketing margin in ₹/l not explicitly stated in any of the excerpts. Q1 FY26 concall mentions 'adverse marketing margins' and a ₹7.5/l retail price revision to mitigate losses, but does not report the actual margin level. Q4 FY26 concall s",
+          "note": "Marketing margin in ₹/l not stated in any excerpt. Q1 FY26 concall mentions 'adverse marketing margins' and ₹7.5/l retail price revision but does not quantify the margin itself. Q4 FY26 concall states 'no fuel shortages' and market share ta",
           "origin": "model",
-          "fingerprint": "0867ea924ee4",
-          "attempts": 20,
-          "at": "2026-11-23T16:42:48.212Z"
+          "fingerprint": "ff68db45b37d",
+          "attempts": 21,
+          "at": "2026-11-30T17:33:06.692Z"
         },
         "marketing-margin|Q1 FY27": {
           "value": null,
           "unit": "₹/l",
           "sourceTag": null,
-          "note": "Marketing margin in ₹/l not explicitly stated in any of the excerpts. Q1 FY26 concall mentions 'adverse marketing margins' and a ₹7.5/l retail price revision to mitigate losses, but does not report the actual margin level. Q4 FY26 concall s",
+          "note": "Marketing margin in ₹/l not stated in any excerpt. Q1 FY26 concall mentions 'adverse marketing margins' and ₹7.5/l retail price revision but does not quantify the margin itself. Q4 FY26 concall states 'no fuel shortages' and market share ta",
           "origin": "model",
-          "fingerprint": "0867ea924ee4",
-          "attempts": 20,
-          "at": "2026-11-23T16:42:48.212Z"
+          "fingerprint": "ff68db45b37d",
+          "attempts": 21,
+          "at": "2026-11-30T17:33:06.692Z"
         },
         "throughput|Q3 FY25": {
           "value": 9.54,
@@ -4633,19 +4634,19 @@
           "sourceTag": null,
           "note": "From Screener Insights row \"Gross Refining Margin (GRM)\"; latest value cited to Concall Transcript - 14 Aug 2025, page 3.",
           "origin": "insights",
-          "fingerprint": "0867ea924ee4",
-          "attempts": 101,
-          "at": "2026-11-26T17:48:58.132Z"
+          "fingerprint": "ff68db45b37d",
+          "attempts": 102,
+          "at": "2026-11-30T17:33:01.833Z"
         },
         "marketing-margin|Q4 FY26": {
           "value": null,
           "unit": "₹/l",
           "sourceTag": null,
-          "note": "Marketing margin in ₹/l not explicitly stated in any of the excerpts. Q1 FY26 concall mentions 'adverse marketing margins' and a ₹7.5/l retail price revision to mitigate losses, but does not report the actual margin level. Q4 FY26 concall s",
+          "note": "Marketing margin in ₹/l not stated in any excerpt. Q1 FY26 concall mentions 'adverse marketing margins' and ₹7.5/l retail price revision but does not quantify the margin itself. Q4 FY26 concall states 'no fuel shortages' and market share ta",
           "origin": "model",
-          "fingerprint": "0867ea924ee4",
-          "attempts": 11,
-          "at": "2026-11-23T16:42:48.212Z"
+          "fingerprint": "ff68db45b37d",
+          "attempts": 12,
+          "at": "2026-11-30T17:33:06.692Z"
         },
         "throughput|Q4 FY26": {
           "value": null,
@@ -4653,9 +4654,9 @@
           "sourceTag": null,
           "note": "From Screener Insights row \"Refinery Crude Throughput\"; latest value cited to Concall Transcript - 14 Aug 2025, page 3.",
           "origin": "insights",
-          "fingerprint": "0867ea924ee4",
-          "attempts": 101,
-          "at": "2026-11-26T17:48:58.132Z"
+          "fingerprint": "ff68db45b37d",
+          "attempts": 102,
+          "at": "2026-11-30T17:33:01.833Z"
         },
         "market-sales|Q4 FY26": {
           "value": null,
@@ -4663,9 +4664,9 @@
           "sourceTag": null,
           "note": "From Screener Insights row \"Market Sales\"; latest value cited to Concall Transcript - 14 Aug 2025, page 3.",
           "origin": "insights",
-          "fingerprint": "0867ea924ee4",
-          "attempts": 101,
-          "at": "2026-11-26T17:48:58.132Z"
+          "fingerprint": "ff68db45b37d",
+          "attempts": 102,
+          "at": "2026-11-30T17:33:01.833Z"
         },
         "refinery-utilisation|Q4 FY26": {
           "value": 116,
@@ -4679,57 +4680,81 @@
           "at": "2026-09-21T11:24:04.165Z"
         },
         "grm|Q2 FY27": {
-          "value": null,
+          "value": 14,
           "unit": "$/barrel",
-          "sourceTag": null,
+          "sourceTag": "company-filing",
           "note": "From Screener Insights row \"Gross Refining Margin (GRM)\"; latest value cited to Concall Transcript - 14 Aug 2025, page 3.",
           "origin": "insights",
-          "fingerprint": "0867ea924ee4",
-          "attempts": 49,
-          "at": "2026-11-26T17:48:58.132Z"
+          "citation": {
+            "doc": "Concall Transcript - 26 Oct 2026",
+            "quote": "after adjusting SAED, the GRM was around $14 per barrel",
+            "page": 1
+          },
+          "fingerprint": "ff68db45b37d",
+          "attempts": 50,
+          "model": null,
+          "at": "2026-11-30T17:33:01.833Z"
         },
         "throughput|Q2 FY27": {
-          "value": null,
+          "value": 10.4,
           "unit": "MMT",
-          "sourceTag": null,
+          "sourceTag": "company-filing",
           "note": "From Screener Insights row \"Refinery Crude Throughput\"; latest value cited to Concall Transcript - 14 Aug 2025, page 3.",
           "origin": "insights",
-          "fingerprint": "0867ea924ee4",
-          "attempts": 49,
-          "at": "2026-11-26T17:48:58.132Z"
+          "citation": {
+            "doc": "Concall Transcript - 26 Oct 2026",
+            "quote": "We achieved a throughput of 10.4 million metric tons in Q2",
+            "page": 1
+          },
+          "fingerprint": "ff68db45b37d",
+          "attempts": 50,
+          "model": null,
+          "at": "2026-11-30T17:33:01.833Z"
         },
         "market-sales|Q2 FY27": {
-          "value": null,
+          "value": 13.47,
           "unit": "MMT",
-          "sourceTag": null,
+          "sourceTag": "company-filing",
           "note": "From Screener Insights row \"Market Sales\"; latest value cited to Concall Transcript - 14 Aug 2025, page 3.",
           "origin": "insights",
-          "fingerprint": "0867ea924ee4",
-          "attempts": 49,
-          "at": "2026-11-26T17:48:58.132Z"
+          "citation": {
+            "doc": "Concall Transcript - 26 Oct 2026",
+            "quote": "our domestic sales volume stood at 13.47 million metric tons in Q2",
+            "page": 1
+          },
+          "fingerprint": "ff68db45b37d",
+          "attempts": 50,
+          "model": null,
+          "at": "2026-11-30T17:33:01.833Z"
         },
         "refinery-utilisation|Q2 FY27": {
-          "value": null,
+          "value": 117,
           "unit": "%",
-          "sourceTag": null,
+          "sourceTag": "company-filing",
           "note": "From Screener Insights row \"Refinery Capacity Utilization\"; latest value cited to Concall Transcript - 14 Aug 2025, page 3.",
           "origin": "insights",
-          "fingerprint": "0867ea924ee4",
-          "attempts": 49,
-          "at": "2026-11-26T17:48:58.132Z"
+          "citation": {
+            "doc": "Concall Transcript - 26 Oct 2026",
+            "quote": "We achieved a throughput of 10.4 million metric tons in Q2 with overall capacity utilization at 117%.",
+            "page": 1
+          },
+          "fingerprint": "ff68db45b37d",
+          "attempts": 50,
+          "model": null,
+          "at": "2026-11-30T17:33:01.833Z"
         },
         "marketing-margin|Q2 FY27": {
           "value": null,
           "unit": "₹/l",
           "sourceTag": null,
-          "note": "Marketing margin in ₹/l not explicitly stated in any of the excerpts. Q1 FY26 concall mentions 'adverse marketing margins' and a ₹7.5/l retail price revision to mitigate losses, but does not report the actual margin level. Q4 FY26 concall s",
+          "note": "Marketing margin in ₹/l not stated in any excerpt. Q1 FY26 concall mentions 'adverse marketing margins' and ₹7.5/l retail price revision but does not quantify the margin itself. Q4 FY26 concall states 'no fuel shortages' and market share ta",
           "origin": "model",
-          "fingerprint": "0867ea924ee4",
-          "attempts": 5,
-          "at": "2026-11-23T16:42:48.212Z"
+          "fingerprint": "ff68db45b37d",
+          "attempts": 6,
+          "at": "2026-11-30T17:33:06.692Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.132Z"
+      "updatedAt": "2026-11-30T17:33:06.692Z"
     },
     "hpcl": {
       "cells": {
@@ -4767,11 +4792,11 @@
           "value": null,
           "unit": "$/bbl",
           "sourceTag": null,
-          "note": "Q3 FY26: not stated in excerpts. Q4 FY26: not stated in excerpts (Q3 FY26 AI summary mentions $8.85/bbl reported GRM with contamination impact, but that is Q3 not Q4). Q1 FY27: not stated in excerpts. Q2 FY27: AI summary states 'Refinery GR",
+          "note": "Q3 FY26: 8.85 $/bbl reported in concall transcript (Q3 FY26 call, page 3-4). Management stated this was after absorbing B-80 contaminated crude impact; without it GRM would have been 10.24 $/bbl. Q4 FY26: No GRM figure stated in excerpts. Q",
           "origin": "model",
-          "fingerprint": "66f20ca147b7",
-          "attempts": 25,
-          "at": "2026-11-12T14:08:48.912Z"
+          "fingerprint": "df1bfe07ffa2",
+          "attempts": 26,
+          "at": "2026-11-30T17:33:15.942Z"
         },
         "marketing-margin|Q2 FY26": {
           "value": null,
@@ -4787,31 +4812,31 @@
           "value": null,
           "unit": "₹/l",
           "sourceTag": null,
-          "note": "Q3 FY26: not stated in excerpts. Q4 FY26: not stated in excerpts. Q1 FY27: not stated in excerpts (only qualitative commentary on LPG under-recovery per cylinder, not marketing margin per liter). Q2 FY27: not stated in excerpts (only qualit",
+          "note": "Q3 FY26: No marketing margin per litre stated. Q4 FY26: No marketing margin per litre stated. Q1 FY27: No marketing margin per litre stated. Management discussed LPG under-recovery (INR 510/cylinder average in Q1, INR 680/cylinder in June, ",
           "origin": "model",
-          "fingerprint": "66f20ca147b7",
-          "attempts": 25,
-          "at": "2026-11-12T14:08:48.912Z"
+          "fingerprint": "df1bfe07ffa2",
+          "attempts": 26,
+          "at": "2026-11-30T17:33:15.942Z"
         },
         "marketing-margin|Q4 FY26": {
           "value": null,
           "unit": "₹/l",
           "sourceTag": null,
-          "note": "Q3 FY26: not stated in excerpts. Q4 FY26: not stated in excerpts. Q1 FY27: not stated in excerpts (only qualitative commentary on LPG under-recovery per cylinder, not marketing margin per liter). Q2 FY27: not stated in excerpts (only qualit",
+          "note": "Q3 FY26: No marketing margin per litre stated. Q4 FY26: No marketing margin per litre stated. Q1 FY27: No marketing margin per litre stated. Management discussed LPG under-recovery (INR 510/cylinder average in Q1, INR 680/cylinder in June, ",
           "origin": "model",
-          "fingerprint": "66f20ca147b7",
-          "attempts": 25,
-          "at": "2026-11-12T14:08:48.912Z"
+          "fingerprint": "df1bfe07ffa2",
+          "attempts": 26,
+          "at": "2026-11-30T17:33:15.942Z"
         },
         "marketing-margin|Q1 FY27": {
           "value": null,
           "unit": "₹/l",
           "sourceTag": null,
-          "note": "Q3 FY26: not stated in excerpts. Q4 FY26: not stated in excerpts. Q1 FY27: not stated in excerpts (only qualitative commentary on LPG under-recovery per cylinder, not marketing margin per liter). Q2 FY27: not stated in excerpts (only qualit",
+          "note": "Q3 FY26: No marketing margin per litre stated. Q4 FY26: No marketing margin per litre stated. Q1 FY27: No marketing margin per litre stated. Management discussed LPG under-recovery (INR 510/cylinder average in Q1, INR 680/cylinder in June, ",
           "origin": "model",
-          "fingerprint": "66f20ca147b7",
-          "attempts": 25,
-          "at": "2026-11-12T14:08:48.912Z"
+          "fingerprint": "df1bfe07ffa2",
+          "attempts": 26,
+          "at": "2026-11-30T17:33:15.942Z"
         },
         "throughput|Q2 FY26": {
           "value": 6.57,
@@ -4904,9 +4929,9 @@
           "sourceTag": null,
           "note": "From Screener Insights row \"Refining Capacity Utilization\" (Standalone data); latest value cited to Presentation - 21 Jan 2026, page 21.",
           "origin": "insights",
-          "fingerprint": "66f20ca147b7",
-          "attempts": 165,
-          "at": "2026-11-26T17:48:58.142Z"
+          "fingerprint": "df1bfe07ffa2",
+          "attempts": 166,
+          "at": "2026-11-30T17:33:06.712Z"
         },
         "refinery-utilisation|Q1 FY27": {
           "value": null,
@@ -4914,9 +4939,9 @@
           "sourceTag": null,
           "note": "From Screener Insights row \"Refining Capacity Utilization\" (Standalone data); latest value cited to Presentation - 21 Jan 2026, page 21.",
           "origin": "insights",
-          "fingerprint": "66f20ca147b7",
-          "attempts": 165,
-          "at": "2026-11-26T17:48:58.142Z"
+          "fingerprint": "df1bfe07ffa2",
+          "attempts": 166,
+          "at": "2026-11-30T17:33:06.712Z"
         },
         "throughput|Q2 FY27": {
           "value": null,
@@ -4924,9 +4949,9 @@
           "sourceTag": null,
           "note": "From Screener Insights row \"Refining Throughput (HPCL Standalone)\" (Standalone data); latest value cited to Presentation - 21 Jan 2026, page 21.",
           "origin": "insights",
-          "fingerprint": "66f20ca147b7",
-          "attempts": 36,
-          "at": "2026-11-26T17:48:58.142Z"
+          "fingerprint": "df1bfe07ffa2",
+          "attempts": 37,
+          "at": "2026-11-30T17:33:06.712Z"
         },
         "refinery-utilisation|Q2 FY27": {
           "value": null,
@@ -4934,9 +4959,9 @@
           "sourceTag": null,
           "note": "From Screener Insights row \"Refining Capacity Utilization\" (Standalone data); latest value cited to Presentation - 21 Jan 2026, page 21.",
           "origin": "insights",
-          "fingerprint": "66f20ca147b7",
-          "attempts": 36,
-          "at": "2026-11-26T17:48:58.142Z"
+          "fingerprint": "df1bfe07ffa2",
+          "attempts": 37,
+          "at": "2026-11-30T17:33:06.712Z"
         },
         "grm|Q2 FY27": {
           "value": 32.15,
@@ -4953,14 +4978,14 @@
           "value": null,
           "unit": "₹/l",
           "sourceTag": null,
-          "note": "Q3 FY26: not stated in excerpts. Q4 FY26: not stated in excerpts. Q1 FY27: not stated in excerpts (only qualitative commentary on LPG under-recovery per cylinder, not marketing margin per liter). Q2 FY27: not stated in excerpts (only qualit",
+          "note": "Q3 FY26: No marketing margin per litre stated. Q4 FY26: No marketing margin per litre stated. Q1 FY27: No marketing margin per litre stated. Management discussed LPG under-recovery (INR 510/cylinder average in Q1, INR 680/cylinder in June, ",
           "origin": "model",
-          "fingerprint": "66f20ca147b7",
-          "attempts": 6,
-          "at": "2026-11-12T14:08:48.912Z"
+          "fingerprint": "df1bfe07ffa2",
+          "attempts": 7,
+          "at": "2026-11-30T17:33:15.942Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.142Z"
+      "updatedAt": "2026-11-30T17:33:15.942Z"
     },
     "gail": {
       "cells": {
@@ -5026,21 +5051,21 @@
           "value": null,
           "unit": "$/t",
           "sourceTag": null,
-          "note": "Petchem margin not disclosed in any of the excerpts. The documents report polymer production volumes (177 TMT Q1 FY26, 220 TMT Q2 FY26, 219 TMT Q3 FY26, 51 TMT Q1 FY27) and segment losses (Q1 FY27: ₹130 crores loss mentioned), but no margin",
+          "note": "Petchem margin in $/t not stated in any of the excerpts. The Q1 FY26 concall mentions polymer segment incurred a loss of Rs 130 crores for the quarter but does not provide a per-tonne margin. Q2 FY26 and Q3 FY26 concalls do not mention petc",
           "origin": "model",
-          "fingerprint": "ceadf7e2153e",
-          "attempts": 33,
-          "at": "2026-11-26T15:55:56.408Z"
+          "fingerprint": "4a21bc5a0b10",
+          "attempts": 34,
+          "at": "2026-11-30T17:33:20.182Z"
         },
         "petchem-margin|Q3 FY26": {
           "value": null,
           "unit": "$/t",
           "sourceTag": null,
-          "note": "Petchem margin not disclosed in any of the excerpts. The documents report polymer production volumes (177 TMT Q1 FY26, 220 TMT Q2 FY26, 219 TMT Q3 FY26, 51 TMT Q1 FY27) and segment losses (Q1 FY27: ₹130 crores loss mentioned), but no margin",
+          "note": "Petchem margin in $/t not stated in any of the excerpts. The Q1 FY26 concall mentions polymer segment incurred a loss of Rs 130 crores for the quarter but does not provide a per-tonne margin. Q2 FY26 and Q3 FY26 concalls do not mention petc",
           "origin": "model",
-          "fingerprint": "ceadf7e2153e",
-          "attempts": 33,
-          "at": "2026-11-26T15:55:56.408Z"
+          "fingerprint": "4a21bc5a0b10",
+          "attempts": 34,
+          "at": "2026-11-30T17:33:20.182Z"
         },
         "petchem-margin|Q4 FY26": {
           "value": null,
@@ -5056,11 +5081,11 @@
           "value": null,
           "unit": "$/t",
           "sourceTag": null,
-          "note": "Petchem margin not disclosed in any of the excerpts. The documents report polymer production volumes (177 TMT Q1 FY26, 220 TMT Q2 FY26, 219 TMT Q3 FY26, 51 TMT Q1 FY27) and segment losses (Q1 FY27: ₹130 crores loss mentioned), but no margin",
+          "note": "Petchem margin in $/t not stated in any of the excerpts. The Q1 FY26 concall mentions polymer segment incurred a loss of Rs 130 crores for the quarter but does not provide a per-tonne margin. Q2 FY26 and Q3 FY26 concalls do not mention petc",
           "origin": "model",
-          "fingerprint": "ceadf7e2153e",
-          "attempts": 24,
-          "at": "2026-11-26T15:55:56.408Z"
+          "fingerprint": "4a21bc5a0b10",
+          "attempts": 25,
+          "at": "2026-11-30T17:33:20.182Z"
         },
         "gas-transmission-volume|Q4 FY25": {
           "value": 123.65,
@@ -5108,11 +5133,11 @@
           "value": null,
           "unit": "$/t",
           "sourceTag": null,
-          "note": "Petchem margin not disclosed in any of the excerpts. The documents report polymer production volumes (177 TMT Q1 FY26, 220 TMT Q2 FY26, 219 TMT Q3 FY26, 51 TMT Q1 FY27) and segment losses (Q1 FY27: ₹130 crores loss mentioned), but no margin",
+          "note": "Petchem margin in $/t not stated in any of the excerpts. The Q1 FY26 concall mentions polymer segment incurred a loss of Rs 130 crores for the quarter but does not provide a per-tonne margin. Q2 FY26 and Q3 FY26 concalls do not mention petc",
           "origin": "model",
-          "fingerprint": "ceadf7e2153e",
-          "attempts": 29,
-          "at": "2026-11-26T15:55:56.408Z"
+          "fingerprint": "4a21bc5a0b10",
+          "attempts": 30,
+          "at": "2026-11-30T17:33:20.182Z"
         },
         "gas-marketing-volume|Q4 FY25": {
           "value": 99.99,
@@ -5439,7 +5464,7 @@
           "at": "2026-10-09T12:14:48.854Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.153Z"
+      "updatedAt": "2026-11-30T17:33:20.182Z"
     },
     "mahanagar-gas": {
       "cells": {
@@ -5983,7 +6008,7 @@
           "at": "2026-11-08T14:05:03.672Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.175Z"
+      "updatedAt": "2026-11-30T17:33:20.211Z"
     },
     "gujarat-gas": {
       "cells": {
@@ -5991,21 +6016,21 @@
           "value": null,
           "unit": "% yoy",
           "sourceTag": null,
-          "note": "Q2 FY26: no data found. Q3 FY26: no data found. Q4 FY26: no data found. Q1 FY27: management stated 'CNG volume of 3.76 mmscmd during this quarter compared to 3.33 mmscmd in the previous year same quarter, registering a growth of 13%'. For t",
+          "note": "Q2 FY26: no data in excerpts. Q3 FY26: no data in excerpts. Q4 FY26: no data in excerpts. Q1 FY27: management stated CNG volume of 3.76 mmscmd vs 3.33 mmscmd previous year same quarter = 13% growth; PNG domestic 0.7 vs 0.69 mmscmd (1.4% gro",
           "origin": "model",
-          "fingerprint": "60772725ad9f",
-          "attempts": 14,
-          "at": "2026-11-07T12:06:15.348Z"
+          "fingerprint": "5799314d7cbe",
+          "attempts": 15,
+          "at": "2026-11-30T17:33:31.572Z"
         },
         "cng-png-volume-growth|Q3 FY26": {
           "value": null,
           "unit": "% yoy",
           "sourceTag": null,
-          "note": "Q2 FY26: no data found. Q3 FY26: no data found. Q4 FY26: no data found. Q1 FY27: management stated 'CNG volume of 3.76 mmscmd during this quarter compared to 3.33 mmscmd in the previous year same quarter, registering a growth of 13%'. For t",
+          "note": "Q2 FY26: no data in excerpts. Q3 FY26: no data in excerpts. Q4 FY26: no data in excerpts. Q1 FY27: management stated CNG volume of 3.76 mmscmd vs 3.33 mmscmd previous year same quarter = 13% growth; PNG domestic 0.7 vs 0.69 mmscmd (1.4% gro",
           "origin": "model",
-          "fingerprint": "60772725ad9f",
-          "attempts": 14,
-          "at": "2026-11-07T12:06:15.348Z"
+          "fingerprint": "5799314d7cbe",
+          "attempts": 15,
+          "at": "2026-11-30T17:33:31.572Z"
         },
         "cng-png-volume-growth|Q4 FY26": {
           "value": 12,
@@ -6044,21 +6069,22 @@
           "value": null,
           "unit": "₹/scm",
           "sourceTag": null,
-          "note": "Q2 FY26: no EBITDA/scm figure stated. Q3 FY26: no EBITDA/scm figure stated. Q4 FY26: no EBITDA/scm figure stated. Q1 FY27: no EBITDA/scm figure stated. The Q2 FY27 investor presentation (page 7) shows segmental EBITDA for CGD with '5.95 per",
+          "note": "Q2 FY26: no data in excerpts. Q3 FY26: no data in excerpts. Q4 FY26: Investor PPT Q2 FY27 page 7 shows segmental highlights with CGD EBITDA margin per scm = 4.70 for Q2FY27 and 5.95 for Q2FY26. This is a comparison chart, so Q2 FY26 (Sep 20",
           "origin": "model",
-          "fingerprint": "60772725ad9f",
-          "attempts": 14,
-          "at": "2026-11-07T12:06:15.348Z"
+          "fingerprint": "5799314d7cbe",
+          "attempts": 15,
+          "at": "2026-11-30T17:33:31.572Z"
         },
         "ebitda-per-scm|Q4 FY26": {
-          "value": null,
+          "value": 4.7,
           "unit": "₹/scm",
-          "sourceTag": null,
-          "note": "Q2 FY26: no EBITDA/scm figure stated. Q3 FY26: no EBITDA/scm figure stated. Q4 FY26: no EBITDA/scm figure stated. Q1 FY27: no EBITDA/scm figure stated. The Q2 FY27 investor presentation (page 7) shows segmental EBITDA for CGD with '5.95 per",
+          "sourceTag": "company-filing",
+          "note": "Q2 FY26: no data in excerpts. Q3 FY26: no data in excerpts. Q4 FY26: Investor PPT Q2 FY27 page 7 shows segmental highlights with CGD EBITDA margin per scm = 4.70 for Q2FY27 and 5.95 for Q2FY26. This is a comparison chart, so Q2 FY26 (Sep 20",
           "origin": "model",
-          "fingerprint": "60772725ad9f",
-          "attempts": 14,
-          "at": "2026-11-07T12:06:15.348Z"
+          "fingerprint": "5799314d7cbe",
+          "attempts": 15,
+          "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+          "at": "2026-11-30T17:33:31.572Z"
         },
         "ebitda-per-scm|Q1 FY27": {
           "value": 4.7,
@@ -6093,7 +6119,7 @@
           "at": "2026-08-12T08:23:26.500Z"
         }
       },
-      "updatedAt": "2026-11-07T12:06:15.348Z"
+      "updatedAt": "2026-11-30T17:33:31.572Z"
     },
     "aegis-logistics": {
       "cells": {
@@ -6356,8 +6382,8 @@
           "note": "From Screener Insights row \"LPG Throughput Capacity\"; latest value cited to Presentation - 30 May 2026, page 23.",
           "origin": "insights",
           "fingerprint": "2aa98ef2b5be",
-          "attempts": 165,
-          "at": "2026-11-26T17:48:58.193Z"
+          "attempts": 166,
+          "at": "2026-11-30T17:33:31.583Z"
         },
         "lpg-throughput-capacity|Q4 FY26": {
           "value": 19600,
@@ -6504,8 +6530,8 @@
           "note": "From Screener Insights row \"LPG Throughput Capacity\"; latest value cited to Presentation - 30 May 2026, page 23.",
           "origin": "insights",
           "fingerprint": "2aa98ef2b5be",
-          "attempts": 19,
-          "at": "2026-11-26T17:48:58.193Z"
+          "attempts": 20,
+          "at": "2026-11-30T17:33:31.583Z"
         },
         "terminal-utilisation|Q2 FY27": {
           "value": null,
@@ -6518,7 +6544,7 @@
           "at": "2026-11-23T16:42:51.611Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.193Z"
+      "updatedAt": "2026-11-30T17:33:31.583Z"
     },
     "aegis-vopak": {
       "cells": {
@@ -6679,7 +6705,7 @@
           "at": "2026-11-12T14:08:53.651Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.202Z"
+      "updatedAt": "2026-11-30T17:33:31.592Z"
     },
     "supreme-petrochem": {
       "cells": {
@@ -6881,11 +6907,11 @@
           "note": "From Screener Insights row \"Capacity Utilization\" (Standalone data); latest value cited to Concall Transcript - 26 Jan 2026, page 5.",
           "origin": "insights",
           "fingerprint": "b9b802818969",
-          "attempts": 35,
-          "at": "2026-11-26T17:48:58.210Z"
+          "attempts": 36,
+          "at": "2026-11-30T17:33:31.600Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.210Z"
+      "updatedAt": "2026-11-30T17:33:31.600Z"
     },
     "castrol-india": {
       "cells": {
@@ -6974,11 +7000,11 @@
           "note": "From Screener Insights row \"Volume Growth YoY\"; latest value cited to Concall Transcript - 04 May 2026, page 6.",
           "origin": "insights",
           "fingerprint": "21cc5fc3b4d9",
-          "attempts": 43,
-          "at": "2026-11-26T17:48:58.219Z"
+          "attempts": 44,
+          "at": "2026-11-30T17:33:31.609Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.219Z"
+      "updatedAt": "2026-11-30T17:33:31.609Z"
     },
     "gandhar-oil": {
       "cells": {
@@ -7295,8 +7321,8 @@
           "note": "From Screener Insights row \"PHPO Sales Volume\"; latest value cited to Presentation - 23 Jan 2026, page 23.",
           "origin": "insights",
           "fingerprint": "0184022dee1e",
-          "attempts": 30,
-          "at": "2026-11-26T17:48:58.226Z"
+          "attempts": 31,
+          "at": "2026-11-30T17:33:31.625Z"
         },
         "mfg-gross-spread|Q2 FY27": {
           "value": 29128,
@@ -7321,8 +7347,8 @@
           "note": "From Screener Insights row \"Lubricants Sales Volume\"; latest value cited to Presentation - 23 Jan 2026, page 23.",
           "origin": "insights",
           "fingerprint": "0184022dee1e",
-          "attempts": 30,
-          "at": "2026-11-26T17:48:58.226Z"
+          "attempts": 31,
+          "at": "2026-11-30T17:33:31.625Z"
         },
         "mfg-volume|Q2 FY27": {
           "value": null,
@@ -7331,11 +7357,11 @@
           "note": "From Screener Insights row \"Total Sales Manufacturing Volume\"; latest value cited to Presentation - 23 Jan 2026, page 23.",
           "origin": "insights",
           "fingerprint": "0184022dee1e",
-          "attempts": 30,
-          "at": "2026-11-26T17:48:58.226Z"
+          "attempts": 31,
+          "at": "2026-11-30T17:33:31.625Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.226Z"
+      "updatedAt": "2026-11-30T17:33:31.625Z"
     },
     "linde-india": {
       "cells": {
@@ -7398,31 +7424,31 @@
           "value": null,
           "unit": "% yoy",
           "sourceTag": null,
-          "note": "No POL/LPG/LNG cargo throughput YoY growth data found in any of the excerpts for Q2 FY26, Q3 FY26, Q4 FY26, or Q1 FY27. The excerpts discuss various cargo types (containers, coal, fertilizers, iron ore) but do not provide specific YoY growt",
+          "note": "No POL/LPG/LNG cargo throughput YoY growth data found in any of the excerpts for Q2 FY26, Q3 FY26, Q4 FY26, or Q1 FY27. The excerpts discuss various cargo types (containers, coal, fertilizers, liquid) but do not provide specific YoY growth ",
           "origin": "model",
-          "fingerprint": "8d5976fdaad9",
-          "attempts": 60,
-          "at": "2026-11-04T13:29:44.436Z"
+          "fingerprint": "bde9b6071bbf",
+          "attempts": 61,
+          "at": "2026-11-30T17:33:35.150Z"
         },
         "pol-lpg-lng-throughput|Q3 FY26": {
           "value": null,
           "unit": "% yoy",
           "sourceTag": null,
-          "note": "No POL/LPG/LNG cargo throughput YoY growth data found in any of the excerpts for Q2 FY26, Q3 FY26, Q4 FY26, or Q1 FY27. The excerpts discuss various cargo types (containers, coal, fertilizers, iron ore) but do not provide specific YoY growt",
+          "note": "No POL/LPG/LNG cargo throughput YoY growth data found in any of the excerpts for Q2 FY26, Q3 FY26, Q4 FY26, or Q1 FY27. The excerpts discuss various cargo types (containers, coal, fertilizers, liquid) but do not provide specific YoY growth ",
           "origin": "model",
-          "fingerprint": "8d5976fdaad9",
-          "attempts": 60,
-          "at": "2026-11-04T13:29:44.436Z"
+          "fingerprint": "bde9b6071bbf",
+          "attempts": 61,
+          "at": "2026-11-30T17:33:35.150Z"
         },
         "pol-lpg-lng-throughput|Q4 FY26": {
           "value": null,
           "unit": "% yoy",
           "sourceTag": null,
-          "note": "No POL/LPG/LNG cargo throughput YoY growth data found in any of the excerpts for Q2 FY26, Q3 FY26, Q4 FY26, or Q1 FY27. The excerpts discuss various cargo types (containers, coal, fertilizers, iron ore) but do not provide specific YoY growt",
+          "note": "No POL/LPG/LNG cargo throughput YoY growth data found in any of the excerpts for Q2 FY26, Q3 FY26, Q4 FY26, or Q1 FY27. The excerpts discuss various cargo types (containers, coal, fertilizers, liquid) but do not provide specific YoY growth ",
           "origin": "model",
-          "fingerprint": "8d5976fdaad9",
-          "attempts": 60,
-          "at": "2026-11-04T13:29:44.436Z"
+          "fingerprint": "bde9b6071bbf",
+          "attempts": 61,
+          "at": "2026-11-30T17:33:35.150Z"
         },
         "total-cargo-volume|Q4 FY25": {
           "value": 117.9,
@@ -7512,14 +7538,14 @@
           "value": null,
           "unit": "% yoy",
           "sourceTag": null,
-          "note": "No POL/LPG/LNG cargo throughput YoY growth data found in any of the excerpts for Q2 FY26, Q3 FY26, Q4 FY26, or Q1 FY27. The excerpts discuss various cargo types (containers, coal, fertilizers, iron ore) but do not provide specific YoY growt",
+          "note": "No POL/LPG/LNG cargo throughput YoY growth data found in any of the excerpts for Q2 FY26, Q3 FY26, Q4 FY26, or Q1 FY27. The excerpts discuss various cargo types (containers, coal, fertilizers, liquid) but do not provide specific YoY growth ",
           "origin": "model",
-          "fingerprint": "8d5976fdaad9",
-          "attempts": 17,
-          "at": "2026-11-04T13:29:44.436Z"
+          "fingerprint": "bde9b6071bbf",
+          "attempts": 18,
+          "at": "2026-11-30T17:33:35.150Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.238Z"
+      "updatedAt": "2026-11-30T17:33:35.150Z"
     },
     "ge-shipping": {
       "cells": {
@@ -8226,7 +8252,7 @@
           "at": "2026-11-16T14:08:06.262Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.250Z"
+      "updatedAt": "2026-11-30T17:33:35.164Z"
     },
     "shipping-corp": {
       "cells": {
@@ -8343,7 +8369,7 @@
           "at": "2026-11-13T13:32:14.677Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.259Z"
+      "updatedAt": "2026-11-30T17:33:35.175Z"
     },
     "thermax": {
       "cells": {
@@ -8438,7 +8464,7 @@
           "at": "2026-07-29T09:25:17.274Z"
         }
       },
-      "updatedAt": "2026-11-26T17:48:58.267Z"
+      "updatedAt": "2026-11-30T17:33:35.184Z"
     },
     "asian-energy": {
       "cells": {

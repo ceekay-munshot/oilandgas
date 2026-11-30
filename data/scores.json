@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "Cycle scores",
   "generatedBy": "pipeline/rescore.mjs",
-  "generatedAt": "2026-11-26T17:49:18.622Z",
+  "generatedAt": "2026-11-30T17:33:55.148Z",
   "note": "Bucket scores are the mean momentum of every flagged KPI in the group, 0-100 with 50 neutral. The previous quarter is the same calculation on a series one quarter shorter, so the change arrow is a measurement, not a memory. A group with nothing flagged scores null.",
   "sourceTag": "derived",
   "scoringVersion": 2,
@@ -122,24 +122,38 @@
       ]
     },
     "coincident": {
-      "score": 42,
+      "score": 38,
       "prev": -18,
-      "delta": 52,
+      "delta": 47,
       "deltaBasis": "kpi-only",
-      "level": "strong-positive",
+      "level": "positive",
       "direction": "rising",
-      "kpisScored": 18,
+      "kpisScored": 21,
       "kpisTotal": 40,
-      "kpisBeyondBrief": 18,
+      "kpisBeyondBrief": 19,
       "tonesScored": 15,
-      "companiesScored": 11,
-      "staleKpis": 12,
+      "companiesScored": 13,
+      "staleKpis": 9,
       "oneOffKpis": 2,
       "unknownKpis": 0,
-      "lowCoverage": true,
+      "lowCoverage": false,
       "weakestTag": "derived",
       "reducedConfidence": true,
       "signals": [
+        {
+          "kind": "kpi",
+          "companyId": "bpcl",
+          "company": "BPCL",
+          "label": "GRM",
+          "flag": "inflecting-down"
+        },
+        {
+          "kind": "kpi",
+          "companyId": "bpcl",
+          "company": "BPCL",
+          "label": "Throughput",
+          "flag": "inflecting-up"
+        },
         {
           "kind": "kpi",
           "companyId": "gail",
@@ -312,7 +326,7 @@
     }
   },
   "divergence": {
-    "value": 22,
+    "value": 26,
     "leadingSign": 1,
     "coincidentSign": 1,
     "signsDiffer": false
@@ -321,7 +335,7 @@
     null,
     null,
     -11,
-    29
+    34
   ],
   "stage": {
     "stageId": "mid-upcycle",
@@ -330,7 +344,7 @@
     "ruleLabel": "Leading strongly positive, coincident positive and accelerating, lagging turning",
     "confidence": "normal",
     "because": [
-      "Leading 64 (strong-positive, rising), coincident 42 (strong-positive, rising), lagging -60 (strong-negative).",
+      "Leading 64 (strong-positive, rising), coincident 38 (positive, rising), lagging -60 (strong-negative).",
       "Leading strongly positive, coincident positive and accelerating, lagging turning."
     ]
   },
@@ -503,11 +517,6 @@
   ],
   "coverageWarnings": [
     {
-      "groupId": "coincident",
-      "kind": "low-coverage",
-      "text": "Moving now: 14 of 40 KPIs are stale or one-off-flagged (over a third), so the score carries a low-coverage warning."
-    },
-    {
       "groupId": "lagging",
       "kind": "low-coverage",
       "text": "Moves last: 3 of 7 KPIs are stale or one-off-flagged (over a third), so the score carries a low-coverage warning."
@@ -519,12 +528,6 @@
       "severity": "review",
       "kind": "macro-conflict",
       "text": "Flagged for review: the market backdrop points up while the scores are moving down."
-    },
-    {
-      "id": "coverage-coincident",
-      "severity": "info",
-      "kind": "low-coverage",
-      "text": "Moving now: 14 of 40 KPIs are stale or one-off-flagged (over a third), so the score carries a low-coverage warning."
     },
     {
       "id": "coverage-lagging",
@@ -607,7 +610,7 @@
     {
       "id": "coincident",
       "label": "Coincident indicators",
-      "text": "Coincident indicators are strongly positive and rising — GAIL Gas transmission volume, Petronet LNG Regas utilisation %, Petronet LNG Volume."
+      "text": "Coincident indicators are positive and rising — BPCL GRM, BPCL Throughput, GAIL Gas transmission volume."
     },
     {
       "id": "macro",
@@ -617,7 +620,7 @@
     {
       "id": "divergence",
       "label": "Divergence",
-      "text": "Leading minus coincident is +22. Both buckets sit on the same side of zero, so this is a matter of degree rather than a turn."
+      "text": "Leading minus coincident is +26. Both buckets sit on the same side of zero, so this is a matter of degree rather than a turn."
     },
     {
       "id": "watchlist",
@@ -1106,7 +1109,7 @@
     }
   ],
   "previous": {
-    "generatedAt": "2026-11-26T15:56:17.013Z",
+    "generatedAt": "2026-11-26T17:49:18.622Z",
     "asOf": "Q2 FY27",
     "scoringVersion": 2,
     "stageId": "mid-upcycle",
