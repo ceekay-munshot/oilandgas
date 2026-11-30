@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "title": "Concall summary, PPT & transcript manifest",
   "generatedBy": "pipeline/scrape-screener.mjs",
-  "generatedAt": "2026-11-30T17:32:44.637Z",
+  "generatedAt": "2026-11-30T20:01:14.841Z",
   "cacheDir": "pipeline/cache/docs",
   "sourcePriority": [
     "financials.json analysis (Screener Pros/Cons - the cheapest summary)",
@@ -2216,7 +2216,7 @@
         "pages": null,
         "via": "browser",
         "cache": "pipeline/cache/docs/BPCL/ppt-2026-07.txt",
-        "error": "scraper returned only 0 chars"
+        "error": "Every scraper failed for https://www.bharatpetroleum.in/images/files/investor-presentation-q1-2026-27-upload.pdf (firecrawl: 401 Unauthorized for https://api.fi"
       },
       "transcripts": [
         {
@@ -2673,11 +2673,12 @@
           "periodIso": "2025-01",
           "url": "https://www.gailonline.com/pdf/InvestorsZone/GAIL_Earnings_Call_Q3_FY25.pdf",
           "source": "gailonline.com",
-          "status": "ok",
-          "chars": 51464,
-          "pages": 22,
+          "status": "error",
+          "chars": 0,
+          "pages": null,
           "via": "browser",
-          "cache": "pipeline/cache/docs/GAIL/transcript-2025-01.txt"
+          "cache": "pipeline/cache/docs/GAIL/transcript-2025-01.txt",
+          "error": "apiRequestContext.get: Timeout 25000ms exceeded.\nCall log:\n  - → GET https://www.gailonline.com/pdf/InvestorsZone/GAIL_Earnings_Call_Q3_FY25.pdf\n    - user-agen"
         }
       ]
     },
@@ -4175,9 +4176,9 @@
           "periodIso": "2026-02",
           "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=267f664c-e17b-4b83-bffd-046d524f3571.pdf",
           "source": "bseindia.com",
-          "status": "ok",
-          "chars": 38983,
-          "pages": 15,
+          "status": "not_pdf",
+          "chars": 0,
+          "pages": null,
           "via": "browser",
           "cache": "pipeline/cache/docs/GANDHAR/transcript-2026-02.txt"
         },

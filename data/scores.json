@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "Cycle scores",
   "generatedBy": "pipeline/rescore.mjs",
-  "generatedAt": "2026-11-30T17:33:55.148Z",
+  "generatedAt": "2026-11-30T20:01:43.688Z",
   "note": "Bucket scores are the mean momentum of every flagged KPI in the group, 0-100 with 50 neutral. The previous quarter is the same calculation on a series one quarter shorter, so the change arrow is a measurement, not a memory. A group with nothing flagged scores null.",
   "sourceTag": "derived",
   "scoringVersion": 2,
@@ -1109,17 +1109,16 @@
     }
   ],
   "previous": {
-    "generatedAt": "2026-11-26T17:49:18.622Z",
+    "generatedAt": "2026-11-30T17:33:55.148Z",
     "asOf": "Q2 FY27",
     "scoringVersion": 2,
     "stageId": "mid-upcycle",
     "scores": {
       "leading": 64,
-      "coincident": 42,
+      "coincident": 38,
       "lagging": -60
     },
     "alertIds": [
-      "coverage-coincident",
       "coverage-lagging",
       "macro-conflict",
       "tone-castrol-india",
