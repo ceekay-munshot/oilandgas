@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "title": "Market backdrop",
   "generatedBy": "pipeline/fetch-macro.mjs",
-  "generatedAt": "2026-12-02T03:09:52.509Z",
+  "generatedAt": "2026-12-03T07:54:15.913Z",
   "note": "Fetched from public sources. Series that could not be fetched are written with an empty series array and status \"awaiting\" - never estimated, never carried forward. Each line holds monthly points, oldest first.",
   "months": 12,
   "flatBandPct": 1.5,
@@ -26,7 +26,7 @@
       "status": "live",
       "source": "FRED / U.S. EIA, Europe Brent spot FOB (DCOILBRENTEU), monthly mean of daily",
       "sourceTag": "official",
-      "asOf": "2026-11-01",
+      "asOf": "2026-12-01",
       "lines": [
         {
           "id": "brent",
@@ -37,12 +37,8 @@
           "status": "live",
           "source": "FRED / U.S. EIA, Europe Brent spot FOB (DCOILBRENTEU), monthly mean of daily",
           "sourceTag": "official",
-          "asOf": "2026-11-01",
+          "asOf": "2026-12-01",
           "series": [
-            {
-              "date": "2025-12-01",
-              "value": 57.11
-            },
             {
               "date": "2026-01-01",
               "value": 63.58
@@ -85,7 +81,12 @@
             },
             {
               "date": "2026-11-01",
-              "value": 95.04
+              "value": 95.66
+            },
+            {
+              "date": "2026-12-01",
+              "value": 98.28,
+              "partial": true
             }
           ]
         },
@@ -98,12 +99,8 @@
           "status": "live",
           "source": "PPAC, Ministry of Petroleum & Natural Gas - Indian Crude Basket, monthly average",
           "sourceTag": "official",
-          "asOf": "2026-11-01",
+          "asOf": "2026-12-01",
           "series": [
-            {
-              "date": "2025-12-01",
-              "value": 62.2
-            },
             {
               "date": "2026-01-01",
               "value": 63.08
@@ -147,6 +144,11 @@
             {
               "date": "2026-11-01",
               "value": 93.28
+            },
+            {
+              "date": "2026-12-01",
+              "value": 97.62,
+              "partial": true
             }
           ]
         },
@@ -159,12 +161,8 @@
           "status": "live",
           "source": "FRED / U.S. EIA, WTI spot Cushing (DCOILWTICO), monthly mean of daily",
           "sourceTag": "official",
-          "asOf": "2026-11-01",
+          "asOf": "2026-12-01",
           "series": [
-            {
-              "date": "2025-12-01",
-              "value": 55.45
-            },
             {
               "date": "2026-01-01",
               "value": 54.58
@@ -207,7 +205,12 @@
             },
             {
               "date": "2026-11-01",
-              "value": 90.43
+              "value": 85.12
+            },
+            {
+              "date": "2026-12-01",
+              "value": 86.72,
+              "partial": true
             }
           ]
         }
@@ -226,7 +229,7 @@
       "standIn": "US Gulf Coast crack spread, standing in for Singapore GRM (a paywalled Platts assessment)",
       "source": "Derived 3-2-1 crack spread from FRED / U.S. EIA spot prices (US Gulf gasoline, NY Harbor heating oil, WTI), monthly mean of daily",
       "sourceTag": "derived",
-      "asOf": "2026-11-01",
+      "asOf": "2026-12-01",
       "lines": [
         {
           "id": "crack-321",
@@ -238,12 +241,8 @@
           "source": "Derived 3-2-1 crack spread from FRED / U.S. EIA spot prices (US Gulf gasoline, NY Harbor heating oil, WTI), monthly mean of daily",
           "sourceTag": "derived",
           "standIn": "US Gulf Coast crack spread, standing in for Singapore GRM (a paywalled Platts assessment)",
-          "asOf": "2026-11-01",
+          "asOf": "2026-12-01",
           "series": [
-            {
-              "date": "2025-12-01",
-              "value": 19.87
-            },
             {
               "date": "2026-01-01",
               "value": 24.38
@@ -286,7 +285,12 @@
             },
             {
               "date": "2026-11-01",
-              "value": 38.23
+              "value": 35.98
+            },
+            {
+              "date": "2026-12-01",
+              "value": 35.22,
+              "partial": true
             }
           ]
         }
@@ -305,7 +309,7 @@
       "status": "live",
       "source": "Trading Economics - naphtha spot (direct fetch)",
       "sourceTag": "external",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "lines": [
         {
           "id": "naphtha",
@@ -317,11 +321,11 @@
           "source": "Trading Economics - naphtha spot (direct fetch)",
           "sourceTag": "external",
           "notes": "Spot quote only - no free history is published, so this line has no 12-month trend.",
-          "asOf": "2026-11-30",
+          "asOf": "2026-12-01",
           "series": [
             {
-              "date": "2026-11-30",
-              "value": 729.43,
+              "date": "2026-12-01",
+              "value": 759.72,
               "spot": true
             }
           ]
@@ -340,7 +344,7 @@
       "status": "live",
       "source": "Trading Economics - LNG Japan/Korea Marker spot (direct fetch)",
       "sourceTag": "external",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "lines": [
         {
           "id": "jkm",
@@ -352,11 +356,11 @@
           "source": "Trading Economics - LNG Japan/Korea Marker spot (direct fetch)",
           "sourceTag": "external",
           "notes": "Spot quote only - no free history is published, so this line has no 12-month trend.",
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-02",
           "series": [
             {
-              "date": "2026-12-01",
-              "value": 27.25,
+              "date": "2026-12-02",
+              "value": 27.45,
               "spot": true
             }
           ]
@@ -446,7 +450,7 @@
             },
             {
               "date": "2026-12-01",
-              "value": 92.5,
+              "value": 92.75,
               "partial": true
             }
           ]
