@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "title": "Per-company KPIs, extracted from Screener documents",
   "generatedBy": "pipeline/extract-kpis.mjs",
-  "generatedAt": "2026-11-30T20:01:23.179Z",
+  "generatedAt": "2026-12-07T17:42:59.193Z",
   "quarters": [
     "Q3 FY26",
     "Q4 FY26",
@@ -13,11 +13,11 @@
   "note": "Each KPI value is taken straight from a company filing/PPT or a management statement on the concall - never estimated. A quarter the sources do not state is null. Trajectory flags are computed in code from the four values. sourceTags name where each value came from (framework.json). Each company carries its OWN `quarters` - the four most recent quarters its documents actually report, oldest first - so values[i] aligns to that company's quarters[i], not to the top-level list, which is only a display fallback. The window rolls forward on its own as new concalls appear on Screener.",
   "coverage": {
     "companies": 28,
-    "kpiCells": 401,
-    "realCells": 289,
-    "nullCells": 112,
-    "kpis": 103,
-    "kpisWithTrend": 69
+    "kpiCells": 409,
+    "realCells": 295,
+    "nullCells": 114,
+    "kpis": 104,
+    "kpisWithTrend": 70
   },
   "companies": {
     "deep-industries": {
@@ -1029,6 +1029,7 @@
       "name": "ONGC",
       "slug": "ONGC",
       "quarters": [
+        "Q4 FY25",
         "Q2 FY26",
         "Q1 FY27",
         "Q2 FY27"
@@ -1036,7 +1037,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 21376,
+      "ctxChars": 33375,
       "kpis": [
         {
           "id": "capex-vs-budget",
@@ -1046,9 +1047,11 @@
           "values": [
             null,
             null,
+            null,
             null
           ],
           "sourceTags": [
+            null,
             null,
             null,
             null
@@ -1056,9 +1059,11 @@
           "origins": [
             null,
             null,
+            null,
             null
           ],
           "citations": [
+            null,
             null,
             null,
             null
@@ -1066,10 +1071,11 @@
           "oneOffs": [
             null,
             null,
+            null,
             null
           ],
           "flag": null,
-          "notes": "Q2 FY26: No capex spend vs budget figure stated. Q1 FY27: No capex spend vs budget figure stated. Q2 FY27: No capex spend vs budget figure stated. The excerpts mention capex programs (e.g., INR 30,000-35,000 cr/year E&P capex, INR 40,000+ c"
+          "notes": "Q4 FY25: Investor PPT (Q3 FY25) shows 9M FY25 capex of ₹45,335 cr (including OPaL equity infusion of ₹18,365 cr), but does not break out Q4 FY25 alone. Concall transcript mentions FY25 total capex ~₹62,000 cr but no Q4 figure. No budget com"
         },
         {
           "id": "production-volume",
@@ -1077,21 +1083,29 @@
           "unit": "MMT",
           "flagBasis": "level",
           "values": [
+            4.96,
             4.63,
             null,
             null
           ],
           "sourceTags": [
             "company-filing",
+            "company-filing",
             null,
             null
           ],
           "origins": [
             "insights",
+            "insights",
             null,
             null
           ],
           "citations": [
+            {
+              "doc": "Presentation - 03 Feb 2025",
+              "quote": "Crude Oil (MMT) FY'25: 9M: 14.64; FY25 total standalone: 19.598",
+              "page": 7
+            },
             {
               "doc": "Concall Transcript - 11 Nov 2025",
               "quote": "The standalone crude oil production during Q2 FY26 and H1 FY26 were 4.630 million metric tons and 9.314 million metric tons",
@@ -1103,10 +1117,11 @@
           "oneOffs": [
             null,
             null,
+            null,
             null
           ],
           "flag": null,
-          "notes": "From Screener Insights row \"Crude Oil Production (Standalone)\" (Standalone data); latest value cited to Concall Transcript - 11 Nov 2025, page 2."
+          "notes": "From Screener Insights row \"Crude Oil Production (Standalone)\" (Standalone data); latest value cited to Presentation - 03 Feb 2025, page 7."
         },
         {
           "id": "new-well-count",
@@ -1115,15 +1130,18 @@
           "flagBasis": "level",
           "values": [
             null,
+            null,
             4,
             13
           ],
           "sourceTags": [
             null,
+            null,
             "mgmt-claim",
             "mgmt-claim"
           ],
           "origins": [
+            null,
             null,
             "model",
             "model"
@@ -1131,15 +1149,17 @@
           "citations": [
             null,
             null,
+            null,
             null
           ],
           "oneOffs": [
             null,
             null,
+            null,
             null
           ],
           "flag": null,
-          "notes": "Q2 FY26: No new well count stated for the quarter. Q1 FY27: No new well count stated for the quarter. Q2 FY27: The Q2 FY27 concall mentions deepwater exploration well plans (4 wells in FY27, up to 13 in FY28) but these are forward-looking g"
+          "notes": "Q4 FY25: Concall transcript states FY25 total 578 wells (109 exploratory + 469 development), highest in 35 years, but does not break out Q4 FY25 alone. Investor PPT shows 9M FY25 413 wells (353 development + 60 exploratory), implying Q4 = 5"
         },
         {
           "id": "gas-production",
@@ -1148,20 +1168,28 @@
           "flagBasis": "level",
           "values": [
             4.91,
+            4.91,
             null,
             null
           ],
           "sourceTags": [
             "company-filing",
+            "company-filing",
             null,
             null
           ],
           "origins": [
+            "insights",
             "model",
             null,
             null
           ],
           "citations": [
+            {
+              "doc": "Presentation - 03 Feb 2025",
+              "quote": "Natural Gas (BCM) FY'25: 9M: 14.74; FY25 total standalone: 19.654",
+              "page": 7
+            },
             null,
             null,
             null
@@ -1169,10 +1197,11 @@
           "oneOffs": [
             null,
             null,
+            null,
             null
           ],
           "flag": null,
-          "notes": "Q2 FY26 (Sep 2025): 4.91 BCM per Screener Insights structured table. Q1 FY27 (Jun 2026): The Screener table shows '-' (no data) for Jun 2025 (Q1 FY26) and Sep 2025 (Q2 FY26) columns, and no gas production figure is stated in the Q1 FY27 con"
+          "notes": "From Screener Insights row \"Natural Gas Production (Standalone)\" (Standalone data); latest value cited to Presentation - 03 Feb 2025, page 7."
         }
       ]
     },
@@ -1188,7 +1217,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34107,
+      "ctxChars": 34092,
       "kpis": [
         {
           "id": "capex-vs-budget",
@@ -1226,7 +1255,7 @@
             null
           ],
           "flag": null,
-          "notes": "Q3 FY26: No capex vs budget figure stated. Q4 FY26: FY26 full-year capex stated as ₹13,025 cr (company-filing) but no quarterly or budget comparison given. Q1 FY27: Q1 capex spend stated as ~₹3,050 cr but no budget comparison; FY27 budget e"
+          "notes": "Q3 FY26: No capex vs budget figure stated. Q4 FY26: No capex vs budget figure stated; FY26 full-year capex was ₹13,025 cr but no budget comparison given. Q1 FY27: Q1 capex spend ~₹3,050 cr stated, FY27 budget estimate ₹8,600 cr mentioned bu"
         },
         {
           "id": "production-volume",
@@ -3075,7 +3104,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34112,
+      "ctxChars": 34111,
       "kpis": [
         {
           "id": "grm",
@@ -3113,7 +3142,7 @@
             null
           ],
           "flag": "accelerating",
-          "notes": "Q3 FY26: 8.85 $/bbl reported in concall transcript (Q3 FY26 call, page 3-4). Management stated this was after absorbing B-80 contaminated crude impact; without it GRM would have been 10.24 $/bbl. Q4 FY26: No GRM figure stated in excerpts. Q"
+          "notes": "Q3 FY26: 8.85 $/bbl reported in concall transcript (Jan 2026), management stated would have been 10.24 $/bbl without B-80 contamination. Q4 FY26: no GRM figure stated in excerpts. Q1 FY27: no GRM figure stated (concall summary mentions inve"
         },
         {
           "id": "marketing-margin",
@@ -3151,7 +3180,7 @@
             null
           ],
           "flag": null,
-          "notes": "Q3 FY26: No marketing margin per litre stated. Q4 FY26: No marketing margin per litre stated. Q1 FY27: No marketing margin per litre stated. Management discussed LPG under-recovery (INR 510/cylinder average in Q1, INR 680/cylinder in June, "
+          "notes": "No marketing margin figures in ₹/l stated for any quarter. Q1 FY27 summary mentions 'significant under-recovery' on LPG (INR 510/cylinder average, INR 680 in June) but no aggregate marketing margin per litre. Q2 FY27 summary says 'marketing"
         },
         {
           "id": "throughput",
@@ -3844,15 +3873,15 @@
       "name": "Gujarat Gas",
       "slug": "GUJENERGY",
       "quarters": [
-        "Q2 FY26",
         "Q3 FY26",
         "Q4 FY26",
-        "Q1 FY27"
+        "Q1 FY27",
+        "Q2 FY27"
       ],
-      "asOf": "Q1 FY27",
+      "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34075,
+      "ctxChars": 34123,
       "kpis": [
         {
           "id": "cng-png-volume-growth",
@@ -3861,20 +3890,20 @@
           "flagBasis": "yoy",
           "values": [
             null,
-            null,
             12,
+            null,
             null
           ],
           "sourceTags": [
             null,
-            null,
             "mgmt-claim",
+            null,
             null
           ],
           "origins": [
             null,
-            null,
             "model",
+            null,
             null
           ],
           "citations": [
@@ -3890,7 +3919,7 @@
             null
           ],
           "flag": null,
-          "notes": "Q2 FY26: no data in excerpts. Q3 FY26: no data in excerpts. Q4 FY26: no data in excerpts. Q1 FY27: management stated CNG volume of 3.76 mmscmd vs 3.33 mmscmd previous year same quarter = 13% growth; PNG domestic 0.7 vs 0.69 mmscmd (1.4% gro"
+          "notes": "Q3 FY26 and Q4 FY26: no data in excerpts. Q1 FY27: management stated 'CNG volume of 3.76 mmscmd during this quarter compared to 3.33 mmscmd in the previous year same quarter, registering a growth of 13%'. Q2 FY27: management stated 'CNG vol"
         },
         {
           "id": "ebitda-per-scm",
@@ -3898,20 +3927,20 @@
           "unit": "₹/scm",
           "flagBasis": "level",
           "values": [
-            5.95,
             null,
+            4.7,
             4.7,
             4.7
           ],
           "sourceTags": [
-            "company-filing",
             null,
+            "company-filing",
             "company-filing",
             "company-filing"
           ],
           "origins": [
-            "model",
             null,
+            "model",
             "model",
             "model"
           ],
@@ -3928,7 +3957,7 @@
             null
           ],
           "flag": "steady",
-          "notes": "Q2 FY26: no data in excerpts. Q3 FY26: no data in excerpts. Q4 FY26: Investor PPT Q2 FY27 page 7 shows segmental highlights with CGD EBITDA margin per scm = 4.70 for Q2FY27 and 5.95 for Q2FY26. This is a comparison chart, so Q2 FY26 (Sep 20"
+          "notes": "Q3 FY26, Q4 FY26, Q1 FY27: not stated. Q2 FY27: the investor presentation (page 7, segmental highlights) shows CGD EBITDA margin '5.95 per scm' for Q2FY26 and '4.70 per scm' for Q2FY27. The 4.70 ₹/scm figure is the Q2 FY27 value."
         }
       ]
     },
@@ -4262,12 +4291,12 @@
       "name": "Supreme Petrochem",
       "slug": "SPLPETRO",
       "quarters": [
+        "Q2 FY26",
         "Q3 FY26",
         "Q4 FY26",
-        "Q1 FY27",
-        "Q2 FY27"
+        "Q1 FY27"
       ],
-      "asOf": "Q2 FY27",
+      "asOf": "Q1 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
       "ctxChars": 33117,
@@ -4318,10 +4347,10 @@
           "unit": "MT",
           "flagBasis": "level",
           "values": [
+            76962,
             91265,
             100664,
-            70842,
-            95242
+            70842
           ],
           "sourceTags": [
             "company-filing",
@@ -4337,6 +4366,11 @@
           ],
           "citations": [
             {
+              "doc": "Presentation - 24 Oct 2025",
+              "quote": "Total sales volume in H1-FY26 were lower by 2.3% ie from 174813 MT sold in H1-FY25 to 170826 MT in H1-FY 26",
+              "page": 15
+            },
+            {
               "doc": "Concall Transcript - 26 Jan 2026",
               "quote": "the sales volume of the manufactured products stood at 91,265 MT in Q3 as against 85,537 MT in Q3 FY'25",
               "page": 3
@@ -4350,11 +4384,6 @@
               "doc": "Presentation - 27 Jul 2026",
               "quote": "Total Sales Volume of the manufactured products in Q1FY27 was 70,842 MT",
               "page": 18
-            },
-            {
-              "doc": "Presentation - 23 Oct 2026",
-              "quote": "Quantities Sold in MT",
-              "page": 29
             }
           ],
           "oneOffs": [
@@ -4363,7 +4392,58 @@
             null,
             null
           ],
-          "flag": "inflecting-up",
+          "flag": "inflecting-down",
+          "notes": null
+        },
+        {
+          "id": "capacity-utilisation",
+          "label": "Capacity utilisation",
+          "unit": "%",
+          "flagBasis": "level",
+          "values": [
+            79,
+            80,
+            80,
+            80
+          ],
+          "sourceTags": [
+            "company-filing",
+            "company-filing",
+            "company-filing",
+            "company-filing"
+          ],
+          "origins": [
+            "insights",
+            "insights",
+            "insights",
+            "model"
+          ],
+          "citations": [
+            {
+              "doc": "Concall Transcript - 31 Oct 2025",
+              "quote": "As far as capacity utilization is concerned in the first half of the year, we have operated at almost close to 79%",
+              "page": 5
+            },
+            {
+              "doc": "Concall Transcript - 26 Jan 2026",
+              "quote": "Our polystyrene plant operated at 80% in this quarter. Our EPS plant operated at almost 87%, 88%",
+              "page": 5
+            },
+            {
+              "doc": "Concall Transcript - 30 Apr 2026",
+              "quote": "Capacity utilization for the year for all products based on available effective expanded capacity was over 80%",
+              "page": 3
+            },
+            null
+          ],
+          "oneOffs": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "flag": "steady",
+          "beyondBrief": true,
           "notes": null
         }
       ]
@@ -4474,7 +4554,7 @@
       "name": "Gandhar Oil",
       "slug": "GANDHAR",
       "quarters": [
-        "Q2 FY26",
+        "Q3 FY26",
         "Q4 FY26",
         "Q1 FY27",
         "Q2 FY27"
@@ -4482,7 +4562,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 33821,
+      "ctxChars": 33822,
       "kpis": [
         {
           "id": "base-oil-spread",
@@ -4530,7 +4610,7 @@
           "unit": "kL",
           "flagBasis": "level",
           "values": [
-            72404,
+            74938,
             55155,
             68815,
             null
@@ -4549,7 +4629,7 @@
           ],
           "citations": [
             {
-              "doc": "Presentation - 12 Nov 2025",
+              "doc": "Presentation - 23 Jan 2026",
               "quote": "PHPO (kl)",
               "page": 23
             },
@@ -4572,7 +4652,7 @@
             null
           ],
           "flag": "inflecting-up",
-          "notes": "From Screener Insights row \"PHPO Sales Volume\"; latest value cited to Presentation - 12 Nov 2025, page 23."
+          "notes": "From Screener Insights row \"PHPO Sales Volume\"; latest value cited to Presentation - 23 Jan 2026, page 23."
         },
         {
           "id": "mfg-gross-spread",
@@ -4580,7 +4660,7 @@
           "unit": "INR/kL",
           "flagBasis": "level",
           "values": [
-            8274,
+            9146,
             9351,
             28145,
             29128
@@ -4805,7 +4885,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34382,
+      "ctxChars": 34335,
       "kpis": [
         {
           "id": "tanker-freight-rate",

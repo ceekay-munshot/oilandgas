@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "Cycle scores",
   "generatedBy": "pipeline/rescore.mjs",
-  "generatedAt": "2026-11-30T20:01:43.688Z",
+  "generatedAt": "2026-12-07T17:43:55.219Z",
   "note": "Bucket scores are the mean momentum of every flagged KPI in the group, 0-100 with 50 neutral. The previous quarter is the same calculation on a series one quarter shorter, so the change arrow is a measurement, not a memory. A group with nothing flagged scores null.",
   "sourceTag": "derived",
   "scoringVersion": 2,
@@ -122,15 +122,15 @@
       ]
     },
     "coincident": {
-      "score": 38,
-      "prev": -18,
-      "delta": 47,
+      "score": 30,
+      "prev": -14,
+      "delta": 32,
       "deltaBasis": "kpi-only",
       "level": "positive",
       "direction": "rising",
       "kpisScored": 21,
       "kpisTotal": 40,
-      "kpisBeyondBrief": 19,
+      "kpisBeyondBrief": 20,
       "tonesScored": 15,
       "companiesScored": 13,
       "staleKpis": 9,
@@ -222,7 +222,7 @@
           "companyId": "supreme-petrochem",
           "company": "Supreme Petrochem",
           "label": "Volume",
-          "flag": "inflecting-up"
+          "flag": "inflecting-down"
         },
         {
           "kind": "kpi",
@@ -257,13 +257,6 @@
           "companyId": "hpcl",
           "company": "HPCL",
           "label": "Marketing margin normalization",
-          "flag": "tone-up"
-        },
-        {
-          "kind": "tone",
-          "companyId": "gujarat-gas",
-          "company": "Gujarat Gas",
-          "label": "Gas demand trajectory",
           "flag": "tone-up"
         },
         {
@@ -326,7 +319,7 @@
     }
   },
   "divergence": {
-    "value": 26,
+    "value": 34,
     "leadingSign": 1,
     "coincidentSign": 1,
     "signsDiffer": false
@@ -334,8 +327,8 @@
   "divergenceSeries": [
     null,
     null,
-    -11,
-    34
+    -15,
+    45
   ],
   "stage": {
     "stageId": "mid-upcycle",
@@ -344,32 +337,32 @@
     "ruleLabel": "Leading strongly positive, coincident positive and accelerating, lagging turning",
     "confidence": "normal",
     "because": [
-      "Leading 64 (strong-positive, rising), coincident 38 (positive, rising), lagging -60 (strong-negative).",
+      "Leading 64 (strong-positive, rising), coincident 30 (positive, rising), lagging -60 (strong-negative).",
       "Leading strongly positive, coincident positive and accelerating, lagging turning."
     ]
   },
   "macro": {
-    "supporting": 2,
-    "opposing": 1,
+    "supporting": 1,
+    "opposing": 2,
     "silent": 3,
-    "macroBias": "up",
+    "macroBias": "down",
     "scoreBias": "down",
-    "agree": false,
-    "conflict": true,
+    "agree": true,
+    "conflict": false,
     "tiles": [
       {
         "id": "brent",
         "label": "Crude",
-        "direction": "rising",
-        "percentile": 55,
+        "direction": "falling",
+        "percentile": 64,
         "supports": "up",
-        "vote": "supports"
+        "vote": "opposes"
       },
       {
         "id": "crack-spread",
         "label": "Crack spread",
         "direction": "falling",
-        "percentile": 27,
+        "percentile": 18,
         "supports": "up",
         "vote": "opposes"
       },
@@ -393,7 +386,7 @@
         "id": "inr-usd",
         "label": "USD/INR",
         "direction": "falling",
-        "percentile": 45,
+        "percentile": 18,
         "supports": "down",
         "vote": "supports"
       },
@@ -410,8 +403,8 @@
   "stageMacro": {
     "stageId": "mid-upcycle",
     "expected": "crude trending up",
-    "observed": "crude rising",
-    "agrees": true
+    "observed": "crude falling",
+    "agrees": false
   },
   "toneDrift": [
     {
@@ -495,16 +488,6 @@
       "direction": "up"
     },
     {
-      "companyId": "gujarat-gas",
-      "name": "Gujarat Gas",
-      "from": "neutral",
-      "to": "confident",
-      "fromQuarter": "Q4 FY26",
-      "quarter": "Q1 FY27",
-      "steps": 2,
-      "direction": "up"
-    },
-    {
       "companyId": "shipping-corp",
       "name": "Shipping Corp of India",
       "from": "neutral",
@@ -524,10 +507,10 @@
   ],
   "alerts": [
     {
-      "id": "macro-conflict",
+      "id": "stage-macro",
       "severity": "review",
-      "kind": "macro-conflict",
-      "text": "Flagged for review: the market backdrop points up while the scores are moving down."
+      "kind": "stage-macro",
+      "text": "Flagged for review: this stage expects crude trending up, but crude falling."
     },
     {
       "id": "coverage-lagging",
@@ -584,12 +567,6 @@
       "text": "L&T moved 2 tone steps up (neutral → confident) in Q2 FY27."
     },
     {
-      "id": "tone-gujarat-gas",
-      "severity": "info",
-      "kind": "tone-drift",
-      "text": "Gujarat Gas moved 2 tone steps up (neutral → confident) in Q1 FY27."
-    },
-    {
       "id": "tone-shipping-corp",
       "severity": "info",
       "kind": "tone-drift",
@@ -615,17 +592,17 @@
     {
       "id": "macro",
       "label": "Macro backdrop",
-      "text": "Crude rising (55th pctile); Crack spread falling (27th pctile); USD/INR falling (45th pctile). Flagged for manual review: the backdrop and the scores disagree."
+      "text": "Crude falling (64th pctile); Crack spread falling (18th pctile); USD/INR falling (18th pctile)."
     },
     {
       "id": "divergence",
       "label": "Divergence",
-      "text": "Leading minus coincident is +26. Both buckets sit on the same side of zero, so this is a matter of degree rather than a turn."
+      "text": "Leading minus coincident is +34. Both buckets sit on the same side of zero, so this is a matter of degree rather than a turn."
     },
     {
       "id": "watchlist",
       "label": "Tone drift watchlist",
-      "text": "Deep Industries (confident → cautious); Jindal Drilling (cautious → confident); Ratnamani Metals (defensive → constructive); IOCL (cautious → confident); HPCL (defensive → constructive); Castrol India (confident → cautious); and 4 more."
+      "text": "Deep Industries (confident → cautious); Jindal Drilling (cautious → confident); Ratnamani Metals (defensive → constructive); IOCL (cautious → confident); HPCL (defensive → constructive); Castrol India (confident → cautious); and 3 more."
     },
     {
       "id": "implication",
@@ -926,7 +903,7 @@
       "label": "Gas demand trajectory",
       "bucket": "coincident",
       "listenFor": "Volume growth guidance, new geographic-area rollout pace, industrial vs. domestic PNG mix shift, spot vs. term LNG contracting stance",
-      "state": "5 companies heard, leaning positive (4 positive, 1 negative); Gujarat Gas moved 2 steps up.",
+      "state": "5 companies heard, leaning positive (4 positive, 1 negative); no two-step move this quarter.",
       "mood": "positive",
       "members": [
         {
@@ -969,22 +946,13 @@
           "companyId": "gujarat-gas",
           "name": "Gujarat Gas",
           "toneId": "confident",
-          "quarter": "Q1 FY27",
+          "quarter": "Q2 FY27",
           "direction": "positive",
-          "driver": "post-merger integration and business model strength",
-          "drift": 2
+          "driver": "CGD volume growth",
+          "drift": 0
         }
       ],
       "drivers": [
-        {
-          "companyId": "gujarat-gas",
-          "name": "Gujarat Gas",
-          "toneId": "confident",
-          "quarter": "Q1 FY27",
-          "direction": "positive",
-          "driver": "post-merger integration and business model strength",
-          "drift": 2
-        },
         {
           "companyId": "gail",
           "name": "GAIL",
@@ -993,6 +961,15 @@
           "direction": "positive",
           "driver": "portfolio diversification and infrastructure expansion",
           "drift": 1
+        },
+        {
+          "companyId": "petronet-lng",
+          "name": "Petronet LNG",
+          "toneId": "confident",
+          "quarter": "Q2 FY27",
+          "direction": "positive",
+          "driver": "LNG throughput volume",
+          "drift": 0
         }
       ]
     },
@@ -1056,10 +1033,10 @@
           "companyId": "supreme-petrochem",
           "name": "Supreme Petrochem",
           "toneId": "confident",
-          "quarter": "Q2 FY27",
+          "quarter": "Q1 FY27",
           "direction": "positive",
-          "driver": "volume growth and pricing realization",
-          "drift": 0
+          "driver": "styrene-polystyrene margin spread",
+          "drift": 1
         },
         {
           "companyId": "castrol-india",
@@ -1094,22 +1071,26 @@
           "companyId": "supreme-petrochem",
           "name": "Supreme Petrochem",
           "toneId": "confident",
-          "quarter": "Q2 FY27",
+          "quarter": "Q1 FY27",
           "direction": "positive",
-          "driver": "volume growth and pricing realization",
-          "drift": 0
+          "driver": "styrene-polystyrene margin spread",
+          "drift": 1
         }
       ]
     }
   ],
   "changes": [
     {
-      "kind": "none",
-      "text": "Nothing material moved since the last refresh."
+      "kind": "score",
+      "text": "Moving now moved down 8 points to 30."
+    },
+    {
+      "kind": "alert",
+      "text": "New alert: Flagged for review: this stage expects crude trending up, but crude falling."
     }
   ],
   "previous": {
-    "generatedAt": "2026-11-30T17:33:55.148Z",
+    "generatedAt": "2026-11-30T20:01:43.688Z",
     "asOf": "Q2 FY27",
     "scoringVersion": 2,
     "stageId": "mid-upcycle",

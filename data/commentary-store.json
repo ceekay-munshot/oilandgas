@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "Management tone per company/quarter, kept across runs",
   "generatedBy": "pipeline/extract-commentary.mjs",
-  "generatedAt": "2026-11-30T20:01:43.637Z",
+  "generatedAt": "2026-12-07T17:43:55.170Z",
   "note": "One entry per company/quarter, for every quarter ever classified - not just the current window. A run only asks the model about quarters it does not already have a tone for, and a null never overwrites a real tone. Each tone is a reading of that quarter's own concall, with the quote it rests on. Delete a cell (or run with --refresh) to force re-classification.",
   "companies": {
     "ongc": {
@@ -2011,9 +2011,31 @@
           "attempts": 1,
           "model": "gpt-4o",
           "at": "2026-07-31T08:38:09.445Z"
+        },
+        "Q2 FY27": {
+          "toneId": "confident",
+          "score": 5,
+          "quote": "Q2 FY 27 has been both rewarding and awarding for our team. Rewarding because of the kind of financial results and volumes that we have been able to achieve",
+          "rationale": "Management is upbeat about strong financial results and volume growth, highlighting awards won, 31% YoY CGD volume growth, and expansion of LNG sourcing capabilities.",
+          "driver": "CGD volume growth",
+          "direction": "positive",
+          "signal": "Management is expanding capacity and securing long-term supply through new LNG agreements and terminal capacity booking, signaling confidence in sustained demand growth and willingness to invest in infrastructure.",
+          "mgmtDataPoints": [
+            "CGD volumes: 11.5 MMSCMD in H1 FY27",
+            "CGD volume growth: ~31% YoY",
+            "LNG cargoes imported: 24 in H1 FY27 vs 14 in H1 FY26",
+            "Long-term LNG sourcing: 0.8 MTPA for up to 10 years",
+            "Estimated LNG pricing: $7-9 per MMBTU DES basis"
+          ],
+          "implication": "Strong volume momentum and secured long-term supply suggest continued CGD expansion and stable margins over the next two quarters, with the integrated model providing competitive advantage.",
+          "doc": "Concall transcript (Q2 FY27)",
+          "fingerprint": "c1ed877e7c76",
+          "attempts": 1,
+          "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+          "at": "2026-12-07T17:43:50.106Z"
         }
       },
-      "updatedAt": "2026-08-18T06:13:25.847Z"
+      "updatedAt": "2026-12-07T17:43:50.106Z"
     },
     "aegis-logistics": {
       "cells": {

@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "title": "Per-company management tone, classified from concall documents",
   "generatedBy": "pipeline/extract-commentary.mjs",
-  "generatedAt": "2026-11-30T20:01:23.531Z",
+  "generatedAt": "2026-12-07T17:43:31.819Z",
   "note": "Each quarter's tone is a reading of how management sounded on that quarter's earnings call - one of five steps in framework.json toneScale - grounded in a quote from the call, never a number the company reported and never a guess. A quarter with no cached concall is null. Each company carries its OWN `quarters` (the four most recent its concalls report, oldest first); tones[i] aligns to quarters[i].",
   "toneScaleVersion": 2,
   "coverage": {
     "companies": 28,
-    "quarterCells": 106,
-    "tonedQuarters": 98,
+    "quarterCells": 107,
+    "tonedQuarters": 99,
     "nullQuarters": 8
   },
   "companies": {
@@ -16,6 +16,7 @@
       "name": "ONGC",
       "slug": "ONGC",
       "quarters": [
+        "Q4 FY25",
         "Q2 FY26",
         "Q1 FY27",
         "Q2 FY27"
@@ -24,6 +25,25 @@
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
       "tones": [
+        {
+          "quarter": "Q4 FY25",
+          "toneId": "constructive",
+          "score": 4,
+          "quote": "Management exuded confidence on production growth and cost control.",
+          "rationale": "Management is positive about production growth and cost management despite challenges.",
+          "driver": "production growth",
+          "direction": "positive",
+          "signal": "Management is optimistic about production growth and cost control, with significant progress in renewables and strategic investments.",
+          "mgmtDataPoints": [
+            "Standalone PAT FY25: INR 35,610 crore",
+            "Standalone crude oil FY25: 18.558 MMT",
+            "Natural gas FY26 target: 21 BCM",
+            "Natural gas FY27 target: 22 BCM",
+            "Well drilling FY25: 578 wells"
+          ],
+          "implication": "Continued focus on production growth and cost control should support financial performance in the near term.",
+          "doc": "Concall AI summary (Q4 FY25)"
+        },
         {
           "quarter": "Q2 FY26",
           "toneId": "cautious",
@@ -1372,28 +1392,15 @@
       "name": "Gujarat Gas",
       "slug": "GUJENERGY",
       "quarters": [
-        "Q2 FY26",
         "Q3 FY26",
         "Q4 FY26",
-        "Q1 FY27"
+        "Q1 FY27",
+        "Q2 FY27"
       ],
-      "asOf": "Q1 FY27",
+      "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
       "tones": [
-        {
-          "quarter": "Q2 FY26",
-          "toneId": "constructive",
-          "score": 4,
-          "quote": "We are happy to inform that the shareholders of GSPC, GSPL, and Gujarat Gas have approved the scheme with a thumping majority.",
-          "rationale": "Management is optimistic about shareholder support and regulatory progress.",
-          "driver": "scheme of arrangement",
-          "direction": "positive",
-          "signal": "Management expects regulatory approval for the scheme by December 2025, indicating progress in restructuring efforts.",
-          "mgmtDataPoints": [],
-          "implication": "The company is likely to complete the restructuring soon, potentially unlocking value for stakeholders.",
-          "doc": "Concall transcript (Q2 FY26)"
-        },
         {
           "quarter": "Q3 FY26",
           "toneId": "constructive",
@@ -1432,6 +1439,25 @@
           "mgmtDataPoints": [],
           "implication": "The successful merger integration and strong Q1 performance suggest management will likely maintain or accelerate growth investments across the diversified energy portfolio in the near term.",
           "doc": "Concall transcript (Q1 FY27)"
+        },
+        {
+          "quarter": "Q2 FY27",
+          "toneId": "confident",
+          "score": 5,
+          "quote": "Q2 FY 27 has been both rewarding and awarding for our team. Rewarding because of the kind of financial results and volumes that we have been able to achieve",
+          "rationale": "Management is upbeat about strong financial results and volume growth, highlighting awards won, 31% YoY CGD volume growth, and expansion of LNG sourcing capabilities.",
+          "driver": "CGD volume growth",
+          "direction": "positive",
+          "signal": "Management is expanding capacity and securing long-term supply through new LNG agreements and terminal capacity booking, signaling confidence in sustained demand growth and willingness to invest in infrastructure.",
+          "mgmtDataPoints": [
+            "CGD volumes: 11.5 MMSCMD in H1 FY27",
+            "CGD volume growth: ~31% YoY",
+            "LNG cargoes imported: 24 in H1 FY27 vs 14 in H1 FY26",
+            "Long-term LNG sourcing: 0.8 MTPA for up to 10 years",
+            "Estimated LNG pricing: $7-9 per MMBTU DES basis"
+          ],
+          "implication": "Strong volume momentum and secured long-term supply suggest continued CGD expansion and stable margins over the next two quarters, with the integrated model providing competitive advantage.",
+          "doc": "Concall transcript (Q2 FY27)"
         }
       ]
     },
@@ -1603,15 +1629,32 @@
       "name": "Supreme Petrochem",
       "slug": "SPLPETRO",
       "quarters": [
+        "Q2 FY26",
         "Q3 FY26",
         "Q4 FY26",
-        "Q1 FY27",
-        "Q2 FY27"
+        "Q1 FY27"
       ],
-      "asOf": "Q2 FY27",
+      "asOf": "Q1 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
       "tones": [
+        {
+          "quarter": "Q2 FY26",
+          "toneId": "cautious",
+          "score": 2,
+          "quote": "Reduction in the top line is mainly due to lower raw material prices",
+          "rationale": "Management focused on reduced income due to lower raw material prices, showing caution.",
+          "driver": "raw material prices",
+          "direction": "negative",
+          "signal": "Management remains cautious as lower raw material prices continue to impact revenue.",
+          "mgmtDataPoints": [
+            "Operating income: Rs 1,100 crores",
+            "EBITDA: Rs 86 crores",
+            "Net profit: Rs 48 crores"
+          ],
+          "implication": "Expect cautious outlook as raw material prices remain a concern, affecting financial performance.",
+          "doc": "Concall transcript (Q2 FY26)"
+        },
         {
           "quarter": "Q3 FY26",
           "toneId": "cautious",
@@ -1664,24 +1707,6 @@
           ],
           "implication": "The exceptional margin performance driven by favorable international spreads suggests continued strong profitability in Q2 if the styrene-downstream product delta remains wide, though volume growth remains a watch point.",
           "doc": "Concall transcript (Q1 FY27)"
-        },
-        {
-          "quarter": "Q2 FY27",
-          "toneId": "confident",
-          "score": 5,
-          "quote": "The EBITDA increased to Rs. 160 crores with a margin of 8.12%. Profit after tax almost doubled to Rs. 95 crores.",
-          "rationale": "Management highlights strong financial performance with doubled PAT and improved EBITDA, attributing growth to both volume increases and favorable pricing.",
-          "driver": "volume growth and pricing realization",
-          "direction": "positive",
-          "signal": "Management conveyed strong operational momentum with both volume expansion and pricing power supporting profitability improvements.",
-          "mgmtDataPoints": [
-            "Q2 FY27 operating income: Rs. 1,957 crores",
-            "Q2 FY27 EBITDA: Rs. 160 crores",
-            "Q2 FY27 EBITDA margin: 8.12%",
-            "Q2 FY27 PAT: Rs. 95 crores"
-          ],
-          "implication": "The combination of volume growth and pricing strength suggests continued margin expansion and profitability momentum into the next quarter, barring raw material volatility.",
-          "doc": "Concall transcript (Q2 FY27)"
         }
       ]
     },
@@ -1766,7 +1791,7 @@
       "name": "Gandhar Oil",
       "slug": "GANDHAR",
       "quarters": [
-        "Q2 FY26",
+        "Q3 FY26",
         "Q4 FY26",
         "Q1 FY27",
         "Q2 FY27"
@@ -1776,17 +1801,17 @@
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
       "tones": [
         {
-          "quarter": "Q2 FY26",
-          "toneId": "constructive",
-          "score": 4,
-          "quote": "These dynamics align well with Gandhar's strategic focus on PHPO",
-          "rationale": "Management is optimistic about aligning with industry growth trends.",
+          "quarter": "Q3 FY26",
+          "toneId": "neutral",
+          "score": 3,
+          "quote": "The global white oil market continues to exhibit steady structural driven growth.",
+          "rationale": "Management describes steady growth without strong positive or negative sentiment.",
           "driver": "white oil market",
-          "direction": "positive",
-          "signal": "Management is optimistic about growth in the white oil market, particularly in Asia Pacific, and plans to focus on PHPO products.",
+          "direction": "neutral",
+          "signal": "Management sees steady growth in the white oil market but does not indicate any major changes in strategy or outlook.",
           "mgmtDataPoints": [],
-          "implication": "The company is likely to see growth in revenues from PHPO products in the coming quarters.",
-          "doc": "Concall transcript (Q2 FY26)"
+          "implication": "The company is expected to maintain its current performance levels without significant changes in the next quarters.",
+          "doc": "Concall transcript (Q3 FY26)"
         },
         {
           "quarter": "Q4 FY26",
