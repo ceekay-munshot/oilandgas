@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "title": "Per-company KPIs, extracted from Screener documents",
   "generatedBy": "pipeline/extract-kpis.mjs",
-  "generatedAt": "2026-12-07T17:42:59.193Z",
+  "generatedAt": "2026-12-07T20:27:31.513Z",
   "quarters": [
     "Q3 FY26",
     "Q4 FY26",
@@ -13,11 +13,11 @@
   "note": "Each KPI value is taken straight from a company filing/PPT or a management statement on the concall - never estimated. A quarter the sources do not state is null. Trajectory flags are computed in code from the four values. sourceTags name where each value came from (framework.json). Each company carries its OWN `quarters` - the four most recent quarters its documents actually report, oldest first - so values[i] aligns to that company's quarters[i], not to the top-level list, which is only a display fallback. The window rolls forward on its own as new concalls appear on Screener.",
   "coverage": {
     "companies": 28,
-    "kpiCells": 409,
-    "realCells": 295,
+    "kpiCells": 405,
+    "realCells": 291,
     "nullCells": 114,
-    "kpis": 104,
-    "kpisWithTrend": 70
+    "kpis": 103,
+    "kpisWithTrend": 69
   },
   "companies": {
     "deep-industries": {
@@ -3142,7 +3142,7 @@
             null
           ],
           "flag": "accelerating",
-          "notes": "Q3 FY26: 8.85 $/bbl reported in concall transcript (Jan 2026), management stated would have been 10.24 $/bbl without B-80 contamination. Q4 FY26: no GRM figure stated in excerpts. Q1 FY27: no GRM figure stated (concall summary mentions inve"
+          "notes": "Q3 FY26: no GRM figure stated in excerpts. Q4 FY26: no GRM figure stated in excerpts. Q1 FY27: no GRM figure stated in excerpts. Q2 FY27: AI summary states 'Refinery GRM: $32.15/bbl pre-SAED' as a management-cited figure."
         },
         {
           "id": "marketing-margin",
@@ -3180,7 +3180,7 @@
             null
           ],
           "flag": null,
-          "notes": "No marketing margin figures in ₹/l stated for any quarter. Q1 FY27 summary mentions 'significant under-recovery' on LPG (INR 510/cylinder average, INR 680 in June) but no aggregate marketing margin per litre. Q2 FY27 summary says 'marketing"
+          "notes": "Q3 FY26: no marketing margin per liter stated. Q4 FY26: no marketing margin per liter stated. Q1 FY27: no marketing margin per liter stated. Q2 FY27: AI summary mentions 'Marketing margins improved vs significant under-recovery in quarter 1"
         },
         {
           "id": "throughput",
@@ -4291,12 +4291,12 @@
       "name": "Supreme Petrochem",
       "slug": "SPLPETRO",
       "quarters": [
-        "Q2 FY26",
         "Q3 FY26",
         "Q4 FY26",
-        "Q1 FY27"
+        "Q1 FY27",
+        "Q2 FY27"
       ],
-      "asOf": "Q1 FY27",
+      "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
       "ctxChars": 33117,
@@ -4347,10 +4347,10 @@
           "unit": "MT",
           "flagBasis": "level",
           "values": [
-            76962,
             91265,
             100664,
-            70842
+            70842,
+            95242
           ],
           "sourceTags": [
             "company-filing",
@@ -4366,11 +4366,6 @@
           ],
           "citations": [
             {
-              "doc": "Presentation - 24 Oct 2025",
-              "quote": "Total sales volume in H1-FY26 were lower by 2.3% ie from 174813 MT sold in H1-FY25 to 170826 MT in H1-FY 26",
-              "page": 15
-            },
-            {
               "doc": "Concall Transcript - 26 Jan 2026",
               "quote": "the sales volume of the manufactured products stood at 91,265 MT in Q3 as against 85,537 MT in Q3 FY'25",
               "page": 3
@@ -4384,6 +4379,11 @@
               "doc": "Presentation - 27 Jul 2026",
               "quote": "Total Sales Volume of the manufactured products in Q1FY27 was 70,842 MT",
               "page": 18
+            },
+            {
+              "doc": "Presentation - 23 Oct 2026",
+              "quote": "Quantities Sold in MT",
+              "page": 29
             }
           ],
           "oneOffs": [
@@ -4392,58 +4392,7 @@
             null,
             null
           ],
-          "flag": "inflecting-down",
-          "notes": null
-        },
-        {
-          "id": "capacity-utilisation",
-          "label": "Capacity utilisation",
-          "unit": "%",
-          "flagBasis": "level",
-          "values": [
-            79,
-            80,
-            80,
-            80
-          ],
-          "sourceTags": [
-            "company-filing",
-            "company-filing",
-            "company-filing",
-            "company-filing"
-          ],
-          "origins": [
-            "insights",
-            "insights",
-            "insights",
-            "model"
-          ],
-          "citations": [
-            {
-              "doc": "Concall Transcript - 31 Oct 2025",
-              "quote": "As far as capacity utilization is concerned in the first half of the year, we have operated at almost close to 79%",
-              "page": 5
-            },
-            {
-              "doc": "Concall Transcript - 26 Jan 2026",
-              "quote": "Our polystyrene plant operated at 80% in this quarter. Our EPS plant operated at almost 87%, 88%",
-              "page": 5
-            },
-            {
-              "doc": "Concall Transcript - 30 Apr 2026",
-              "quote": "Capacity utilization for the year for all products based on available effective expanded capacity was over 80%",
-              "page": 3
-            },
-            null
-          ],
-          "oneOffs": [
-            null,
-            null,
-            null,
-            null
-          ],
-          "flag": "steady",
-          "beyondBrief": true,
+          "flag": "inflecting-up",
           "notes": null
         }
       ]
