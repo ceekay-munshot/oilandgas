@@ -18,10 +18,10 @@ export function scrapersAvailable(env = process.env) {
 }
 
 async function viaFirecrawl(url, { apiKey, timeoutMs, formats, retries = 2 }) {
-  const res = await request('https://api.firecrawl.dev/v1/scrape', {
+  const res = await request('https://api.firecrawl.dev/v2/scrape', {
     method: 'POST',
     headers: { authorization: `Bearer ${apiKey}`, 'content-type': 'application/json' },
-    body: JSON.stringify({ url, formats, onlyMainContent: false }),
+    body: JSON.stringify({ url, formats, onlyMainContent: false, maxAge: 0 }),
     timeoutMs,
     retries
   });
