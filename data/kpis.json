@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "title": "Per-company KPIs, extracted from Screener documents",
   "generatedBy": "pipeline/extract-kpis.mjs",
-  "generatedAt": "2026-12-07T20:27:31.513Z",
+  "generatedAt": "2026-12-14T23:21:10.427Z",
   "quarters": [
     "Q3 FY26",
     "Q4 FY26",
@@ -1037,7 +1037,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 33375,
+      "ctxChars": 33416,
       "kpis": [
         {
           "id": "capex-vs-budget",
@@ -1075,7 +1075,7 @@
             null
           ],
           "flag": null,
-          "notes": "Q4 FY25: Investor PPT (Q3 FY25) shows 9M FY25 capex of ₹45,335 cr (including OPaL equity infusion of ₹18,365 cr), but does not break out Q4 FY25 alone. Concall transcript mentions FY25 total capex ~₹62,000 cr but no Q4 figure. No budget com"
+          "notes": "Q4 FY25: Investor PPT (Q3 FY25) shows 9M FY25 capex of ₹45,335 cr (including OPaL equity infusion of ₹18,365 cr), but does not break out Q4 FY25 alone. Concall transcript Q4 FY25 states full-year FY25 capex ~₹62,000 cr but not Q4 alone. No "
         },
         {
           "id": "production-volume",
@@ -1159,7 +1159,7 @@
             null
           ],
           "flag": null,
-          "notes": "Q4 FY25: Concall transcript states FY25 total 578 wells (109 exploratory + 469 development), highest in 35 years, but does not break out Q4 FY25 alone. Investor PPT shows 9M FY25 413 wells (353 development + 60 exploratory), implying Q4 = 5"
+          "notes": "Q4 FY25: Concall transcript states full-year FY25 total 578 wells (109 exploratory + 469 development), but does not break out Q4 FY25 alone. Investor PPT shows 9M FY25 total 413 wells (353 development + 60 exploratory), implying Q4 = 578 - "
         },
         {
           "id": "gas-production",
@@ -3881,7 +3881,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34123,
+      "ctxChars": 34122,
       "kpis": [
         {
           "id": "cng-png-volume-growth",
@@ -3919,7 +3919,7 @@
             null
           ],
           "flag": null,
-          "notes": "Q3 FY26 and Q4 FY26: no data in excerpts. Q1 FY27: management stated 'CNG volume of 3.76 mmscmd during this quarter compared to 3.33 mmscmd in the previous year same quarter, registering a growth of 13%'. Q2 FY27: management stated 'CNG vol"
+          "notes": "Q3 FY26: no data found. Q4 FY26: no data found. Q1 FY27: CNG volume 3.76 mmscmd vs 3.33 mmscmd prior year = 13% yoy (from Q1 FY27 concall). Q2 FY27: CNG volume 3.67 mmscmd vs 3.32 mmscmd prior year = 11% yoy (from Screener Insights and Q2 F"
         },
         {
           "id": "ebitda-per-scm",
@@ -3957,7 +3957,7 @@
             null
           ],
           "flag": "steady",
-          "notes": "Q3 FY26, Q4 FY26, Q1 FY27: not stated. Q2 FY27: the investor presentation (page 7, segmental highlights) shows CGD EBITDA margin '5.95 per scm' for Q2FY26 and '4.70 per scm' for Q2FY27. The 4.70 ₹/scm figure is the Q2 FY27 value."
+          "notes": "Q3 FY26: not stated. Q4 FY26: not stated. Q1 FY27: not stated. Q2 FY27: Investor PPT page 7 shows CGD segment EBITDA per scm of 4.70 (vs 5.95 prior year Q2 FY26). This is the only explicit EBITDA/scm figure provided in the excerpts."
         }
       ]
     },
