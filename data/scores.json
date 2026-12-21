@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "Cycle scores",
   "generatedBy": "pipeline/rescore.mjs",
-  "generatedAt": "2026-12-21T13:47:01.745Z",
+  "generatedAt": "2026-12-21T16:40:32.069Z",
   "note": "Bucket scores are the mean momentum of every flagged KPI in the group, 0-100 with 50 neutral. The previous quarter is the same calculation on a series one quarter shorter, so the change arrow is a measurement, not a memory. A group with nothing flagged scores null.",
   "sourceTag": "derived",
   "scoringVersion": 2,
@@ -343,20 +343,20 @@
   },
   "macro": {
     "supporting": 1,
-    "opposing": 1,
-    "silent": 4,
-    "macroBias": "mixed",
+    "opposing": 0,
+    "silent": 5,
+    "macroBias": "up",
     "scoreBias": "down",
-    "agree": null,
-    "conflict": false,
+    "agree": false,
+    "conflict": true,
     "tiles": [
       {
         "id": "brent",
         "label": "Crude",
-        "direction": "falling",
-        "percentile": 45,
+        "direction": null,
+        "percentile": null,
         "supports": "up",
-        "vote": "opposes"
+        "vote": "silent"
       },
       {
         "id": "crack-spread",
@@ -400,12 +400,7 @@
       }
     ]
   },
-  "stageMacro": {
-    "stageId": "mid-upcycle",
-    "expected": "crude trending up",
-    "observed": "crude falling",
-    "agrees": false
-  },
+  "stageMacro": null,
   "toneDrift": [
     {
       "companyId": "deep-industries",
@@ -507,10 +502,10 @@
   ],
   "alerts": [
     {
-      "id": "stage-macro",
+      "id": "macro-conflict",
       "severity": "review",
-      "kind": "stage-macro",
-      "text": "Flagged for review: this stage expects crude trending up, but crude falling."
+      "kind": "macro-conflict",
+      "text": "Flagged for review: the market backdrop points up while the scores are moving down."
     },
     {
       "id": "coverage-lagging",
@@ -592,7 +587,7 @@
     {
       "id": "macro",
       "label": "Macro backdrop",
-      "text": "Crude falling (45th pctile); USD/INR falling (18th pctile)."
+      "text": "USD/INR falling (18th pctile). Flagged for manual review: the backdrop and the scores disagree."
     },
     {
       "id": "divergence",
@@ -1081,12 +1076,12 @@
   ],
   "changes": [
     {
-      "kind": "none",
-      "text": "Nothing material moved since the last refresh."
+      "kind": "alert",
+      "text": "New alert: Flagged for review: the market backdrop points up while the scores are moving down."
     }
   ],
   "previous": {
-    "generatedAt": "2026-12-15T02:58:53.908Z",
+    "generatedAt": "2026-12-21T13:47:01.745Z",
     "asOf": "Q2 FY27",
     "scoringVersion": 2,
     "stageId": "mid-upcycle",
