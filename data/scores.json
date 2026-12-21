@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "Cycle scores",
   "generatedBy": "pipeline/rescore.mjs",
-  "generatedAt": "2026-12-15T02:58:53.908Z",
+  "generatedAt": "2026-12-21T13:47:01.745Z",
   "note": "Bucket scores are the mean momentum of every flagged KPI in the group, 0-100 with 50 neutral. The previous quarter is the same calculation on a series one quarter shorter, so the change arrow is a measurement, not a memory. A group with nothing flagged scores null.",
   "sourceTag": "derived",
   "scoringVersion": 2,
@@ -343,28 +343,28 @@
   },
   "macro": {
     "supporting": 1,
-    "opposing": 2,
-    "silent": 3,
-    "macroBias": "down",
+    "opposing": 1,
+    "silent": 4,
+    "macroBias": "mixed",
     "scoreBias": "down",
-    "agree": true,
+    "agree": null,
     "conflict": false,
     "tiles": [
       {
         "id": "brent",
         "label": "Crude",
         "direction": "falling",
-        "percentile": 64,
+        "percentile": 45,
         "supports": "up",
         "vote": "opposes"
       },
       {
         "id": "crack-spread",
         "label": "Crack spread",
-        "direction": "falling",
-        "percentile": 18,
+        "direction": null,
+        "percentile": null,
         "supports": "up",
-        "vote": "opposes"
+        "vote": "silent"
       },
       {
         "id": "naphtha",
@@ -592,7 +592,7 @@
     {
       "id": "macro",
       "label": "Macro backdrop",
-      "text": "Crude falling (64th pctile); Crack spread falling (18th pctile); USD/INR falling (18th pctile)."
+      "text": "Crude falling (45th pctile); USD/INR falling (18th pctile)."
     },
     {
       "id": "divergence",
@@ -1086,7 +1086,7 @@
     }
   ],
   "previous": {
-    "generatedAt": "2026-12-14T23:21:46.181Z",
+    "generatedAt": "2026-12-15T02:58:53.908Z",
     "asOf": "Q2 FY27",
     "scoringVersion": 2,
     "stageId": "mid-upcycle",

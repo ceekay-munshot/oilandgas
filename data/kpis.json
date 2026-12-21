@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "title": "Per-company KPIs, extracted from Screener documents",
   "generatedBy": "pipeline/extract-kpis.mjs",
-  "generatedAt": "2026-12-15T02:58:35.124Z",
+  "generatedAt": "2026-12-21T13:45:05.229Z",
   "quarters": [
     "Q3 FY26",
     "Q4 FY26",
@@ -32,7 +32,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 33611,
+      "ctxChars": 33681,
       "kpis": [
         {
           "id": "asset-utilisation",
@@ -120,7 +120,7 @@
             null
           ],
           "flag": null,
-          "notes": "No day-rate figures stated in any excerpt for Q3 FY26, Q4 FY26, Q1 FY27, or Q2 FY27. The Q3 FY26 concall mentions growth was 'more of volume' rather than pricing/day-rate, but no numeric day-rate is disclosed. The Q4 FY26 concall discusses "
+          "notes": "Day-rate not disclosed in any of the excerpts. The Q3 FY26 concall mentions growth was 'more of volume' rather than pricing/day-rate, but no numeric day-rate is stated. Q4 FY26, Q1 FY27, and Q2 FY27 excerpts contain no day-rate figures."
         },
         {
           "id": "order-book",
@@ -237,7 +237,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34004,
+      "ctxChars": 34071,
       "kpis": [
         {
           "id": "order-inflow",
@@ -620,7 +620,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 27908,
+      "ctxChars": 27968,
       "kpis": [
         {
           "id": "regas-utilisation",
@@ -890,7 +890,7 @@
       "asOf": "Q1 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 27843,
+      "ctxChars": 27911,
       "kpis": [
         {
           "id": "cng-png-volume-growth",
@@ -1037,7 +1037,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 33416,
+      "ctxChars": 33476,
       "kpis": [
         {
           "id": "capex-vs-budget",
@@ -1075,7 +1075,7 @@
             null
           ],
           "flag": null,
-          "notes": "Q4 FY25: Investor PPT (Q3 FY25) shows 9M FY25 capex of ₹45,335 cr (including OPaL equity infusion of ₹18,365 cr), but does not break out Q4 FY25 alone. Concall transcript Q4 FY25 states full-year FY25 capex ~₹62,000 cr but not Q4 alone. No "
+          "notes": "Q4 FY25: Investor PPT (Q3 FY25 report) shows 9M FY25 capex of ₹45,335 cr (including OPaL equity infusion of ₹18,365 cr), but does not break out Q4 FY25 alone. Concall transcript Q4 FY25 states full-year FY25 capex ~₹62,000 cr but not the Q4"
         },
         {
           "id": "production-volume",
@@ -1159,7 +1159,7 @@
             null
           ],
           "flag": null,
-          "notes": "Q4 FY25: Concall transcript states full-year FY25 total 578 wells (109 exploratory + 469 development), but does not break out Q4 FY25 alone. Investor PPT shows 9M FY25 total 413 wells (353 development + 60 exploratory), implying Q4 = 578 - "
+          "notes": "Q4 FY25: Concall transcript states full-year FY25 total 578 wells (109 exploratory + 469 development), highest in 35 years, but does not break out Q4 FY25 alone. Investor PPT shows 9M FY25 cumulative 413 wells (353 development + 60 explorat"
         },
         {
           "id": "gas-production",
@@ -1217,7 +1217,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34092,
+      "ctxChars": 34162,
       "kpis": [
         {
           "id": "capex-vs-budget",
@@ -1255,7 +1255,7 @@
             null
           ],
           "flag": null,
-          "notes": "Q3 FY26: No capex vs budget figure stated. Q4 FY26: No capex vs budget figure stated; FY26 full-year capex was ₹13,025 cr but no budget comparison given. Q1 FY27: Q1 capex spend ~₹3,050 cr stated, FY27 budget estimate ₹8,600 cr mentioned bu"
+          "notes": "Q3 FY26: No capex vs budget figure stated. Q4 FY26: FY26 full-year capex stated as ₹13,025 cr (CONCALL AI SUMMARY Q4 FY26) but no quarterly or vs-budget breakdown given. Q1 FY27: Q1 capex spend stated as ~₹3,050 cr (CONCALL AI SUMMARY Q1 FY"
         },
         {
           "id": "production-volume",
@@ -1367,7 +1367,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 32608,
+      "ctxChars": 32679,
       "kpis": [
         {
           "id": "rig-utilisation",
@@ -1405,7 +1405,7 @@
             null
           ],
           "flag": null,
-          "notes": "No offshore rig utilisation percentage explicitly stated in any of the excerpts for Q2 FY26, Q3 FY26, Q1 FY27, or Q2 FY27. The excerpts discuss rig deployment status (operating vs refurbishment), dehires, and contract awards, but do not pro"
+          "notes": "No offshore rig utilisation percentage stated in any excerpt for Q2 FY26, Q3 FY26, Q1 FY27, or Q2 FY27. The Screener Insights table shows rig counts (rigs operating overseas, number of owned rigs, number of rigs in fleet) but does not provi"
         },
         {
           "id": "charter-day-rate",
@@ -1583,7 +1583,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 33831,
+      "ctxChars": 33888,
       "kpis": [
         {
           "id": "hydrocarbon-order-inflow",
@@ -1780,7 +1780,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 33401,
+      "ctxChars": 33719,
       "kpis": [
         {
           "id": "order-book",
@@ -1864,7 +1864,7 @@
             null
           ],
           "flag": null,
-          "notes": "Q4 FY25: No order inflow figure stated for the quarter; only order book of ~₹2,100 cr as of 31 March 2025 mentioned. Q2 FY26: No single-quarter order inflow stated; management mentioned carbon steel domestic order booking in the quarter was"
+          "notes": "Q4 FY25: No order inflow figure stated for the quarter. Q2 FY26: Concall mentions INR 750 cr carbon steel domestic order booking 'in the quarter' but does not provide total pipe order inflow for Q2 FY26. Q4 FY26: No order inflow figure stat"
         }
       ]
     },
@@ -1880,7 +1880,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34120,
+      "ctxChars": 34184,
       "kpis": [
         {
           "id": "order-book",
@@ -1972,7 +1972,7 @@
             null
           ],
           "flag": null,
-          "notes": "No line-pipe order inflow figures stated for any of the four quarters (Q3 FY26, Q4 FY26, Q1 FY27, Q2 FY27). The excerpts report order book (stock measure) at various quarter-ends but do not disclose the quarterly order inflow (flow measure)"
+          "notes": "No line-pipe order inflow figures stated for Q3 FY26, Q4 FY26, Q1 FY27, or Q2 FY27. The excerpts report order book (stock measure) at various quarter-ends but do not disclose the quarterly order inflow (flow measure) for any of the four qua"
         },
         {
           "id": "line-pipe-volume",
@@ -2204,7 +2204,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34470,
+      "ctxChars": 34528,
       "kpis": [
         {
           "id": "o2c-ebitda-per-tonne",
@@ -2242,7 +2242,7 @@
             null
           ],
           "flag": null,
-          "notes": "O2C EBITDA per tonne not stated in any excerpt. Q3 FY26 concall mentions O2C EBITDA ₹17,000 cr (approx) but no throughput or per-tonne figure. Q4 FY26 concall mentions O2C EBITDA -4% YoY but no per-tonne metric. Q1 FY27 concall mentions O2C"
+          "notes": "O2C EBITDA per tonne not disclosed in any of the excerpts. The documents report O2C segment EBITDA in absolute terms (₹ crore) but do not provide throughput or per-tonne metrics for the requested quarters."
         },
         {
           "id": "petchem-margin",
@@ -2280,7 +2280,7 @@
             null
           ],
           "flag": null,
-          "notes": "Petchem margin in $/t not stated in any excerpt. Q3 FY26 concall discusses petchem deltas and demand but no aggregate margin figure. Q4 FY26 concall mentions energy shock and petchem volatility but no margin metric. Q1 FY27 concall discusse"
+          "notes": "Petchem margin ($/t) not disclosed. The Q1 FY27 and Q2 FY27 call summaries discuss petchem deltas and market conditions qualitatively (e.g., PE deltas surged, PP firm, ethane advantage) but do not state a specific margin figure in $/t for a"
         },
         {
           "id": "retail-fuel-margin",
@@ -2318,7 +2318,7 @@
             null
           ],
           "flag": null,
-          "notes": "Retail fuel margin per litre not stated in any excerpt. Q3 FY26, Q4 FY26, Q1 FY27, and Q2 FY27 concalls all discuss fuel retail operations (Jio-bp outlets count in Screener Insights) and mention under-recoveries and SAED constraints in Q1 F"
+          "notes": "Retail fuel margin (₹/l) not disclosed. The excerpts mention Jio-bp retail fuel outlet count and reference under-recoveries and SAED constraints impacting O2C, but do not state a per-litre margin for retail fuel in any of the four quarters."
         },
         {
           "id": "throughput",
@@ -2435,7 +2435,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 31398,
+      "ctxChars": 31475,
       "kpis": [
         {
           "id": "grm",
@@ -2511,7 +2511,7 @@
             null
           ],
           "flag": null,
-          "notes": "Marketing margin per litre not disclosed in any of the excerpts. The documents discuss marketing operations, volumes, and LPG under-recoveries, but do not provide a per-litre marketing margin figure for any quarter. Q2 FY26 mentions 'suppre"
+          "notes": "Marketing margin per litre not disclosed in any of the excerpts. The documents discuss marketing operations, sales volumes, and LPG under-recoveries, but do not provide a per-litre marketing margin figure for any quarter. Q2 FY26 concall me"
         },
         {
           "id": "throughput",
@@ -2852,7 +2852,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 28003,
+      "ctxChars": 34077,
       "kpis": [
         {
           "id": "grm",
@@ -2940,7 +2940,7 @@
             null
           ],
           "flag": null,
-          "notes": "Marketing margin in ₹/l not stated in any excerpt. Q1 FY26 concall mentions 'adverse marketing margins' and ₹7.5/l retail price revision but does not quantify the margin itself. Q4 FY26 concall states 'no fuel shortages' and market share ta"
+          "notes": "Marketing margin in ₹/l not disclosed in any of the excerpts. Q1 FY26 concall mentions 'adverse marketing margins' and ₹7.5/l retail price revision but does not state the actual margin level. Q4 FY26 concall states 'no further discussions o"
         },
         {
           "id": "throughput",
@@ -3104,7 +3104,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34111,
+      "ctxChars": 34189,
       "kpis": [
         {
           "id": "grm",
@@ -3142,7 +3142,7 @@
             null
           ],
           "flag": "accelerating",
-          "notes": "Q3 FY26: no GRM figure stated in excerpts. Q4 FY26: no GRM figure stated in excerpts. Q1 FY27: no GRM figure stated in excerpts. Q2 FY27: AI summary states 'Refinery GRM: $32.15/bbl pre-SAED' as a management-cited figure."
+          "notes": "Q3 FY26: 8.85 $/bbl reported in concall transcript (page 3-4), with management stating it would have been 10.24 $/bbl without the B-80 contaminated crude incident at Mumbai. Q4 FY26: No GRM figure stated in excerpts. Q1 FY27: No GRM figure "
         },
         {
           "id": "marketing-margin",
@@ -3180,7 +3180,7 @@
             null
           ],
           "flag": null,
-          "notes": "Q3 FY26: no marketing margin per liter stated. Q4 FY26: no marketing margin per liter stated. Q1 FY27: no marketing margin per liter stated. Q2 FY27: AI summary mentions 'Marketing margins improved vs significant under-recovery in quarter 1"
+          "notes": "No marketing margin per litre figures stated in any of the excerpts for Q3 FY26, Q4 FY26, Q1 FY27, or Q2 FY27. Q1 FY27 AI summary mentions 'significant under-recovery' on LPG (INR 510/cylinder average, INR 680 in June, INR 490 in July) but "
         },
         {
           "id": "throughput",
@@ -3242,7 +3242,7 @@
       "asOf": "Q1 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 31952,
+      "ctxChars": 32015,
       "kpis": [
         {
           "id": "gas-transmission-volume",
@@ -3334,7 +3334,7 @@
             null
           ],
           "flag": null,
-          "notes": "Petchem margin in $/t not stated in any of the excerpts. The Q1 FY26 concall mentions polymer segment incurred a loss of Rs 130 crores for the quarter but does not provide a per-tonne margin. Q2 FY26 and Q3 FY26 concalls do not mention petc"
+          "notes": "Petchem margin not disclosed in any of the excerpts. The documents report polymer segment PBT (Q1 FY26: loss of Rs 130 crores mentioned in Q1 FY27 call; Q2 FY26 and Q3 FY26: no segment margin stated; Q1 FY27: loss of Rs 130 crores), polymer"
         },
         {
           "id": "gas-marketing-volume",
@@ -3570,7 +3570,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34208,
+      "ctxChars": 34274,
       "kpis": [
         {
           "id": "cng-png-volume-growth",
@@ -3881,7 +3881,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34122,
+      "ctxChars": 34182,
       "kpis": [
         {
           "id": "cng-png-volume-growth",
@@ -3919,7 +3919,7 @@
             null
           ],
           "flag": null,
-          "notes": "Q3 FY26: no data found. Q4 FY26: no data found. Q1 FY27: CNG volume 3.76 mmscmd vs 3.33 mmscmd prior year = 13% yoy (from Q1 FY27 concall). Q2 FY27: CNG volume 3.67 mmscmd vs 3.32 mmscmd prior year = 11% yoy (from Screener Insights and Q2 F"
+          "notes": "Q3 FY26: no data in excerpts. Q4 FY26: no data in excerpts. Q1 FY27: CNG volume 3.76 mmscmd vs 3.33 mmscmd prior year = 13% yoy growth stated; PNG domestic 0.7 vs 0.69 prior year, PNG industrial 7.71 vs 4.71 prior year; no combined CNG+PNG "
         },
         {
           "id": "ebitda-per-scm",
@@ -3957,7 +3957,7 @@
             null
           ],
           "flag": "steady",
-          "notes": "Q3 FY26: not stated. Q4 FY26: not stated. Q1 FY27: not stated. Q2 FY27: Investor PPT page 7 shows CGD segment EBITDA per scm of 4.70 (vs 5.95 prior year Q2 FY26). This is the only explicit EBITDA/scm figure provided in the excerpts."
+          "notes": "Q3 FY26: no data in excerpts. Q4 FY26: no data in excerpts. Q1 FY27: investor presentation page 7 shows CGD segment EBITDA per scm = 4.70 for Q1 FY27. Q2 FY27: investor presentation page 7 shows CGD segment EBITDA per scm = 5.95 for Q2 FY27"
         }
       ]
     },
@@ -3973,7 +3973,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34103,
+      "ctxChars": 34170,
       "kpis": [
         {
           "id": "lpg-throughput",
@@ -4065,7 +4065,7 @@
             null
           ],
           "flag": null,
-          "notes": "Terminal utilisation % not explicitly stated in any of the excerpts for Q3 FY26, Q4 FY26, Q1 FY27, or Q2 FY27. The documents mention terminals operating at 'high utilization levels' or 'higher utilization levels' but no specific percentage "
+          "notes": "Terminal utilisation % not explicitly stated in any of the excerpts for Q3 FY26, Q4 FY26, Q1 FY27, or Q2 FY27. Management mentions 'high utilization levels' and 'improved utilization levels' at various ports qualitatively (e.g., Q3 FY26 cal"
         },
         {
           "id": "lpg-distribution-volume",
@@ -4191,7 +4191,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 33125,
+      "ctxChars": 33180,
       "kpis": [
         {
           "id": "lpg-throughput",
@@ -4283,7 +4283,7 @@
             null
           ],
           "flag": null,
-          "notes": "Terminal utilisation % not stated in any of the excerpts for Q3 FY26, Q4 FY26, Q1 FY27, or Q2 FY27. The SCREENER INSIGHTS table does not include this metric, and none of the concall transcripts mention utilisation percentages."
+          "notes": "Terminal utilisation % not stated in any of the excerpts for Q3 FY26, Q4 FY26, Q1 FY27, or Q2 FY27. The screener insights table does not include this metric, and none of the concall transcripts or investor presentations mention a specific u"
         }
       ]
     },
@@ -4299,7 +4299,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 33117,
+      "ctxChars": 33154,
       "kpis": [
         {
           "id": "sps-spread",
@@ -4409,7 +4409,7 @@
       "asOf": "Q1 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 33725,
+      "ctxChars": 33795,
       "kpis": [
         {
           "id": "lubricant-volume",
@@ -4511,7 +4511,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 33822,
+      "ctxChars": 33901,
       "kpis": [
         {
           "id": "base-oil-spread",
@@ -4671,7 +4671,7 @@
       "asOf": null,
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 8471,
+      "ctxChars": 8541,
       "kpis": [
         {
           "id": "industrial-gas-volume",
@@ -4709,7 +4709,7 @@
             null
           ],
           "flag": null,
-          "notes": "No industrial gas volume data found for Q2 FY26, Q3 FY26, Q4 FY26, or Q1 FY27. The Screener Insights table shows 'Merchant Deliveries [TPD]' for FY25 (24,854) and FY26 (25,306), which are full-year figures, not quarterly. The Investor PPT ("
+          "notes": "No industrial gas volume data found for Q2 FY26, Q3 FY26, Q4 FY26, or Q1 FY27. The Screener Insights table does not include a volume metric. The Investor PPT (Q1 FY27) shows Merchant Deliveries in TPD (25,306 for FY2026 full year and 24,854"
         }
       ]
     },
@@ -4725,7 +4725,7 @@
       "asOf": "Q1 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34289,
+      "ctxChars": 34359,
       "kpis": [
         {
           "id": "pol-lpg-lng-throughput",
@@ -4763,7 +4763,7 @@
             null
           ],
           "flag": null,
-          "notes": "No POL/LPG/LNG cargo throughput YoY growth data found in any of the excerpts for Q2 FY26, Q3 FY26, Q4 FY26, or Q1 FY27. The excerpts discuss various cargo types (containers, coal, fertilizers, liquid) but do not provide specific YoY growth "
+          "notes": "No POL/LPG/LNG cargo throughput or year-on-year growth data found in any of the excerpts for Q2 FY26, Q3 FY26, Q4 FY26, or Q1 FY27. The documents discuss various cargo types (containers, coal, fertilizers, liquid) but do not provide specifi"
         },
         {
           "id": "total-cargo-volume",
@@ -4834,7 +4834,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34335,
+      "ctxChars": 34452,
       "kpis": [
         {
           "id": "tanker-freight-rate",
@@ -5174,7 +5174,7 @@
       "asOf": "Q4 FY26",
       "provider": "openai",
       "model": "gpt-4o",
-      "ctxChars": 21499,
+      "ctxChars": 21567,
       "kpis": [
         {
           "id": "freight-rate",
@@ -5259,7 +5259,7 @@
       "asOf": "Q4 FY26",
       "provider": "openai",
       "model": "gpt-4o",
-      "ctxChars": 15930,
+      "ctxChars": 15995,
       "kpis": [
         {
           "id": "order-book",
@@ -5298,7 +5298,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 33767,
+      "ctxChars": 33851,
       "kpis": [
         {
           "id": "order-book",

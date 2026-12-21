@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "Screener Premium Investors -> Insights, per company",
   "generatedBy": "pipeline/scrape-screener.mjs",
-  "generatedAt": "2026-12-15T02:56:51.374Z",
+  "generatedAt": "2026-12-21T13:37:41.366Z",
   "note": "Structured operational rows lifted straight from Screener's Insights grid - already per-period, so no model is involved and nothing is estimated. `view` says whether the quarterly or yearly toggle was captured; some rows (reserves, RRR) are only ever published annually. A blank period is null, never 0. Units come from the row label.",
   "companies": {
     "deep-industries": {
@@ -3275,91 +3275,99 @@
       "toggled": "/insights/company/2693/quarter/?is_consolidated=1",
       "note": null,
       "periods": [
-        "Jul 2020",
-        "May 2021",
-        "Aug 2021",
         "Feb 2022",
+        "Aug 2022",
         "Jan 2023",
+        "May 2023",
         "Oct 2023",
-        "May 2024",
+        "Mar 2024",
         "Nov 2024",
         "Jun 2025",
-        "Sep 2025",
-        "May 2026",
+        "Nov 2025",
+        "Mar 2026",
+        "Jun 2026",
         "Sep 2026"
       ],
       "periodsIso": [
-        "2020-07",
-        "2021-05",
-        "2021-08",
         "2022-02",
+        "2022-08",
         "2023-01",
+        "2023-05",
         "2023-10",
-        "2024-05",
+        "2024-03",
         "2024-11",
         "2025-06",
-        "2025-09",
-        "2026-05",
+        "2025-11",
+        "2026-03",
+        "2026-06",
         "2026-09"
       ],
       "rows": [
         {
-          "label": "Order Book (Standalone)",
-          "unit": "INR Crores",
+          "label": "Order book - total (standalone)",
+          "unit": "INR crore",
           "scope": "Standalone data",
           "values": [
-            null,
-            1498,
-            1600,
             1900,
-            null,
+            2345,
+            3200,
+            2440,
             2979,
-            2400,
+            null,
             2900,
+            2100,
+            2000,
             null,
-            null,
-            2160,
+            2000,
             2600
           ],
           "citations": [
-            null,
-            {
-              "doc": "Concall Transcript - 07 Jun 2021",
-              "quote": "order on-hand that is on May 1st about 1498 crores total",
-              "page": 3
-            },
-            {
-              "doc": "Concall Transcript - 04 Aug 2021",
-              "quote": "Order in hands is a reasonable one, good one say about Rs. 1600 Crores",
-              "page": 3
-            },
             {
               "doc": "Concall Transcript - 14 Feb 2022",
-              "quote": "Orders on hand as on 1st February was 1,900 crores",
-              "page": 3
-            },
-            null,
-            {
-              "doc": "Concall Transcript - 07 Nov 2023",
-              "quote": "Orders on hand as on 1st October is INR2,979 crores",
+              "quote": "Orders on hand as on 1st February was 1,900 crores of which roughly 665 crores is stainless-steel and balance is carbon steel.",
               "page": 3
             },
             {
-              "doc": "Concall Transcript - 21 May 2024",
-              "quote": "As on 1st May it is close to Rs. 2,400 crores",
-              "page": 8
-            },
-            {
-              "doc": "Concall Transcript - 21 Nov 2024",
-              "quote": "Our orders on hand as on 1st November was approximately Rs. 2,900 plus crores",
+              "doc": "Concall Transcript - 10 Aug 2022",
+              "quote": "Our orders on hand as on 1st August is Rs. 2,345 crores of which exports is Rs. 455 crores.",
               "page": 4
             },
-            null,
+            {
+              "doc": "Concall Transcript - 11 Nov 2022",
+              "quote": "Our order book as on 1st October 2022 is INR 2,946 crores, which as of 1st November is roughly INR 3,200 crores.",
+              "page": 3
+            },
+            {
+              "doc": "Concall Transcript - 15 May 2023",
+              "quote": "As of 1st May, we were having close to INR557 crores of export orders out of INR2,440 crores of total order books..",
+              "page": 13
+            },
+            {
+              "doc": "Concall Transcript - 07 Nov 2023",
+              "quote": "Orders on hand as on 1st October is INR2,979 crores.",
+              "page": 3
+            },
             null,
             {
-              "doc": "Annual Report - 31 Mar 2026",
-              "quote": "₹2,160 Crores Order Book",
-              "page": 8
+              "doc": "Concall Transcript - 21 Nov 2024",
+              "quote": "Our orders on hand as on 1st November was approximately Rs. 2,900 plus crores.",
+              "page": 4
+            },
+            {
+              "doc": "Concall Transcript - 21 May 2025",
+              "quote": "our order book as on 31st March was close to Rs. 2,100 crores.",
+              "page": 4
+            },
+            {
+              "doc": "Concall Transcript - 13 Nov 2025",
+              "quote": "We already have orders of roughly 2,000-2,050 in hand.",
+              "page": 9
+            },
+            null,
+            {
+              "doc": "Presentation - 07 Aug 2026",
+              "quote": "Order book increased to INR 2000+ crores",
+              "page": 6
             },
             {
               "doc": "Presentation - 06 Nov 2026",
@@ -3369,99 +3377,156 @@
           ]
         },
         {
-          "label": "Carbon Steel Installed Capacity",
-          "unit": "Tonnes Per Annum (TPA)",
+          "label": "Installed capacity - carbon steel pipes",
+          "unit": "tonnes per annum",
           "scope": "Standalone data",
           "values": [
-            510000,
-            null,
-            null,
-            null,
-            510000,
-            null,
             null,
             null,
             510000,
             null,
             null,
+            510000,
+            null,
+            510000,
+            null,
+            null,
+            750000,
             null
           ],
           "citations": [
-            {
-              "doc": "Credit Rating - 22 Jul 2020",
-              "quote": "carbon steel pipes (installed capacity of 5,10,000 tpa [3,60,000 available and 1,50,000 in pipeline] of LSAW, HSAW, circumferential seam submerged arc welded [CSAW], and ERW pipes)",
-              "page": 1
-            },
-            null,
             null,
             null,
             {
               "doc": "Credit Rating - 06 Jan 2023",
-              "quote": "carbon steel pipes (5,10,000 TPA) of LSAW, HSAW, circumferential seam submerged arc welded, and ERW pipes",
+              "quote": "manufactures a wide range of welded and seamless SSTP (installed capacity of 61,500 TPA) and carbon steel pipes (5,10,000 TPA) of LSAW, HSAW, circumferential seam submerged arc welded, and ERW pipes.",
               "page": 1
             },
-            null,
             null,
             null,
             {
+              "doc": "Credit Rating - 15 Mar 2024",
+              "quote": "manufactures a wide range of welded and seamless SSTP (installed capacity of 61,500 TPA) and carbon steel pipes (5,10,000 TPA) of LSAW, HSAW, circumferential seam submerged arc welded, and ERW pipes.",
+              "page": 1
+            },
+            null,
+            {
               "doc": "Credit Rating - 11 Jun 2025",
-              "quote": "carbon steel pipes (5,10,000 TPA) of LSAW, HSAW, circumferential seam submerged arc welded and ERW pipes",
+              "quote": "manufactures a wide range of welded and seamless SSTP (installed capacity of 61,500 TPA) and carbon steel pipes (5,10,000 TPA) of LSAW, HSAW, circumferential seam submerged arc welded and ERW pipes.",
               "page": 1
             },
             null,
             null,
+            {
+              "doc": "Credit Rating - 09 Sep 2026",
+              "quote": "aggregate pipe manufacturing capacity increasing to 7.5 lakh TPA as on June 30, 2026",
+              "page": 1
+            },
             null
           ]
         },
         {
-          "label": "Stainless Steel Installed Capacity",
-          "unit": "Tonnes Per Annum (TPA)",
+          "label": "Installed capacity - stainless steel tubes and pipes",
+          "unit": "tonnes per annum",
           "scope": "Standalone data",
           "values": [
-            61500,
-            null,
-            null,
-            null,
-            61500,
-            null,
             null,
             null,
             61500,
             null,
             null,
-            null
+            61500,
+            null,
+            61500,
+            null,
+            null,
+            null,
+            61500
           ],
           "citations": [
-            {
-              "doc": "Credit Rating - 22 Jul 2020",
-              "quote": "manufactures a wide range of welded and seamless SSTP (installed capacity of 61,500 tpa [31,500 available and 30,000 in pipeline])",
-              "page": 1
-            },
-            null,
             null,
             null,
             {
               "doc": "Credit Rating - 06 Jan 2023",
-              "quote": "manufactures a wide range of welded and seamless SSTP (installed capacity of 61,500 TPA)",
+              "quote": "manufactures a wide range of welded and seamless SSTP (installed capacity of 61,500 TPA) and carbon steel pipes (5,10,000 TPA) of LSAW, HSAW, circumferential seam submerged arc welded, and ERW pipes.",
+              "page": 1
+            },
+            null,
+            null,
+            {
+              "doc": "Credit Rating - 15 Mar 2024",
+              "quote": "manufactures a wide range of welded and seamless SSTP (installed capacity of 61,500 TPA) and carbon steel pipes (5,10,000 TPA) of LSAW, HSAW, circumferential seam submerged arc welded, and ERW pipes.",
+              "page": 1
+            },
+            null,
+            {
+              "doc": "Credit Rating - 11 Jun 2025",
+              "quote": "manufactures a wide range of welded and seamless SSTP (installed capacity of 61,500 TPA) and carbon steel pipes (5,10,000 TPA) of LSAW, HSAW, circumferential seam submerged arc welded and ERW pipes.",
               "page": 1
             },
             null,
             null,
             null,
             {
-              "doc": "Credit Rating - 11 Jun 2025",
-              "quote": "manufactures a wide range of welded and seamless SSTP (installed capacity of 61,500 tonne per annum (TPA))",
+              "doc": "Credit Rating - 09 Sep 2026",
+              "quote": "has steadily expanded its stainless-steel pipe capacity to 61,500 tonne per annum (TPA)",
               "page": 1
+            }
+          ]
+        },
+        {
+          "label": "Order book - export component",
+          "unit": "INR crore",
+          "scope": "Standalone data",
+          "values": [
+            null,
+            455,
+            null,
+            557,
+            605,
+            null,
+            null,
+            null,
+            null,
+            null,
+            697,
+            null
+          ],
+          "citations": [
+            null,
+            {
+              "doc": "Concall Transcript - 10 Aug 2022",
+              "quote": "Our orders on hand as on 1st August is Rs. 2,345 crores of which exports is Rs. 455 crores.",
+              "page": 4
+            },
+            null,
+            {
+              "doc": "Concall Transcript - 15 May 2023",
+              "quote": "As of 1st May, we were having close to INR557 crores of export orders out of INR2,440 crores of total order books..",
+              "page": 13
+            },
+            {
+              "doc": "Concall Transcript - 07 Nov 2023",
+              "quote": "So our order book stands currently at INR2,975 crores, of which domestic is INR2,370 crores, and balance is exports.",
+              "page": 12
             },
             null,
             null,
+            null,
+            null,
+            null,
+            {
+              "doc": "Concall Transcript - 20 May 2026",
+              "quote": "And out of this INR2,162 crores, INR697 crores was the export component, okay?",
+              "page": 8
+            },
             null
           ]
         },
         {
-          "label": "Ratnamani Finow Spooling Solutions (RFSS) Revenue",
-          "unit": "INR Crores",
-          "scope": null,
+          "label": "Ratnamani Finow (RFSS) pipe spooling capacity",
+          "unit": "tonnes per annum",
+          "scope": "Standalone data",
           "values": [
             null,
             null,
@@ -3471,10 +3536,10 @@
             null,
             null,
             null,
-            null,
-            110,
-            null,
-            157
+            1500,
+            1200,
+            1400,
+            7000
           ],
           "citations": [
             null,
@@ -3485,25 +3550,34 @@
             null,
             null,
             null,
-            null,
             {
-              "doc": "Concall Transcript - 12 Nov 2026",
-              "quote": "At Ratnamani Finow Spooling Solutions, quarterly revenue increased to INR157 crores from INR110 crores.",
-              "page": 4
+              "doc": "Concall Transcript - 13 Nov 2025",
+              "quote": "So, our capacity currently is close to 1,500 tons for the nuclear industry.",
+              "page": 6
             },
-            null,
             {
-              "doc": "Concall Transcript - 12 Nov 2026",
-              "quote": "At Ratnamani Finow Spooling Solutions, quarterly revenue increased to INR157 crores from INR110 crores.",
-              "page": 4
+              "doc": "Presentation - 16 May 2026",
+              "quote": "our capacity from 1,200 MT to 4,000 MT annually",
+              "page": 24
+            },
+            {
+              "doc": "Presentation - 07 Aug 2026",
+              "quote": "our capacity from 1,400 MT to 4,000 MT annually",
+              "page": 24
+            },
+            {
+              "doc": "Presentation - 06 Nov 2026",
+              "quote": "Post-expansion annual capacity of 7,000 MT: pipe spools 4,000 MT, induction bends 2,500 MT (two Schäfer hot induction bending machines) and hangers & supports 500 MT.",
+              "page": 24
             }
           ]
         },
         {
-          "label": "Ravi Technoforge Revenue",
-          "unit": "INR Crores",
-          "scope": null,
+          "label": "Order book - stainless steel division",
+          "unit": "INR crore",
+          "scope": "Standalone data",
           "values": [
+            665,
             null,
             null,
             null,
@@ -3513,31 +3587,30 @@
             null,
             null,
             null,
-            96,
-            null,
-            99
+            531,
+            null
           ],
           "citations": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
             {
-              "doc": "Concall Transcript - 12 Nov 2026",
-              "quote": "Coming to Ravi Technoforge, quarterly revenue increased to INR99 crores from INR96 crores in the corresponding quarter last year.",
-              "page": 4
+              "doc": "Concall Transcript - 14 Feb 2022",
+              "quote": "Orders on hand as on 1st February was 1,900 crores of which roughly 665 crores is stainless-steel and balance is carbon steel.",
+              "page": 3
             },
             null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
             {
-              "doc": "Concall Transcript - 12 Nov 2026",
-              "quote": "Coming to Ravi Technoforge, quarterly revenue increased to INR99 crores from INR96 crores in the corresponding quarter last year.",
-              "page": 4
-            }
+              "doc": "Concall Transcript - 20 May 2026",
+              "quote": "As of 1st May, it was INR2,162 crores, out of which INR531 crores was stainless steel and INR1,631 crores was carbon steel.",
+              "page": 8
+            },
+            null
           ]
         }
       ]
@@ -12441,242 +12514,245 @@
       "toggled": "/insights/company/294/quarter/?is_consolidated=1",
       "note": null,
       "periods": [
-        "Jul 2020",
-        "Jun 2021",
+        "Aug 2022",
         "Dec 2022",
         "Jul 2023",
-        "Dec 2023",
-        "Jun 2024",
+        "Apr 2024",
         "Sep 2024",
         "Dec 2024",
+        "Mar 2025",
         "Aug 2025",
         "Nov 2025",
         "Mar 2026",
-        "Aug 2026"
+        "Jun 2026",
+        "Sep 2026"
       ],
       "periodsIso": [
-        "2020-07",
-        "2021-06",
+        "2022-08",
         "2022-12",
         "2023-07",
-        "2023-12",
-        "2024-06",
+        "2024-04",
         "2024-09",
         "2024-12",
+        "2025-03",
         "2025-08",
         "2025-11",
         "2026-03",
-        "2026-08"
+        "2026-06",
+        "2026-09"
       ],
       "rows": [
         {
-          "label": "Total Order Book (ex-GST, ex-Kuiper)",
-          "unit": "Rs Crore",
-          "scope": null,
+          "label": "Order book (third-party orders, excluding Kuiper)",
+          "unit": "INR crore",
+          "scope": "Standalone data",
           "values": [
-            null,
-            null,
+            500,
             683,
             949,
-            832,
-            1022,
+            1086,
             997,
             1150,
+            973,
             1688,
             2005,
-            null,
-            1754
+            1750,
+            1754,
+            1633
           ],
           "citations": [
-            null,
-            null,
+            {
+              "doc": "Concall Transcript - 18 Aug 2022",
+              "quote": "The total order book of the company comprises of all the 3 segments currently is in excess of Rs. 500 crores.",
+              "page": 4
+            },
             {
               "doc": "Credit Rating - 09 Feb 2023",
-              "quote": "AESL had an order book of around INR6,829.8 million",
+              "quote": "As of December 2022, AESL had an order book of around INR6,829.8 million",
               "page": 1
             },
             {
               "doc": "Credit Rating - 17 Aug 2023",
-              "quote": "AESL had an order book of around INR9,490 million",
+              "quote": "As of July 2023, AESL had an order book of around INR9,490 million",
               "page": 1
             },
             {
-              "doc": "Presentation - 30 Jan 2024",
-              "quote": "Total Order Book worth ~ Rs 832 Crs (third party contracts)",
-              "page": 21
-            },
-            {
-              "doc": "Presentation - 12 Aug 2024",
-              "quote": "The total order book as of now is ~Rs 1,022 crores",
-              "page": 6
+              "doc": "Credit Rating - 09 Aug 2024",
+              "quote": "As of April 2024, AESL had an unexecuted order book of around INR10,858.48 million",
+              "page": 1
             },
             {
               "doc": "Presentation - 12 Nov 2024",
-              "quote": "The total order book as of now is ~Rs 997 crores",
-              "page": 6
-            },
-            {
-              "doc": "Presentation - 12 Feb 2025",
-              "quote": "The total order book as of now is ~Rs 1,150 crores",
-              "page": 6
-            },
-            {
-              "doc": "Presentation - 12 Aug 2025",
-              "quote": "The total order book stands at ~ Rs 1,688 crore (as on 12th August 2025)",
-              "page": 6
-            },
-            {
-              "doc": "Presentation - 14 Nov 2025",
-              "quote": "The total order book stands at ~ Rs 2,005 crore* (as on 14th November 2025)",
-              "page": 6
-            },
-            null,
-            {
-              "doc": "Presentation - 13 Aug 2026",
-              "quote": "Our standalone order book (ex Kuiper) stood at ~ Rs 1754 crore",
-              "page": 8
-            }
-          ]
-        },
-        {
-          "label": "Total Active Service Contracts",
-          "unit": "count",
-          "scope": null,
-          "values": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            12,
-            14,
-            15,
-            13,
-            16,
-            null,
-            null
-          ],
-          "citations": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            {
-              "doc": "Presentation - 12 Aug 2024",
-              "quote": "O&M 4 contracts (Suvali, Amguri, PY-3, AGCL); Infra/CHP 6 contracts (Gevra, Hura, Singreni, Tamil Nadu, PKOCP, Rajmahal); Seismic 2 contracts (Gujarat, Baradih)",
-              "page": 34
-            },
-            {
-              "doc": "Presentation - 12 Nov 2024",
-              "quote": "O&M Suvali, Amguri, PY-3, AGCL; INFRA/CHP Gevra, Hura, Singreni, Tamil Nadu, Karo, PKOCP, Rajmahal; Seismic Gujarat, Baradih, Rajasthan Basin",
+              "quote": "Total Order Book* worth ~ ₹ 997 Crs (third party contracts) with majority orders to be executed over next 24 months",
               "page": 14
             },
             {
               "doc": "Presentation - 12 Feb 2025",
-              "quote": "O&M Suvali, Amguri, PY-3, AGCL; INFRA/CHP Gevra, Hura, Singreni, Tamil Nadu, Karo, PKOCP, Rajmahal; Seismic Gujarat, Baradih, Rajasthan Basin, Baramura",
+              "quote": "Total Order Book* worth ~ ₹ 1,150 Crs (third party contracts) with majority orders to be executed over next 24 months",
               "page": 12
+            },
+            {
+              "doc": "Presentation - 16 May 2025",
+              "quote": "Total Order Book* worth ~ Rs 973 Crs (third party contracts) provides strong revenue visibility",
+              "page": 17
             },
             {
               "doc": "Presentation - 12 Aug 2025",
-              "quote": "O&M Suvali, Amguri, PY-3, AGCL, Rajasthan; INFRA/CHP Gevra, Hura, Singreni, Karo, PKOCP, Rajmahal; Seismic Gujarat, Rajasthan Basin",
-              "page": 12
-            },
-            {
-              "doc": "Presentation - 14 Nov 2025",
-              "quote": "O&M Suvali, Amguri, PY-3, AGCL, Rajasthan; INFRA/CHP Gevra, Hura, Singreni, Karo, PKOCP, Rajmahal, Odisha; Seismic Gujarat, Rajasthan Basin, Chattisgarh, Jharkhand",
+              "quote": "Total Order Book* worth ~ Rs 1,688 Crs (third party contracts) provides strong revenue visibility",
               "page": 13
             },
-            null,
-            null
-          ]
-        },
-        {
-          "label": "Kuiper Monthly Revenue Run-Rate",
-          "unit": "Rs Crore per month",
-          "scope": null,
-          "values": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            40,
-            45,
-            null
-          ],
-          "citations": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
             {
               "doc": "Presentation - 14 Nov 2025",
-              "quote": "Kuiper is operating at a monthly run rate of Rs 40 crores",
-              "page": 15
+              "quote": "Total Order Book* worth ~ Rs 2,005 Crs (third party contracts) provides strong revenue visibility",
+              "page": 14
             },
             {
               "doc": "Presentation - 19 May 2026",
-              "quote": "₹40–50 Cr/month run-rate",
-              "page": 27
-            },
-            null
-          ]
-        },
-        {
-          "label": "Seismic Equipment - Channels",
-          "unit": "channels",
-          "scope": null,
-          "values": [
-            16000,
-            30000,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
-          ],
-          "citations": [
-            {
-              "doc": "Presentation - 29 Jul 2020",
-              "quote": "~16,000 Wireless and Cabled channels",
-              "page": 18
+              "quote": "Standalone Order Book worth ~ Rs 1,750 crore (excluding Kuiper) provides strong revenue visibility",
+              "page": 34
             },
             {
-              "doc": "Presentation - 21 Jun 2021",
-              "quote": "~30,000 Wireless and Cabled channels",
+              "doc": "Presentation - 13 Aug 2026",
+              "quote": "Total Order Book* worth ~ Rs 1,754 crore (third party contracts) provides strong revenue visibility",
+              "page": 26
+            },
+            {
+              "doc": "Presentation - 30 Oct 2026",
+              "quote": "Total Order Book* worth ~INR 1,633 crore (third-party contracts) provides strong revenue visibility",
               "page": 15
+            }
+          ]
+        },
+        {
+          "label": "Mineral / coal handling (CHP) share of order book",
+          "unit": "% of order book",
+          "scope": "Standalone data",
+          "values": [
+            null,
+            null,
+            null,
+            61.09,
+            56,
+            43,
+            36,
+            19.3,
+            33.2,
+            32,
+            40,
+            41
+          ],
+          "citations": [
+            null,
+            null,
+            null,
+            {
+              "doc": "Credit Rating - 09 Aug 2024",
+              "quote": "INR6,633.61 million (61.09%) pertains to the EPC segment",
+              "page": 1
             },
+            {
+              "doc": "Presentation - 12 Nov 2024",
+              "quote": "INFRA/CHP 56% Order Book",
+              "page": 14
+            },
+            {
+              "doc": "Presentation - 12 Feb 2025",
+              "quote": "INFRA/CHP 43% Order Book",
+              "page": 12
+            },
+            {
+              "doc": "Presentation - 16 May 2025",
+              "quote": "INFRA/CHP 36% Order Book",
+              "page": 17
+            },
+            {
+              "doc": "Presentation - 12 Aug 2025",
+              "quote": "INFRA/CHP 19.3% Order Book",
+              "page": 13
+            },
+            {
+              "doc": "Presentation - 14 Nov 2025",
+              "quote": "INFRA/CHP 33.2% Order Book",
+              "page": 14
+            },
+            {
+              "doc": "Presentation - 19 May 2026",
+              "quote": "Mineral Services 32% Order Book",
+              "page": 34
+            },
+            {
+              "doc": "Presentation - 13 Aug 2026",
+              "quote": "Mineral Services 40% Order Book",
+              "page": 26
+            },
+            {
+              "doc": "Presentation - 30 Oct 2026",
+              "quote": "Mineral Services 41% of Order Book",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "label": "Seismic services share of order book",
+          "unit": "% of order book",
+          "scope": "Standalone data",
+          "values": [
             null,
             null,
             null,
+            5.53,
+            11,
+            8,
+            8,
+            5.5,
+            4.4,
+            null,
+            null,
+            null
+          ],
+          "citations": [
             null,
             null,
             null,
-            null,
+            {
+              "doc": "Credit Rating - 09 Aug 2024",
+              "quote": "the balance INR600.57 million to the seismic segment (5.53%)",
+              "page": 1
+            },
+            {
+              "doc": "Presentation - 12 Nov 2024",
+              "quote": "Seismic 11 % Order Book",
+              "page": 14
+            },
+            {
+              "doc": "Credit Rating - 21 Mar 2025",
+              "quote": "remaining 8% pertains to seismic services",
+              "page": 1
+            },
+            {
+              "doc": "Presentation - 16 May 2025",
+              "quote": "Seismic 8% Order Book",
+              "page": 17
+            },
+            {
+              "doc": "Presentation - 12 Aug 2025",
+              "quote": "Seismic 5.5% Order Book",
+              "page": 13
+            },
+            {
+              "doc": "Presentation - 14 Nov 2025",
+              "quote": "Seismic 4.4% Order Book",
+              "page": 14
+            },
             null,
             null,
             null
           ]
         },
         {
-          "label": "Mineral Services Share of Order Book",
-          "unit": "% of Order Book",
-          "scope": null,
+          "label": "Hydrocarbon reserves of Oilmax assets (to be merged into AESL)",
+          "unit": "million barrels",
+          "scope": "Standalone data",
           "values": [
             null,
             null,
@@ -12686,10 +12762,10 @@
             null,
             null,
             null,
-            null,
-            null,
-            null,
-            40
+            70,
+            70,
+            70,
+            70
           ],
           "citations": [
             null,
@@ -12700,20 +12776,32 @@
             null,
             null,
             null,
-            null,
-            null,
-            null,
+            {
+              "doc": "Presentation - 06 Sep 2025",
+              "quote": "Owns around ~70 million barrels of hydrocarbon reserves, providing a solid foundation for future growth",
+              "page": 12
+            },
+            {
+              "doc": "Annual Report - 31 Mar 2026",
+              "quote": "~70 Million barrels of hydrocarbon reserves",
+              "page": 14
+            },
+            {
+              "doc": "Presentation - 19 May 2026",
+              "quote": "Brings five oil & gas blocks, including one CBM asset, and ~70 mn barrels of hydrocarbon reserves",
+              "page": 21
+            },
             {
               "doc": "Presentation - 13 Aug 2026",
-              "quote": "with ~ 60% contribution from Oil & Gas, ~ 40 % from Mineral services",
-              "page": 8
+              "quote": "Brings 5 O&G blocks and ~70 mn barrels of hydrocarbon reserves, with 2–3x upside potential",
+              "page": 21
             }
           ]
         },
         {
-          "label": "Oil & Gas Share of Order Book",
-          "unit": "% of Order Book",
-          "scope": null,
+          "label": "Indrora / Mewad block oil production",
+          "unit": "barrels of oil per day",
+          "scope": "Standalone data",
           "values": [
             null,
             null,
@@ -12723,10 +12811,10 @@
             null,
             null,
             null,
-            null,
-            null,
-            null,
-            60
+            100,
+            100,
+            200,
+            250
           ],
           "citations": [
             null,
@@ -12737,18 +12825,30 @@
             null,
             null,
             null,
-            null,
-            null,
-            null,
             {
-              "doc": "Presentation - 13 Aug 2026",
-              "quote": "with ~ 60% contribution from Oil & Gas, ~ 40 % from Mineral services",
+              "doc": "Concall Transcript - 12 Sep 2025",
+              "quote": "Indrora field in Gandhinagar is already producing. It's producing about 100 barrels a day.",
               "page": 8
+            },
+            {
+              "doc": "Annual Report - 31 Mar 2026",
+              "quote": "the NM-01 well began producing approximately 100 barrels of oil per day, with a further well, NM-02, under testing",
+              "page": 21
+            },
+            {
+              "doc": "Concall Transcript - 26 May 2026",
+              "quote": "We're already producing in excess of 200 barrels.",
+              "page": 12
+            },
+            {
+              "doc": "Presentation - 30 Oct 2026",
+              "quote": "Producing 250 BOE / day",
+              "page": 24
             }
           ]
         },
         {
-          "label": "Oilmax Production (BOE per day)",
+          "label": "Group oil & gas production (Oilmax assets, to be merged into AESL)",
           "unit": "BOE per day",
           "scope": "Standalone data",
           "values": [
@@ -12761,8 +12861,8 @@
             null,
             null,
             null,
-            null,
-            null,
+            2500,
+            2500,
             2500
           ],
           "citations": [
@@ -12775,12 +12875,20 @@
             null,
             null,
             null,
-            null,
-            null,
+            {
+              "doc": "Annual Report - 31 Mar 2026",
+              "quote": "Adds upstream oil & gas assets with current production of ~2,500 BOPD, targeted to ~10,000 BOPD by 2028-29/2029-30",
+              "page": 14
+            },
+            {
+              "doc": "Presentation - 19 May 2026",
+              "quote": "Adds upstream oil & gas assets with current production of ~2,500 BOPD, targeted to ~10,000 BOPD by FY29/FY30",
+              "page": 21
+            },
             {
               "doc": "Presentation - 13 Aug 2026",
-              "quote": "~ 2500 boepd now",
-              "page": 19
+              "quote": "Adds upstream oil & gas assets with current production of ~2500 BOPD, targeting ~10,000 BOPD by FY29/FY30",
+              "page": 21
             }
           ]
         }

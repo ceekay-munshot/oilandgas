@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "title": "Concall summary, PPT & transcript manifest",
   "generatedBy": "pipeline/scrape-screener.mjs",
-  "generatedAt": "2026-12-15T02:58:19.902Z",
+  "generatedAt": "2026-12-21T13:39:11.948Z",
   "cacheDir": "pipeline/cache/docs",
   "sourcePriority": [
     "financials.json analysis (Screener Pros/Cons - the cheapest summary)",
@@ -743,9 +743,9 @@
           "periodIso": "2025-11",
           "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6a452d1f-2aef-47fe-a744-4411444ad183.pdf",
           "source": "bseindia.com",
-          "status": "not_pdf",
-          "chars": 0,
-          "pages": null,
+          "status": "ok",
+          "chars": 40053,
+          "pages": 18,
           "via": "browser",
           "cache": "pipeline/cache/docs/PETRONET/transcript-2025-11.txt"
         },
@@ -2201,16 +2201,15 @@
       "ppt": {
         "type": "ppt",
         "role": "ppt",
-        "period": "Jul 2026",
-        "periodIso": "2026-07",
-        "url": "https://www.bharatpetroleum.in/images/files/investor-presentation-q1-2026-27-upload.pdf",
-        "source": "bharatpetroleum.in",
-        "status": "http_403",
-        "chars": 0,
-        "pages": null,
+        "period": "Dec 2026",
+        "periodIso": "2026-12",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=39afbd8f-5e4d-431e-a981-b1f1931f84b8.pdf",
+        "source": "bseindia.com",
+        "status": "ok",
+        "chars": 21236,
+        "pages": 26,
         "via": "browser",
-        "cache": "pipeline/cache/docs/BPCL/ppt-2026-07.txt",
-        "error": "Every scraper failed for https://www.bharatpetroleum.in/images/files/investor-presentation-q1-2026-27-upload.pdf (firecrawl: 401 Unauthorized for https://api.fi"
+        "cache": "pipeline/cache/docs/BPCL/ppt-2026-12.txt"
       },
       "transcripts": [
         {
@@ -2354,12 +2353,12 @@
           "periodIso": "2026-03",
           "url": "https://www.screener.in/concalls/summary/23241025/",
           "source": "screener.in",
-          "status": "ok",
-          "chars": 10349,
+          "status": "gated",
+          "chars": 72,
           "pages": null,
           "via": "browser",
           "cache": "pipeline/cache/docs/HINDPETRO/summary-2026-03.txt",
-          "sample": "Executive snapshot (FY26 / Q4) — profitability peak, balance-sheet deleveraging, near-term earnings cliff Management framed the quarter against “turbulent times"
+          "sample": "Limit exceeded - Please try again later Limit: 80 summaries in 24 hours."
         },
         {
           "type": "summary",
@@ -4427,7 +4426,7 @@
       "view": "consolidated",
       "url": "https://www.screener.in/company/GESHIP/consolidated/",
       "analysis": {
-        "pros": 4,
+        "pros": 5,
         "cons": 2
       },
       "summariesAvailable": 44,
