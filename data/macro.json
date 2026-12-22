@@ -2,15 +2,15 @@
   "schemaVersion": 2,
   "title": "Market backdrop",
   "generatedBy": "pipeline/fetch-macro.mjs",
-  "generatedAt": "2026-12-21T16:20:07.396Z",
+  "generatedAt": "2026-12-22T14:30:39.009Z",
   "note": "Fetched from public sources. Series that could not be fetched are written with an empty series array and status \"awaiting\" - never estimated, never carried forward. Each line holds monthly points, oldest first.",
   "months": 12,
   "flatBandPct": 1.5,
   "flagLookbackMonths": 3,
   "coverage": {
-    "tilesLive": 5,
+    "tilesLive": 6,
     "tilesTotal": 6,
-    "linesLive": 5,
+    "linesLive": 8,
     "linesTotal": 9
   },
   "tiles": [
@@ -24,9 +24,9 @@
       "supports": "up",
       "supportsWhy": "Dearer crude pays for more drilling and new projects.",
       "status": "live",
-      "source": null,
-      "sourceTag": "unknown",
-      "asOf": null,
+      "source": "FRED / U.S. EIA, Europe Brent spot FOB (DCOILBRENTEU), monthly mean of daily",
+      "sourceTag": "official",
+      "asOf": "2026-12-01",
       "lines": [
         {
           "id": "brent",
@@ -34,12 +34,61 @@
           "shortLabel": "Brent",
           "color": "#E8590C",
           "primary": true,
-          "status": "awaiting",
-          "source": null,
-          "sourceTag": "unknown",
-          "asOf": null,
-          "series": [],
-          "awaitingReason": "403 Forbidden for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU"
+          "status": "live",
+          "source": "FRED / U.S. EIA, Europe Brent spot FOB (DCOILBRENTEU), monthly mean of daily",
+          "sourceTag": "official",
+          "asOf": "2026-12-01",
+          "series": [
+            {
+              "date": "2026-01-01",
+              "value": 63.58
+            },
+            {
+              "date": "2026-02-01",
+              "value": 70.89
+            },
+            {
+              "date": "2026-03-01",
+              "value": 103.13
+            },
+            {
+              "date": "2026-04-01",
+              "value": 106.63
+            },
+            {
+              "date": "2026-05-01",
+              "value": 96.94
+            },
+            {
+              "date": "2026-06-01",
+              "value": 85.4
+            },
+            {
+              "date": "2026-07-01",
+              "value": 83.76
+            },
+            {
+              "date": "2026-08-01",
+              "value": 86.74
+            },
+            {
+              "date": "2026-09-01",
+              "value": 114.16
+            },
+            {
+              "date": "2026-10-01",
+              "value": 123.93
+            },
+            {
+              "date": "2026-11-01",
+              "value": 95.66
+            },
+            {
+              "date": "2026-12-01",
+              "value": 93.78,
+              "partial": true
+            }
+          ]
         },
         {
           "id": "indian-basket",
@@ -98,7 +147,7 @@
             },
             {
               "date": "2026-12-01",
-              "value": 92.04,
+              "value": 91.87,
               "partial": true
             }
           ]
@@ -109,12 +158,61 @@
           "shortLabel": "WTI",
           "color": "#0891B2",
           "primary": false,
-          "status": "awaiting",
-          "source": null,
-          "sourceTag": "unknown",
-          "asOf": null,
-          "series": [],
-          "awaitingReason": "403 Forbidden for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO"
+          "status": "live",
+          "source": "FRED / U.S. EIA, WTI spot Cushing (DCOILWTICO), monthly mean of daily",
+          "sourceTag": "official",
+          "asOf": "2026-12-01",
+          "series": [
+            {
+              "date": "2026-01-01",
+              "value": 54.58
+            },
+            {
+              "date": "2026-02-01",
+              "value": 61.28
+            },
+            {
+              "date": "2026-03-01",
+              "value": 91.38
+            },
+            {
+              "date": "2026-04-01",
+              "value": 95.76
+            },
+            {
+              "date": "2026-05-01",
+              "value": 97.27
+            },
+            {
+              "date": "2026-06-01",
+              "value": 80.95
+            },
+            {
+              "date": "2026-07-01",
+              "value": 76.96
+            },
+            {
+              "date": "2026-08-01",
+              "value": 83.9
+            },
+            {
+              "date": "2026-09-01",
+              "value": 92.89
+            },
+            {
+              "date": "2026-10-01",
+              "value": 102.07
+            },
+            {
+              "date": "2026-11-01",
+              "value": 85.12
+            },
+            {
+              "date": "2026-12-01",
+              "value": 83.21,
+              "partial": true
+            }
+          ]
         }
       ]
     },
@@ -127,10 +225,11 @@
       "decimals": 1,
       "supports": "up",
       "supportsWhy": "Fatter margins pay for refinery upgrades.",
-      "status": "awaiting",
-      "source": null,
-      "sourceTag": "unknown",
-      "asOf": null,
+      "status": "live",
+      "standIn": "US Gulf Coast crack spread, standing in for Singapore GRM (a paywalled Platts assessment)",
+      "source": "Derived 3-2-1 crack spread from FRED / U.S. EIA spot prices (US Gulf gasoline, NY Harbor heating oil, WTI), monthly mean of daily",
+      "sourceTag": "derived",
+      "asOf": "2026-12-01",
       "lines": [
         {
           "id": "crack-321",
@@ -138,12 +237,62 @@
           "shortLabel": "Crack",
           "color": "#0F7A3A",
           "primary": true,
-          "status": "awaiting",
-          "source": null,
-          "sourceTag": "unknown",
-          "asOf": null,
-          "series": [],
-          "awaitingReason": "403 Forbidden for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO"
+          "status": "live",
+          "source": "Derived 3-2-1 crack spread from FRED / U.S. EIA spot prices (US Gulf gasoline, NY Harbor heating oil, WTI), monthly mean of daily",
+          "sourceTag": "derived",
+          "standIn": "US Gulf Coast crack spread, standing in for Singapore GRM (a paywalled Platts assessment)",
+          "asOf": "2026-12-01",
+          "series": [
+            {
+              "date": "2026-01-01",
+              "value": 24.38
+            },
+            {
+              "date": "2026-02-01",
+              "value": 22.72
+            },
+            {
+              "date": "2026-03-01",
+              "value": 42.32
+            },
+            {
+              "date": "2026-04-01",
+              "value": 42.14
+            },
+            {
+              "date": "2026-05-01",
+              "value": 46.65
+            },
+            {
+              "date": "2026-06-01",
+              "value": 43.79
+            },
+            {
+              "date": "2026-07-01",
+              "value": 61.64
+            },
+            {
+              "date": "2026-08-01",
+              "value": 66.74
+            },
+            {
+              "date": "2026-09-01",
+              "value": 70.77
+            },
+            {
+              "date": "2026-10-01",
+              "value": 57.25
+            },
+            {
+              "date": "2026-11-01",
+              "value": 35.98
+            },
+            {
+              "date": "2026-12-01",
+              "value": 31.59,
+              "partial": true
+            }
+          ]
         }
       ]
     },
@@ -160,7 +309,7 @@
       "status": "live",
       "source": "Trading Economics - naphtha spot (direct fetch)",
       "sourceTag": "external",
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "lines": [
         {
           "id": "naphtha",
@@ -172,11 +321,11 @@
           "source": "Trading Economics - naphtha spot (direct fetch)",
           "sourceTag": "external",
           "notes": "Spot quote only - no free history is published, so this line has no 12-month trend.",
-          "asOf": "2026-12-18",
+          "asOf": "2026-12-21",
           "series": [
             {
-              "date": "2026-12-18",
-              "value": 732.58,
+              "date": "2026-12-21",
+              "value": 735.14,
               "spot": true
             }
           ]
@@ -195,7 +344,7 @@
       "status": "live",
       "source": "Trading Economics - LNG Japan/Korea Marker spot (direct fetch)",
       "sourceTag": "external",
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "lines": [
         {
           "id": "jkm",
@@ -207,11 +356,11 @@
           "source": "Trading Economics - LNG Japan/Korea Marker spot (direct fetch)",
           "sourceTag": "external",
           "notes": "Spot quote only - no free history is published, so this line has no 12-month trend.",
-          "asOf": "2026-12-18",
+          "asOf": "2026-12-21",
           "series": [
             {
-              "date": "2026-12-18",
-              "value": 21.31,
+              "date": "2026-12-21",
+              "value": 20.94,
               "spot": true
             }
           ]
