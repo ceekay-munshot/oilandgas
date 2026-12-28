@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "title": "Per-company KPIs, extracted from Screener documents",
   "generatedBy": "pipeline/extract-kpis.mjs",
-  "generatedAt": "2026-12-21T16:40:11.746Z",
+  "generatedAt": "2026-12-28T15:03:12.689Z",
   "quarters": [
     "Q3 FY26",
     "Q4 FY26",
@@ -1367,7 +1367,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 32679,
+      "ctxChars": 32248,
       "kpis": [
         {
           "id": "rig-utilisation",
@@ -1405,7 +1405,7 @@
             null
           ],
           "flag": null,
-          "notes": "No offshore rig utilisation percentage stated in any excerpt for Q2 FY26, Q3 FY26, Q1 FY27, or Q2 FY27. The Screener Insights table shows rig counts (rigs operating overseas, number of owned rigs, number of rigs in fleet) but does not provi"
+          "notes": "Rig utilisation % not explicitly stated in any of the excerpts. The Screener Insights table shows 'Rigs operating overseas (not with ONGC in India)' counts and the Investor PPT (Q2 FY27) states '4 offshore jack-up rigs with ONGC in India' c"
         },
         {
           "id": "charter-day-rate",
@@ -1583,7 +1583,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 33888,
+      "ctxChars": 33887,
       "kpis": [
         {
           "id": "hydrocarbon-order-inflow",
@@ -2852,7 +2852,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34077,
+      "ctxChars": 34080,
       "kpis": [
         {
           "id": "grm",
@@ -3104,7 +3104,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 34189,
+      "ctxChars": 34190,
       "kpis": [
         {
           "id": "grm",
@@ -3142,7 +3142,7 @@
             null
           ],
           "flag": "accelerating",
-          "notes": "Q3 FY26: 8.85 $/bbl reported in concall transcript (page 3-4), with management stating it would have been 10.24 $/bbl without the B-80 contaminated crude incident at Mumbai. Q4 FY26: No GRM figure stated in excerpts. Q1 FY27: No GRM figure "
+          "notes": "Q3 FY26: 8.85 $/bbl stated in Q3 FY26 concall transcript (page 3-4), management noted this was after absorbing B-80 crude contamination impact; without it GRM would have been 10.24 $/bbl. Q4 FY26: no GRM figure stated in Q4 FY26 concall or "
         },
         {
           "id": "marketing-margin",
@@ -3180,7 +3180,7 @@
             null
           ],
           "flag": null,
-          "notes": "No marketing margin per litre figures stated in any of the excerpts for Q3 FY26, Q4 FY26, Q1 FY27, or Q2 FY27. Q1 FY27 AI summary mentions 'significant under-recovery' on LPG (INR 510/cylinder average, INR 680 in June, INR 490 in July) but "
+          "notes": "No marketing margin figures in ₹/l stated in any of the excerpts for Q3 FY26, Q4 FY26, Q1 FY27, or Q2 FY27. Q4 FY26 concall mentions 'significant losses on diesel and petrol marketing' but no quantified margin. Q1 FY27 concall mentions 'dem"
         },
         {
           "id": "throughput",
@@ -4191,7 +4191,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 33180,
+      "ctxChars": 27180,
       "kpis": [
         {
           "id": "lpg-throughput",
@@ -4283,7 +4283,7 @@
             null
           ],
           "flag": null,
-          "notes": "Terminal utilisation % not stated in any of the excerpts for Q3 FY26, Q4 FY26, Q1 FY27, or Q2 FY27. The screener insights table does not include this metric, and none of the concall transcripts or investor presentations mention a specific u"
+          "notes": "Terminal utilisation % not stated in any of the excerpts for Q3 FY26, Q4 FY26, Q1 FY27, or Q2 FY27. The Screener Insights table does not include this metric, and none of the concall transcripts mention utilisation percentages for the termin"
         }
       ]
     },
@@ -5259,7 +5259,7 @@
       "asOf": "Q4 FY26",
       "provider": "openai",
       "model": "gpt-4o",
-      "ctxChars": 15995,
+      "ctxChars": 16065,
       "kpis": [
         {
           "id": "order-book",
