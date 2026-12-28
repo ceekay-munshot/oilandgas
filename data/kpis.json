@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "title": "Per-company KPIs, extracted from Screener documents",
   "generatedBy": "pipeline/extract-kpis.mjs",
-  "generatedAt": "2026-12-28T15:03:12.689Z",
+  "generatedAt": "2026-12-28T17:42:12.050Z",
   "quarters": [
     "Q3 FY26",
     "Q4 FY26",
@@ -3142,7 +3142,7 @@
             null
           ],
           "flag": "accelerating",
-          "notes": "Q3 FY26: 8.85 $/bbl stated in Q3 FY26 concall transcript (page 3-4), management noted this was after absorbing B-80 crude contamination impact; without it GRM would have been 10.24 $/bbl. Q4 FY26: no GRM figure stated in Q4 FY26 concall or "
+          "notes": "Q3 FY26: 8.85 $/bbl stated in Q3 FY26 concall transcript (page 3-4). Management noted this was after absorbing B-80 contaminated crude impact; without it GRM would have been 10.24 $/bbl. Q4 FY26: not stated in excerpts. Q1 FY27: not stated "
         },
         {
           "id": "marketing-margin",
@@ -3180,7 +3180,7 @@
             null
           ],
           "flag": null,
-          "notes": "No marketing margin figures in ₹/l stated in any of the excerpts for Q3 FY26, Q4 FY26, Q1 FY27, or Q2 FY27. Q4 FY26 concall mentions 'significant losses on diesel and petrol marketing' but no quantified margin. Q1 FY27 concall mentions 'dem"
+          "notes": "Q3 FY26: not stated in excerpts. Q4 FY26: not stated in excerpts; Q4 FY26 concall mentions losses on diesel and petrol marketing but no per-liter margin figure given. Q1 FY27: not stated in excerpts; Q1 FY27 AI summary mentions 'significant"
         },
         {
           "id": "throughput",
@@ -4191,7 +4191,7 @@
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 27180,
+      "ctxChars": 33180,
       "kpis": [
         {
           "id": "lpg-throughput",
@@ -4283,7 +4283,7 @@
             null
           ],
           "flag": null,
-          "notes": "Terminal utilisation % not stated in any of the excerpts for Q3 FY26, Q4 FY26, Q1 FY27, or Q2 FY27. The Screener Insights table does not include this metric, and none of the concall transcripts mention utilisation percentages for the termin"
+          "notes": "Terminal utilisation % not stated in any of the excerpts for Q3 FY26, Q4 FY26, Q1 FY27, or Q2 FY27. The Screener Insights table does not include this metric, and none of the concall transcripts or investor presentations mention terminal uti"
         }
       ]
     },
@@ -4503,15 +4503,15 @@
       "name": "Gandhar Oil",
       "slug": "GANDHAR",
       "quarters": [
+        "Q2 FY26",
         "Q3 FY26",
-        "Q4 FY26",
         "Q1 FY27",
         "Q2 FY27"
       ],
       "asOf": "Q2 FY27",
       "provider": "claude",
       "model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
-      "ctxChars": 33901,
+      "ctxChars": 33900,
       "kpis": [
         {
           "id": "base-oil-spread",
@@ -4559,8 +4559,8 @@
           "unit": "kL",
           "flagBasis": "level",
           "values": [
+            72404,
             74938,
-            55155,
             68815,
             null
           ],
@@ -4578,14 +4578,14 @@
           ],
           "citations": [
             {
-              "doc": "Presentation - 23 Jan 2026",
+              "doc": "Presentation - 12 Nov 2025",
               "quote": "PHPO (kl)",
               "page": 23
             },
             {
-              "doc": "Presentation - 26 May 2026",
+              "doc": "Presentation - 23 Jan 2026",
               "quote": "PHPO (kl)",
-              "page": 24
+              "page": 23
             },
             {
               "doc": "Presentation - 22 Jul 2026",
@@ -4600,8 +4600,8 @@
             null,
             null
           ],
-          "flag": "inflecting-up",
-          "notes": "From Screener Insights row \"PHPO Sales Volume\"; latest value cited to Presentation - 23 Jan 2026, page 23."
+          "flag": "inflecting-down",
+          "notes": "From Screener Insights row \"PHPO Sales Volume\"; latest value cited to Presentation - 12 Nov 2025, page 23."
         },
         {
           "id": "mfg-gross-spread",
@@ -4609,8 +4609,8 @@
           "unit": "INR/kL",
           "flagBasis": "level",
           "values": [
+            8274,
             9146,
-            9351,
             28145,
             29128
           ],
@@ -4633,9 +4633,9 @@
               "page": 19
             },
             {
-              "doc": "Concall Transcript - 02 Jun 2026",
-              "quote": "During the quarter, gross margin spread stood at INR9,351 per kL",
-              "page": 5
+              "doc": "Presentation - 26 May 2026",
+              "quote": "Manufacturing Gross Margin Spread (INR/kL)",
+              "page": 19
             },
             {
               "doc": "Presentation - 22 Jul 2026",

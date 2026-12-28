@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "Cycle scores",
   "generatedBy": "pipeline/rescore.mjs",
-  "generatedAt": "2026-12-28T15:03:51.380Z",
+  "generatedAt": "2026-12-28T17:42:44.200Z",
   "note": "Bucket scores are the mean momentum of every flagged KPI in the group, 0-100 with 50 neutral. The previous quarter is the same calculation on a series one quarter shorter, so the change arrow is a measurement, not a memory. A group with nothing flagged scores null.",
   "sourceTag": "derived",
   "scoringVersion": 2,
@@ -122,9 +122,9 @@
       ]
     },
     "coincident": {
-      "score": 37,
-      "prev": -18,
-      "delta": 47,
+      "score": 30,
+      "prev": -36,
+      "delta": 54,
       "deltaBasis": "kpi-only",
       "level": "positive",
       "direction": "rising",
@@ -229,7 +229,7 @@
           "companyId": "gandhar-oil",
           "company": "Gandhar Oil",
           "label": "White-oil volume",
-          "flag": "inflecting-up"
+          "flag": "inflecting-down"
         },
         {
           "kind": "tone",
@@ -319,7 +319,7 @@
     }
   },
   "divergence": {
-    "value": 27,
+    "value": 34,
     "leadingSign": 1,
     "coincidentSign": 1,
     "signsDiffer": false
@@ -327,8 +327,8 @@
   "divergenceSeries": [
     null,
     null,
-    -11,
-    34
+    7,
+    45
   ],
   "stage": {
     "stageId": "mid-upcycle",
@@ -337,7 +337,7 @@
     "ruleLabel": "Leading strongly positive, coincident positive and accelerating, lagging turning",
     "confidence": "normal",
     "because": [
-      "Leading 64 (strong-positive, rising), coincident 37 (positive, rising), lagging -60 (strong-negative).",
+      "Leading 64 (strong-positive, rising), coincident 30 (positive, rising), lagging -60 (strong-negative).",
       "Leading strongly positive, coincident positive and accelerating, lagging turning."
     ]
   },
@@ -597,7 +597,7 @@
     {
       "id": "divergence",
       "label": "Divergence",
-      "text": "Leading minus coincident is +27. Both buckets sit on the same side of zero, so this is a matter of degree rather than a turn."
+      "text": "Leading minus coincident is +34. Both buckets sit on the same side of zero, so this is a matter of degree rather than a turn."
     },
     {
       "id": "watchlist",
@@ -1081,12 +1081,12 @@
   ],
   "changes": [
     {
-      "kind": "alert",
-      "text": "New alert: Flagged for review: this stage expects crude trending up, but crude falling."
+      "kind": "score",
+      "text": "Moving now moved down 7 points to 30."
     }
   ],
   "previous": {
-    "generatedAt": "2026-12-21T16:40:32.069Z",
+    "generatedAt": "2026-12-28T15:03:51.380Z",
     "asOf": "Q2 FY27",
     "scoringVersion": 2,
     "stageId": "mid-upcycle",
@@ -1097,7 +1097,7 @@
     },
     "alertIds": [
       "coverage-lagging",
-      "macro-conflict",
+      "stage-macro",
       "tone-castrol-india",
       "tone-deep-industries",
       "tone-ge-shipping",
