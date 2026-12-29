@@ -2,15 +2,15 @@
   "schemaVersion": 2,
   "title": "Market backdrop",
   "generatedBy": "pipeline/fetch-macro.mjs",
-  "generatedAt": "2026-12-28T17:05:52.032Z",
+  "generatedAt": "2026-12-29T15:21:24.824Z",
   "note": "Fetched from public sources. Series that could not be fetched are written with an empty series array and status \"awaiting\" - never estimated, never carried forward. Each line holds monthly points, oldest first.",
   "months": 12,
   "flatBandPct": 1.5,
   "flagLookbackMonths": 3,
   "coverage": {
-    "tilesLive": 6,
+    "tilesLive": 5,
     "tilesTotal": 6,
-    "linesLive": 8,
+    "linesLive": 7,
     "linesTotal": 9
   },
   "tiles": [
@@ -309,7 +309,7 @@
       "status": "live",
       "source": "Trading Economics - naphtha spot (direct fetch)",
       "sourceTag": "external",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-28",
       "lines": [
         {
           "id": "naphtha",
@@ -321,11 +321,11 @@
           "source": "Trading Economics - naphtha spot (direct fetch)",
           "sourceTag": "external",
           "notes": "Spot quote only - no free history is published, so this line has no 12-month trend.",
-          "asOf": "2026-12-24",
+          "asOf": "2026-12-28",
           "series": [
             {
-              "date": "2026-12-24",
-              "value": 736.7,
+              "date": "2026-12-28",
+              "value": 736.02,
               "spot": true
             }
           ]
@@ -344,7 +344,7 @@
       "status": "live",
       "source": "Trading Economics - LNG Japan/Korea Marker spot (direct fetch)",
       "sourceTag": "external",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-28",
       "lines": [
         {
           "id": "jkm",
@@ -356,11 +356,11 @@
           "source": "Trading Economics - LNG Japan/Korea Marker spot (direct fetch)",
           "sourceTag": "external",
           "notes": "Spot quote only - no free history is published, so this line has no 12-month trend.",
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-28",
           "series": [
             {
-              "date": "2026-12-01",
-              "value": 20.74,
+              "date": "2026-12-28",
+              "value": 20.67,
               "spot": true
             }
           ]
@@ -450,7 +450,7 @@
             },
             {
               "date": "2026-12-01",
-              "value": 92.62,
+              "value": 92.67,
               "partial": true
             }
           ]
@@ -466,28 +466,22 @@
       "decimals": 0,
       "supports": "up",
       "supportsWhy": "Busier tankers mean more cargoes are actually moving.",
-      "status": "live",
-      "source": "investing.com - Baltic Dirty Tanker (BAID), latest published level (scraped via scrapedo)",
-      "sourceTag": "external",
-      "asOf": "2026-12-01",
+      "status": "awaiting",
+      "source": null,
+      "sourceTag": "unknown",
+      "asOf": null,
       "lines": [
         {
           "id": "baltic-dirty",
           "label": "Baltic Dirty Tanker",
           "color": "#B91C1C",
           "primary": true,
-          "status": "live",
-          "source": "investing.com - Baltic Dirty Tanker (BAID), latest published level (scraped via scrapedo)",
-          "sourceTag": "external",
-          "notes": "Latest level only - the Baltic Exchange licenses the history, so this line has no 12-month trend.",
-          "asOf": "2026-12-01",
-          "series": [
-            {
-              "date": "2026-12-01",
-              "value": 1107,
-              "spot": true
-            }
-          ]
+          "status": "awaiting",
+          "source": null,
+          "sourceTag": "unknown",
+          "asOf": null,
+          "series": [],
+          "awaitingReason": "No \"Baltic Dirty Tanker live stock price is <number>\" sentence on the page"
         }
       ]
     }
