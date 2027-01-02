@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "Company financials (raw context from Screener)",
   "generatedBy": "pipeline/scrape-screener.mjs",
-  "generatedAt": "2027-01-02T12:49:31.365Z",
+  "generatedAt": "2027-01-02T14:16:59.493Z",
   "source": "Screener.in (consolidated where available)",
   "sourceTag": "external",
   "tag": "[External]",
@@ -3593,7 +3593,7 @@
             "2026-09"
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               12533,
               14747,
               13793,
@@ -3940,7 +3940,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -3997,7 +3997,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               39627,
               27133,
               24616,
@@ -4269,7 +4269,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -7329,7 +7329,7 @@
               12,
               11
             ],
-            "Other Income": [
+            "Other Income -": [
               1133,
               838,
               1135,
@@ -7341,6 +7341,36 @@
               1384,
               -350,
               1647,
+              2377,
+              2306
+            ],
+            "Exceptional items": [
+              0,
+              0,
+              94,
+              0,
+              0,
+              0,
+              475,
+              0,
+              0,
+              -1791,
+              69,
+              0,
+              0
+            ],
+            "Other income normal": [
+              1133,
+              838,
+              1042,
+              921,
+              1101,
+              968,
+              1135,
+              1357,
+              1384,
+              1441,
+              1579,
               2377,
               2306
             ],
@@ -7579,7 +7609,9 @@
             "Other Expenses %",
             "Operating Profit",
             "OPM %",
-            "Other Income",
+            "Other Income -",
+            "Exceptional items",
+            "Other income normal",
             "Interest",
             "Depreciation",
             "Profit before tax",
@@ -9774,7 +9806,7 @@
               17,
               16
             ],
-            "Other Income": [
+            "Other Income -": [
               227,
               62,
               178,
@@ -9782,6 +9814,36 @@
               125,
               487,
               570,
+              84,
+              131,
+              120,
+              142,
+              685,
+              97
+            ],
+            "Exceptional items": [
+              0,
+              0,
+              0,
+              0,
+              -11,
+              0,
+              476,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "Other income normal": [
+              227,
+              62,
+              178,
+              83,
+              136,
+              487,
+              93,
               84,
               131,
               120,
@@ -10009,7 +10071,9 @@
             "Other Expenses %",
             "Operating Profit",
             "OPM %",
-            "Other Income",
+            "Other Income -",
+            "Exceptional items",
+            "Other income normal",
             "Interest",
             "Depreciation",
             "Profit before tax",
@@ -12100,7 +12164,7 @@
             "2026-09"
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               179246,
               199906,
               198650,
@@ -12325,7 +12389,7 @@
               22,
               20
             ],
-            "Net Profit": [
+            "Net Profit -": [
               13713,
               9225,
               5488,
@@ -12339,6 +12403,111 @@
               15176,
               -1141,
               22503
+            ],
+            "NPM %": [
+              8,
+              4.6,
+              2.8,
+              1.9,
+              -0.9,
+              0.9,
+              4.3,
+              3.5,
+              4.6,
+              7,
+              7,
+              -0.4,
+              9
+            ],
+            "Minority share": [
+              -599,
+              -195,
+              -339,
+              -194,
+              279,
+              -32,
+              -244,
+              6,
+              -373,
+              -495,
+              -718,
+              -490,
+              -1095
+            ],
+            "Exceptional items AT": [
+              0,
+              0,
+              0,
+              0,
+              1157,
+              486,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "Profit excl Excep": [
+              13713,
+              9225,
+              5488,
+              3723,
+              -1606,
+              1662,
+              8367,
+              6808,
+              8191,
+              13502,
+              15176,
+              -1141,
+              22503
+            ],
+            "Profit for PE": [
+              13114,
+              9030,
+              5149,
+              3528,
+              -607,
+              1637,
+              8123,
+              6814,
+              7818,
+              13007,
+              14458,
+              -1631,
+              21408
+            ],
+            "Profit for EPS": [
+              13114,
+              9030,
+              5149,
+              3528,
+              -170,
+              2115,
+              8124,
+              6814,
+              7818,
+              13007,
+              14458,
+              -1631,
+              21408
+            ],
+            "YOY Profit Growth %": [
+              1423,
+              1068,
+              -50,
+              -76,
+              -105,
+              -82,
+              58,
+              93,
+              1388,
+              695,
+              78,
+              -124,
+              174
             ],
             "EPS in Rs": [
               9.29,
@@ -12372,7 +12541,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -12387,7 +12556,14 @@
             "Depreciation",
             "Profit before tax",
             "Tax %",
-            "Net Profit",
+            "Net Profit -",
+            "NPM %",
+            "Minority share",
+            "Exceptional items AT",
+            "Profit excl Excep",
+            "Profit for PE",
+            "Profit for EPS",
+            "YOY Profit Growth %",
             "EPS in Rs",
             "Raw PDF"
           ]
@@ -12424,7 +12600,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               449507,
               346045,
               355379,
@@ -12544,7 +12720,7 @@
               10,
               9
             ],
-            "Other Income": [
+            "Other Income -": [
               5860,
               5219,
               4356,
@@ -12557,6 +12733,36 @@
               5384,
               7112,
               7139,
+              6516
+            ],
+            "Exceptional items": [
+              1710,
+              1423,
+              -103,
+              31,
+              -2,
+              -11305,
+              2,
+              12,
+              0,
+              370,
+              1945,
+              443,
+              0
+            ],
+            "Other income normal": [
+              4149,
+              3796,
+              4459,
+              4300,
+              4099,
+              4140,
+              4694,
+              4306,
+              5124,
+              5015,
+              5167,
+              6695,
               6516
             ],
             "Interest": [
@@ -12666,7 +12872,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -12674,7 +12880,9 @@
             "Other Expenses %",
             "Operating Profit",
             "OPM %",
-            "Other Income",
+            "Other Income -",
+            "Exceptional items",
+            "Other income normal",
             "Interest",
             "Depreciation",
             "Profit before tax",
@@ -13188,7 +13396,7 @@
             "2026-09"
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               103044,
               115499,
               116555,
@@ -13413,7 +13621,7 @@
               -42,
               26
             ],
-            "Net Profit": [
+            "Net Profit -": [
               8244,
               3181,
               4790,
@@ -13427,6 +13635,96 @@
               5625,
               -1873,
               4863
+            ],
+            "NPM %": [
+              8,
+              2.8,
+              4.2,
+              2.6,
+              2.3,
+              3.4,
+              4,
+              6,
+              6,
+              6,
+              4.7,
+              -2.5,
+              3.3
+            ],
+            "Exceptional items AT": [
+              -48,
+              -45,
+              -73,
+              -104,
+              -56,
+              -42,
+              -75,
+              -52,
+              -122,
+              -123,
+              -7,
+              1885,
+              0
+            ],
+            "Profit excl Excep": [
+              8292,
+              3227,
+              4862,
+              2945,
+              2353,
+              3848,
+              4467,
+              6891,
+              6314,
+              7311,
+              5632,
+              -3757,
+              4863
+            ],
+            "Profit for PE": [
+              8292,
+              3227,
+              4862,
+              2945,
+              2353,
+              3848,
+              4467,
+              6891,
+              6314,
+              7311,
+              5632,
+              -3757,
+              4863
+            ],
+            "Profit for EPS": [
+              8244,
+              3181,
+              4790,
+              2842,
+              2297,
+              3806,
+              4392,
+              6839,
+              6191,
+              7188,
+              5625,
+              -1873,
+              4863
+            ],
+            "YOY Profit Growth %": [
+              5022,
+              68,
+              -36,
+              -72,
+              -72,
+              19,
+              -8,
+              134,
+              168,
+              90,
+              26,
+              -155,
+              -23
             ],
             "EPS in Rs": [
               19,
@@ -13460,7 +13758,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -13475,7 +13773,13 @@
             "Depreciation",
             "Profit before tax",
             "Tax %",
-            "Net Profit",
+            "Net Profit -",
+            "NPM %",
+            "Exceptional items AT",
+            "Profit excl Excep",
+            "Profit for PE",
+            "Profit for EPS",
+            "YOY Profit Growth %",
             "EPS in Rs",
             "Raw PDF"
           ]
@@ -13512,7 +13816,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               242598,
               187815,
               201251,
@@ -13784,7 +14088,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -14310,7 +14614,7 @@
             "2026-09"
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               95752,
               111348,
               114678,
@@ -14520,7 +14824,7 @@
               -32,
               47
             ],
-            "Net Profit": [
+            "Net Profit -": [
               5827,
               713,
               2709,
@@ -14534,6 +14838,81 @@
               6065,
               -12265,
               3625
+            ],
+            "NPM %": [
+              6,
+              0.6,
+              2.4,
+              0.6,
+              0.1,
+              2.3,
+              3.1,
+              3.7,
+              3.8,
+              3.5,
+              5,
+              -9,
+              2.7
+            ],
+            "Profit excl Excep": [
+              5827,
+              713,
+              2709,
+              634,
+              143,
+              2544,
+              3415,
+              4111,
+              3859,
+              4011,
+              6065,
+              -12265,
+              3625
+            ],
+            "Profit for PE": [
+              5827,
+              713,
+              2709,
+              634,
+              143,
+              2544,
+              3415,
+              4111,
+              3859,
+              4011,
+              6065,
+              -12265,
+              3625
+            ],
+            "Profit for EPS": [
+              5827,
+              713,
+              2709,
+              634,
+              143,
+              2544,
+              3415,
+              4111,
+              3859,
+              4011,
+              6065,
+              -12265,
+              3625
+            ],
+            "YOY Profit Growth %": [
+              335,
+              60,
+              -25,
+              -91,
+              -98,
+              257,
+              26,
+              548,
+              2605,
+              58,
+              78,
+              -398,
+              -6
             ],
             "EPS in Rs": [
               27.38,
@@ -14567,7 +14946,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -14581,7 +14960,12 @@
             "Depreciation",
             "Profit before tax",
             "Tax %",
-            "Net Profit",
+            "Net Profit -",
+            "NPM %",
+            "Profit excl Excep",
+            "Profit for PE",
+            "Profit for EPS",
+            "YOY Profit Growth %",
             "EPS in Rs",
             "Raw PDF"
           ]
@@ -14618,7 +15002,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               216648,
               177910,
               187493,
@@ -14890,7 +15274,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -15413,7 +15797,7 @@
             "2026-09"
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               32986,
               34698,
               32756,
@@ -15638,7 +16022,7 @@
               25,
               23
             ],
-            "Net Profit": [
+            "Net Profit -": [
               2442,
               3193,
               2474,
@@ -15652,6 +16036,111 @@
               1481,
               4671,
               4724
+            ],
+            "NPM %": [
+              7,
+              9,
+              8,
+              9,
+              8,
+              6,
+              7,
+              7,
+              6,
+              4.9,
+              4.2,
+              11,
+              10
+            ],
+            "Minority share": [
+              2,
+              1,
+              -6,
+              0,
+              4,
+              -3,
+              -14,
+              -13,
+              -16,
+              27,
+              3,
+              -6,
+              -4
+            ],
+            "Exceptional items AT": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1890,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "Profit excl Excep": [
+              2442,
+              3193,
+              2474,
+              3183,
+              2690,
+              2194,
+              2506,
+              2382,
+              1989,
+              1729,
+              1481,
+              4671,
+              4724
+            ],
+            "Profit for PE": [
+              2444,
+              3195,
+              2469,
+              3183,
+              2694,
+              2193,
+              2492,
+              2369,
+              1972,
+              1756,
+              1485,
+              4665,
+              4720
+            ],
+            "Profit for EPS": [
+              2444,
+              3195,
+              2469,
+              3183,
+              2694,
+              4082,
+              2492,
+              2369,
+              1972,
+              1756,
+              1485,
+              4665,
+              4720
+            ],
+            "YOY Profit Growth %": [
+              86,
+              672,
+              289,
+              78,
+              10,
+              -31,
+              1,
+              -26,
+              -27,
+              -20,
+              -40,
+              97,
+              139
             ],
             "EPS in Rs": [
               3.72,
@@ -15685,7 +16174,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -15700,7 +16189,14 @@
             "Depreciation",
             "Profit before tax",
             "Tax %",
-            "Net Profit",
+            "Net Profit -",
+            "NPM %",
+            "Minority share",
+            "Exceptional items AT",
+            "Profit excl Excep",
+            "Profit for PE",
+            "Profit for EPS",
+            "YOY Profit Growth %",
             "EPS in Rs",
             "Raw PDF"
           ]
@@ -15737,7 +16233,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               60557,
               52053,
               48552,
@@ -16009,7 +16505,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -16533,7 +17029,7 @@
             "2026-09"
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               3459,
               3556,
               3597,
@@ -16743,7 +17239,7 @@
               24,
               -163
             ],
-            "Net Profit": [
+            "Net Profit -": [
               553,
               475,
               433,
@@ -16757,6 +17253,96 @@
               339,
               238,
               24
+            ],
+            "NPM %": [
+              16,
+              13,
+              12,
+              14,
+              12,
+              9,
+              11,
+              11,
+              10,
+              10,
+              8,
+              5,
+              0.5
+            ],
+            "Minority share": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              2,
+              2,
+              2,
+              2
+            ],
+            "Profit excl Excep": [
+              553,
+              475,
+              433,
+              480,
+              454,
+              325,
+              453,
+              428,
+              385,
+              392,
+              339,
+              238,
+              24
+            ],
+            "Profit for PE": [
+              553,
+              477,
+              434,
+              481,
+              455,
+              327,
+              455,
+              429,
+              386,
+              394,
+              341,
+              240,
+              26
+            ],
+            "Profit for EPS": [
+              553,
+              477,
+              434,
+              481,
+              455,
+              327,
+              455,
+              429,
+              386,
+              394,
+              341,
+              240,
+              26
+            ],
+            "YOY Profit Growth %": [
+              29,
+              43,
+              9,
+              -8,
+              -18,
+              -31,
+              5,
+              -11,
+              -15,
+              21,
+              -25,
+              -44,
+              -93
             ],
             "EPS in Rs": [
               3.95,
@@ -16790,7 +17376,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -16804,7 +17390,13 @@
             "Depreciation",
             "Profit before tax",
             "Tax %",
-            "Net Profit",
+            "Net Profit -",
+            "NPM %",
+            "Minority share",
+            "Profit excl Excep",
+            "Profit for PE",
+            "Profit for EPS",
+            "YOY Profit Growth %",
             "EPS in Rs",
             "Raw PDF"
           ]
@@ -16841,7 +17433,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               3681,
               3686,
               3815,
@@ -16961,7 +17553,7 @@
               12,
               6
             ],
-            "Other Income": [
+            "Other Income -": [
               31,
               78,
               108,
@@ -16974,6 +17566,36 @@
               596,
               706,
               661,
+              680
+            ],
+            "Exceptional items": [
+              0,
+              -1,
+              0,
+              42,
+              87,
+              83,
+              12,
+              60,
+              59,
+              53,
+              75,
+              61,
+              0
+            ],
+            "Other income normal": [
+              31,
+              78,
+              108,
+              111,
+              127,
+              210,
+              228,
+              341,
+              410,
+              543,
+              631,
+              600,
               680
             ],
             "Interest": [
@@ -17083,7 +17705,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -17091,7 +17713,9 @@
             "Other Expenses %",
             "Operating Profit",
             "OPM %",
-            "Other Income",
+            "Other Income -",
+            "Exceptional items",
+            "Other income normal",
             "Interest",
             "Depreciation",
             "Profit before tax",
@@ -17603,7 +18227,7 @@
             "2026-09"
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               1571,
               1569,
               1613,
@@ -17980,7 +18604,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -18039,7 +18663,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               2095,
               2078,
               2034,
@@ -18311,7 +18935,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -18836,7 +19460,7 @@
             "2026-09"
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               3845,
               3929,
               4134,
@@ -18956,7 +19580,7 @@
               14,
               9
             ],
-            "Other Income": [
+            "Other Income -": [
               28,
               24,
               88,
@@ -18968,6 +19592,36 @@
               167,
               56,
               34,
+              220,
+              140
+            ],
+            "Exceptional items": [
+              0,
+              0,
+              56,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -147,
+              0,
+              0
+            ],
+            "Other income normal": [
+              28,
+              24,
+              32,
+              39,
+              40,
+              58,
+              75,
+              170,
+              167,
+              56,
+              180,
               220,
               140
             ],
@@ -19183,7 +19837,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -19191,7 +19845,9 @@
             "Other Expenses %",
             "Operating Profit",
             "OPM %",
-            "Other Income",
+            "Other Income -",
+            "Exceptional items",
+            "Other income normal",
             "Interest",
             "Depreciation",
             "Profit before tax",
@@ -19240,7 +19896,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               9006,
               6106,
               5093,
@@ -19512,7 +20168,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -20039,7 +20695,7 @@
             "2026-09"
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               1235,
               1873,
               1837,
@@ -20386,7 +21042,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -20443,7 +21099,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               3915,
               2212,
               3930,
@@ -20715,7 +21371,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -21232,7 +21888,7 @@
             "2026-09"
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               154,
               149,
               162,
@@ -21498,7 +22154,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Employee Cost %",
@@ -21546,7 +22202,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               0,
               0,
               0,
@@ -21735,7 +22391,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Employee Cost %",
@@ -22131,7 +22787,7 @@
             "2026-09"
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               1402,
               1118,
               1281,
@@ -22333,7 +22989,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -22380,7 +23036,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               1432,
               1493,
               1483,
@@ -22544,7 +23200,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -22895,7 +23551,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               1183,
               1264,
               1325,
@@ -23257,7 +23913,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -23313,7 +23969,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               3392,
               3298,
               3370,
@@ -23567,7 +24223,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -24092,7 +24748,7 @@
             "2026-09"
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               1001,
               1103,
               939,
@@ -24469,7 +25125,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -24524,7 +25180,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               1756,
               2169,
               3568,
@@ -24760,7 +25416,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -25230,7 +25886,7 @@
             "2026-09"
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               711,
               706,
               630,
@@ -25440,7 +26096,7 @@
               25,
               25
             ],
-            "Net Profit": [
+            "Net Profit -": [
               109,
               120,
               105,
@@ -25454,6 +26110,81 @@
               77,
               105,
               119
+            ],
+            "NPM %": [
+              15,
+              17,
+              17,
+              17,
+              17,
+              19,
+              20,
+              19,
+              27,
+              28,
+              13,
+              15,
+              16
+            ],
+            "Profit excl Excep": [
+              109,
+              120,
+              105,
+              114,
+              106,
+              116,
+              118,
+              107,
+              171,
+              193,
+              77,
+              105,
+              119
+            ],
+            "Profit for PE": [
+              109,
+              120,
+              105,
+              114,
+              106,
+              116,
+              118,
+              107,
+              171,
+              193,
+              77,
+              105,
+              119
+            ],
+            "Profit for EPS": [
+              109,
+              120,
+              105,
+              114,
+              106,
+              116,
+              118,
+              107,
+              171,
+              193,
+              77,
+              105,
+              119
+            ],
+            "YOY Profit Growth %": [
+              20,
+              9,
+              6,
+              14,
+              -2,
+              -3,
+              12,
+              -6,
+              61,
+              66,
+              -35,
+              -2,
+              -31
             ],
             "EPS in Rs": [
               12.75,
@@ -25487,7 +26218,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -25501,7 +26232,12 @@
             "Depreciation",
             "Profit before tax",
             "Tax %",
-            "Net Profit",
+            "Net Profit -",
+            "NPM %",
+            "Profit excl Excep",
+            "Profit for PE",
+            "Profit for EPS",
+            "YOY Profit Growth %",
             "EPS in Rs",
             "Raw PDF"
           ]
@@ -25538,7 +26274,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               1491,
               1567,
               1825,
@@ -25810,7 +26546,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -26335,7 +27071,7 @@
             "2026-09"
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               6646,
               6920,
               6896,
@@ -26545,7 +27281,7 @@
               15,
               18
             ],
-            "Net Profit": [
+            "Net Profit -": [
               1762,
               2208,
               2015,
@@ -26559,6 +27295,111 @@
               3308,
               3650,
               3682
+            ],
+            "NPM %": [
+              26,
+              32,
+              34,
+              43,
+              35,
+              32,
+              36,
+              36,
+              34,
+              33,
+              31,
+              34,
+              33
+            ],
+            "Minority share": [
+              -14,
+              0,
+              25,
+              6,
+              32,
+              2,
+              -9,
+              4,
+              -11,
+              11,
+              21,
+              -29,
+              -60
+            ],
+            "Exceptional items AT": [
+              0,
+              0,
+              -322,
+              -124,
+              -41,
+              -23,
+              -20,
+              0,
+              0,
+              -123,
+              -52,
+              0,
+              -25
+            ],
+            "Profit excl Excep": [
+              1762,
+              2208,
+              2336,
+              3231,
+              2453,
+              2542,
+              3043,
+              3311,
+              3120,
+              3166,
+              3361,
+              3650,
+              3707
+            ],
+            "Profit for PE": [
+              1748,
+              2208,
+              2361,
+              3237,
+              2486,
+              2543,
+              3034,
+              3315,
+              3109,
+              3177,
+              3381,
+              3620,
+              3646
+            ],
+            "Profit for EPS": [
+              1748,
+              2208,
+              2040,
+              3113,
+              2445,
+              2520,
+              3014,
+              3315,
+              3109,
+              3054,
+              3329,
+              3620,
+              3622
+            ],
+            "YOY Profit Growth %": [
+              4,
+              68,
+              3,
+              53,
+              42,
+              15,
+              29,
+              2,
+              25,
+              25,
+              11,
+              9,
+              17
             ],
             "EPS in Rs": [
               8.09,
@@ -26592,7 +27433,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Employee Cost %",
@@ -26606,7 +27447,14 @@
             "Depreciation",
             "Profit before tax",
             "Tax %",
-            "Net Profit",
+            "Net Profit -",
+            "NPM %",
+            "Minority share",
+            "Exceptional items AT",
+            "Profit excl Excep",
+            "Profit for PE",
+            "Profit for EPS",
+            "YOY Profit Growth %",
             "EPS in Rs",
             "Raw PDF"
           ]
@@ -26643,7 +27491,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               6152,
               7109,
               8439,
@@ -26915,7 +27763,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -27443,7 +28291,7 @@
             "2026-09"
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               1229,
               1245,
               1497,
@@ -27653,7 +28501,7 @@
               4,
               2
             ],
-            "Net Profit": [
+            "Net Profit -": [
               595,
               538,
               905,
@@ -27667,6 +28515,96 @@
               1044,
               1309,
               1269
+            ],
+            "NPM %": [
+              37,
+              41,
+              56,
+              50,
+              34,
+              27,
+              30,
+              42,
+              47,
+              56,
+              69,
+              65,
+              70
+            ],
+            "Exceptional items AT": [
+              137,
+              32,
+              64,
+              65,
+              121,
+              258,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "Profit excl Excep": [
+              457,
+              506,
+              841,
+              747,
+              454,
+              335,
+              363,
+              504,
+              581,
+              813,
+              1044,
+              1309,
+              1269
+            ],
+            "Profit for PE": [
+              457,
+              506,
+              841,
+              747,
+              454,
+              335,
+              363,
+              504,
+              581,
+              813,
+              1044,
+              1309,
+              1269
+            ],
+            "Profit for EPS": [
+              595,
+              538,
+              905,
+              812,
+              576,
+              594,
+              363,
+              504,
+              581,
+              813,
+              1044,
+              1309,
+              1269
+            ],
+            "YOY Profit Growth %": [
+              -30,
+              -19,
+              17,
+              30,
+              -1,
+              -34,
+              -57,
+              -32,
+              28,
+              142,
+              188,
+              159,
+              118
             ],
             "EPS in Rs": [
               41.65,
@@ -27700,7 +28638,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Employee Cost %",
@@ -27714,7 +28652,13 @@
             "Depreciation",
             "Profit before tax",
             "Tax %",
-            "Net Profit",
+            "Net Profit -",
+            "NPM %",
+            "Exceptional items AT",
+            "Profit excl Excep",
+            "Profit for PE",
+            "Profit for EPS",
+            "YOY Profit Growth %",
             "EPS in Rs",
             "Raw PDF"
           ]
@@ -27751,7 +28695,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               3438,
               3808,
               3117,
@@ -28008,7 +28952,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Employee Cost %",
@@ -28531,7 +29475,7 @@
             "2026-09"
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               2302,
               2324,
               2764,
@@ -28756,7 +29700,7 @@
               48,
               33
             ],
-            "Net Profit": [
+            "Net Profit -": [
               159,
               237,
               188,
@@ -28770,6 +29714,111 @@
               244,
               22,
               113
+            ],
+            "NPM %": [
+              7,
+              6,
+              7,
+              5,
+              8,
+              4.5,
+              7,
+              7,
+              4.8,
+              6,
+              7,
+              0.9,
+              4.1
+            ],
+            "Minority share": [
+              -1,
+              1,
+              3,
+              6,
+              -1,
+              2,
+              0,
+              1,
+              0,
+              -1,
+              0,
+              3,
+              1
+            ],
+            "Exceptional items AT": [
+              0,
+              97,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              41,
+              2,
+              0,
+              0
+            ],
+            "Profit excl Excep": [
+              159,
+              140,
+              188,
+              109,
+              198,
+              114,
+              206,
+              151,
+              119,
+              164,
+              243,
+              22,
+              113
+            ],
+            "Profit for PE": [
+              158,
+              142,
+              190,
+              116,
+              197,
+              116,
+              206,
+              152,
+              120,
+              163,
+              242,
+              25,
+              115
+            ],
+            "Profit for EPS": [
+              158,
+              238,
+              190,
+              116,
+              197,
+              116,
+              206,
+              152,
+              120,
+              204,
+              244,
+              25,
+              115
+            ],
+            "YOY Profit Growth %": [
+              44,
+              12,
+              22,
+              27,
+              25,
+              -18,
+              8,
+              32,
+              -39,
+              41,
+              18,
+              -83,
+              -4
             ],
             "EPS in Rs": [
               13.24,
@@ -28803,7 +29852,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -28818,7 +29867,14 @@
             "Depreciation",
             "Profit before tax",
             "Tax %",
-            "Net Profit",
+            "Net Profit -",
+            "NPM %",
+            "Minority share",
+            "Exceptional items AT",
+            "Profit excl Excep",
+            "Profit for PE",
+            "Profit for EPS",
+            "YOY Profit Growth %",
             "EPS in Rs",
             "Raw PDF"
           ]
@@ -28855,7 +29911,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               5304,
               5145,
               4483,
@@ -29127,7 +30183,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Material Cost %",
@@ -29657,7 +30713,7 @@
             "2026-09"
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               1093,
               1341,
               1413,
@@ -29974,7 +31030,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "YoY Sales growth",
             "Expenses -",
             "Employee Cost %",
@@ -30029,7 +31085,7 @@
             null
           ],
           "rows": {
-            "Sales -": [
+            "Sales": [
               4311,
               4050,
               3447,
@@ -30286,7 +31342,7 @@
             ]
           },
           "order": [
-            "Sales -",
+            "Sales",
             "Sales growth",
             "Expenses -",
             "Employee Cost %",
